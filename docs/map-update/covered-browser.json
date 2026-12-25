@@ -1,0 +1,105 @@
+{
+  "build": "/assets/index-Dz5fdt6v.js",
+  "rows": [
+    {
+      "from": 1,
+      "to": 2,
+      "weather": "rain",
+      "frames": 59,
+      "packets": 151,
+      "states": [
+        "tunnel",
+        "elevated",
+        "tunnel"
+      ],
+      "roof": {
+        "first": 431.4,
+        "last": 672.4771683418269,
+        "draws": 370,
+        "triangles": 12
+      },
+      "screen": {
+        "tests": 7,
+        "wet": 0,
+        "wiping": 0,
+        "notices": 0,
+        "seen": 59
+      }
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "weather": "snow",
+      "frames": 68,
+      "packets": 150,
+      "states": [
+        "tunnel",
+        "elevated",
+        "tunnel"
+      ],
+      "roof": {
+        "first": 431.4,
+        "last": 677.1625529667648,
+        "draws": 288,
+        "triangles": 12
+      },
+      "screen": {
+        "tests": 8,
+        "wet": 0,
+        "wiping": 0,
+        "notices": 0,
+        "seen": 68
+      }
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "weather": "rain",
+      "frames": 56,
+      "packets": 168,
+      "states": [
+        "tunnel",
+        "elevated",
+        "tunnel"
+      ],
+      "roof": {
+        "first": 344.9,
+        "last": 593.6756434301141,
+        "draws": 280,
+        "triangles": 12
+      },
+      "screen": {
+        "tests": 7,
+        "wet": 0,
+        "wiping": 0,
+        "notices": 0,
+        "seen": 56
+      }
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "weather": "snow",
+      "frames": 90,
+      "packets": 164,
+      "states": [
+        "tunnel",
+        "elevated",
+        "tunnel"
+      ],
+      "roof": {
+        "first": 344.9,
+        "last": 590.4688501242432,
+        "draws": 313,
+        "triangles": 12
+      },
+      "screen": {
+        "tests": 10,
+        "wet": 0,
+        "wiping": 0,
+        "notices": 0,
+        "seen": 90
+      }
+    }
+  ]
+}

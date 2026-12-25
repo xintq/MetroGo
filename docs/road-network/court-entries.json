@@ -1,0 +1,66 @@
+[
+  {
+    "site": "dl201",
+    "low": false,
+    "gates": 2,
+    "samples": 492,
+    "step": 0.00186,
+    "clearance": 4.621
+  },
+  {
+    "site": "dl201",
+    "low": true,
+    "gates": 2,
+    "samples": 492,
+    "step": 0.00186,
+    "clearance": 4.621
+  },
+  {
+    "site": 430,
+    "low": false,
+    "gates": 2,
+    "samples": 492,
+    "step": 0.001957,
+    "clearance": 4.621
+  },
+  {
+    "site": 430,
+    "low": true,
+    "gates": 2,
+    "samples": 492,
+    "step": 0.001957,
+    "clearance": 4.621
+  },
+  {
+    "site": 431,
+    "low": false,
+    "gates": 2,
+    "samples": 492,
+    "step": 0.002026,
+    "clearance": 4.621
+  },
+  {
+    "site": 431,
+    "low": true,
+    "gates": 2,
+    "samples": 492,
+    "step": 0.002026,
+    "clearance": 4.621
+  },
+  {
+    "site": 432,
+    "low": false,
+    "gates": 2,
+    "samples": 492,
+    "step": 0.00198,
+    "clearance": 4.621
+  },
+  {
+    "site": 432,
+    "low": true,
+    "gates": 2,
+    "samples": 492,
+    "step": 0.00198,
+    "clearance": 4.621
+  }
+]

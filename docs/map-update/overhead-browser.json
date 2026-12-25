@@ -1,0 +1,2134 @@
+[
+  {
+    "id": "dl3",
+    "from": 1,
+    "to": 2,
+    "at": 4791,
+    "href": "/?practice=section&line=dl3&from=1&to=2&under=4791",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "梭鱼湾桥",
+    "kind": "公路桥",
+    "entry": 2253.1,
+    "frames": 130,
+    "draws": [
+      {
+        "way": 643281368,
+        "draws": 130,
+        "first": 2116.1,
+        "last": 2312.46
+      },
+      {
+        "way": 1231614753,
+        "draws": 260,
+        "first": 2116.1,
+        "last": 2312.46
+      },
+      {
+        "way": 1193507538,
+        "draws": 130,
+        "first": 2116.1,
+        "last": 2312.46
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 2,
+    "to": 1,
+    "at": 4840,
+    "href": "/?practice=section&line=dl3&from=2&to=1&under=4840",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "梭鱼湾桥",
+    "kind": "公路桥",
+    "entry": 2021.1,
+    "frames": 165,
+    "draws": [
+      {
+        "way": 643281368,
+        "draws": 165,
+        "first": 1884.1,
+        "last": 2077.25
+      },
+      {
+        "way": 1231614753,
+        "draws": 330,
+        "first": 1884.1,
+        "last": 2077.25
+      },
+      {
+        "way": 1193507538,
+        "draws": 165,
+        "first": 1884.1,
+        "last": 2077.25
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 1,
+    "to": 2,
+    "at": 4944,
+    "href": "/?practice=section&line=dl3&from=1&to=2&under=4944",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "香炉礁至金家街人行天桥",
+    "kind": "人行天桥",
+    "entry": 2406.1,
+    "frames": 94,
+    "draws": [
+      {
+        "way": 239896891,
+        "draws": 94,
+        "first": 2269.1,
+        "last": 2413.03
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 2,
+    "to": 1,
+    "at": 4944,
+    "href": "/?practice=section&line=dl3&from=2&to=1&under=4944",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "香炉礁至金家街人行天桥",
+    "kind": "人行天桥",
+    "entry": 1917.1,
+    "frames": 87,
+    "draws": [
+      {
+        "way": 239896891,
+        "draws": 87,
+        "first": 1780.1,
+        "last": 1925.83
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 3,
+    "to": 4,
+    "at": 11345,
+    "href": "/?practice=section&line=dl3&from=3&to=4&under=11345",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "风华路",
+    "kind": "公路桥",
+    "entry": 127.1,
+    "frames": 154,
+    "draws": [
+      {
+        "way": 1228226585,
+        "draws": 154,
+        "first": 0,
+        "last": 150.76
+      },
+      {
+        "way": 209291359,
+        "draws": 154,
+        "first": 0,
+        "last": 150.76
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 4,
+    "to": 3,
+    "at": 11360,
+    "href": "/?practice=section&line=dl3&from=4&to=3&under=11360",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "风华路",
+    "kind": "公路桥",
+    "entry": 3161.1,
+    "frames": 150,
+    "draws": [
+      {
+        "way": 1228226585,
+        "draws": 150,
+        "first": 3024.1,
+        "last": 3188.26
+      },
+      {
+        "way": 209291359,
+        "draws": 150,
+        "first": 3024.1,
+        "last": 3188.26
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 3,
+    "to": 4,
+    "at": 12484,
+    "href": "/?practice=section&line=dl3&from=3&to=4&under=12484",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "龙华路",
+    "kind": "公路桥",
+    "entry": 1266.1,
+    "frames": 145,
+    "draws": [
+      {
+        "way": 934542232,
+        "draws": 145,
+        "first": 1129.1,
+        "last": 1299.49
+      },
+      {
+        "way": 209291362,
+        "draws": 145,
+        "first": 1129.1,
+        "last": 1299.49
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 4,
+    "to": 3,
+    "at": 12498,
+    "href": "/?practice=section&line=dl3&from=4&to=3&under=12498",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "龙华路",
+    "kind": "公路桥",
+    "entry": 2023.1,
+    "frames": 97,
+    "draws": [
+      {
+        "way": 934542232,
+        "draws": 97,
+        "first": 1886.1,
+        "last": 2047.26
+      },
+      {
+        "way": 209291362,
+        "draws": 97,
+        "first": 1886.1,
+        "last": 2047.26
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 4,
+    "to": 5,
+    "at": 15189,
+    "href": "/?practice=section&line=dl3&from=4&to=5&under=15189",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 591.1,
+    "frames": 126,
+    "draws": [
+      {
+        "way": 1164559898,
+        "draws": 126,
+        "first": 454.1,
+        "last": 607.91
+      },
+      {
+        "way": 1164559899,
+        "draws": 126,
+        "first": 454.1,
+        "last": 607.91
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 5,
+    "to": 4,
+    "at": 15198,
+    "href": "/?practice=section&line=dl3&from=5&to=4&under=15198",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 5883.1,
+    "frames": 102,
+    "draws": [
+      {
+        "way": 1164559898,
+        "draws": 102,
+        "first": 5746.1,
+        "last": 5913.06
+      },
+      {
+        "way": 1164559899,
+        "draws": 102,
+        "first": 5746.1,
+        "last": 5913.06
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 4,
+    "to": 5,
+    "at": 15790,
+    "href": "/?practice=section&line=dl3&from=4&to=5&under=15790",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 1192.1,
+    "frames": 131,
+    "draws": [
+      {
+        "way": 205692207,
+        "draws": 131,
+        "first": 1055.1,
+        "last": 1198.22
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 5,
+    "to": 4,
+    "at": 15790,
+    "href": "/?practice=section&line=dl3&from=5&to=4&under=15790",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 5291.1,
+    "frames": 112,
+    "draws": [
+      {
+        "way": 205692207,
+        "draws": 112,
+        "first": 5154.1,
+        "last": 5301.25
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 4,
+    "to": 5,
+    "at": 16005,
+    "href": "/?practice=section&line=dl3&from=4&to=5&under=16005",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 1407.1,
+    "frames": 82,
+    "draws": [
+      {
+        "way": 205692249,
+        "draws": 82,
+        "first": 1270.1,
+        "last": 1418.5
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 5,
+    "to": 4,
+    "at": 16005,
+    "href": "/?practice=section&line=dl3&from=5&to=4&under=16005",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 5076.1,
+    "frames": 111,
+    "draws": [
+      {
+        "way": 205692249,
+        "draws": 111,
+        "first": 4939.1,
+        "last": 5082.45
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 4,
+    "to": 5,
+    "at": 18453,
+    "href": "/?practice=section&line=dl3&from=4&to=5&under=18453",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 3855.1,
+    "frames": 115,
+    "draws": [
+      {
+        "way": 188195044,
+        "draws": 115,
+        "first": 3718.1,
+        "last": 3864.23
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 5,
+    "to": 4,
+    "at": 18453,
+    "href": "/?practice=section&line=dl3&from=5&to=4&under=18453",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 2628.1,
+    "frames": 126,
+    "draws": [
+      {
+        "way": 188195044,
+        "draws": 126,
+        "first": 2491.1,
+        "last": 2637.28
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 4,
+    "to": 5,
+    "at": 18684,
+    "href": "/?practice=section&line=dl3&from=4&to=5&under=18684",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 4086.1,
+    "frames": 133,
+    "draws": [
+      {
+        "way": 240834767,
+        "draws": 133,
+        "first": 3949.1,
+        "last": 4099.45
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 5,
+    "to": 4,
+    "at": 18684,
+    "href": "/?practice=section&line=dl3&from=5&to=4&under=18684",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 2397.1,
+    "frames": 105,
+    "draws": [
+      {
+        "way": 240834767,
+        "draws": 105,
+        "first": 2260.1,
+        "last": 2408.63
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 4,
+    "to": 5,
+    "at": 19822,
+    "href": "/?practice=section&line=dl3&from=4&to=5&under=19822",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 5224.1,
+    "frames": 121,
+    "draws": [
+      {
+        "way": 1228047725,
+        "draws": 121,
+        "first": 5087.1,
+        "last": 5231.75
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 5,
+    "to": 4,
+    "at": 19822,
+    "href": "/?practice=section&line=dl3&from=5&to=4&under=19822",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 1259.1,
+    "frames": 91,
+    "draws": [
+      {
+        "way": 1228047725,
+        "draws": 91,
+        "first": 1122.1,
+        "last": 1267.7
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 4,
+    "to": 5,
+    "at": 20021,
+    "href": "/?practice=section&line=dl3&from=4&to=5&under=20021",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 5423.1,
+    "frames": 127,
+    "draws": [
+      {
+        "way": 1228047738,
+        "draws": 127,
+        "first": 5286.1,
+        "last": 5433.96
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 5,
+    "to": 4,
+    "at": 20021,
+    "href": "/?practice=section&line=dl3&from=5&to=4&under=20021",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 1060.1,
+    "frames": 177,
+    "draws": [
+      {
+        "way": 1228047738,
+        "draws": 177,
+        "first": 923.1,
+        "last": 1075.34
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 5,
+    "to": 6,
+    "at": 22134,
+    "href": "/?practice=section&line=dl3&from=5&to=6&under=22134",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 976.1,
+    "frames": 97,
+    "draws": [
+      {
+        "way": 1164882625,
+        "draws": 97,
+        "first": 839.1,
+        "last": 993.54
+      },
+      {
+        "way": 1164882626,
+        "draws": 97,
+        "first": 839.1,
+        "last": 993.54
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 6,
+    "to": 5,
+    "at": 22143,
+    "href": "/?practice=section&line=dl3&from=6&to=5&under=22143",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 2518.1,
+    "frames": 116,
+    "draws": [
+      {
+        "way": 1164882625,
+        "draws": 116,
+        "first": 2381.1,
+        "last": 2533.13
+      },
+      {
+        "way": 1164882626,
+        "draws": 116,
+        "first": 2381.1,
+        "last": 2533.13
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 8,
+    "to": 9,
+    "at": 33246,
+    "href": "/?practice=section&line=dl3&from=8&to=9&under=33246",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "海港大道",
+    "kind": "公路桥",
+    "entry": 3078.1,
+    "frames": 110,
+    "draws": [
+      {
+        "way": 232352980,
+        "draws": 110,
+        "first": 2941.1,
+        "last": 3107.1
+      },
+      {
+        "way": 232352955,
+        "draws": 110,
+        "first": 2941.1,
+        "last": 3107.1
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 9,
+    "to": 8,
+    "at": 33267,
+    "href": "/?practice=section&line=dl3&from=9&to=8&under=33267",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "海港大道",
+    "kind": "公路桥",
+    "entry": 2904.1,
+    "frames": 92,
+    "draws": [
+      {
+        "way": 232352980,
+        "draws": 92,
+        "first": 2767.1,
+        "last": 2933.65
+      },
+      {
+        "way": 232352955,
+        "draws": 92,
+        "first": 2767.1,
+        "last": 2933.65
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 8,
+    "to": 9,
+    "at": 34449,
+    "href": "/?practice=section&line=dl3&from=8&to=9&under=34449",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "保税区至双 D 港人行天桥",
+    "kind": "人行天桥",
+    "entry": 4281.1,
+    "frames": 82,
+    "draws": [
+      {
+        "way": 187360363,
+        "draws": 82,
+        "first": 4144.1,
+        "last": 4291.69
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 9,
+    "to": 8,
+    "at": 34449,
+    "href": "/?practice=section&line=dl3&from=9&to=8&under=34449",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "保税区至双 D 港人行天桥",
+    "kind": "人行天桥",
+    "entry": 1722.1,
+    "frames": 117,
+    "draws": [
+      {
+        "way": 187360363,
+        "draws": 117,
+        "first": 1585.1,
+        "last": 1746.25
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 8,
+    "to": 9,
+    "at": 35727,
+    "href": "/?practice=section&line=dl3&from=8&to=9&under=35727",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 5559.1,
+    "frames": 100,
+    "draws": [
+      {
+        "way": 187309022,
+        "draws": 100,
+        "first": 5422.1,
+        "last": 5578.15
+      },
+      {
+        "way": 205692305,
+        "draws": 100,
+        "first": 5422.1,
+        "last": 5578.15
+      },
+      {
+        "way": 1187733855,
+        "draws": 100,
+        "first": 5422.1,
+        "last": 5578.15
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 9,
+    "to": 8,
+    "at": 35738,
+    "href": "/?practice=section&line=dl3&from=9&to=8&under=35738",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 433.1,
+    "frames": 119,
+    "draws": [
+      {
+        "way": 187309022,
+        "draws": 119,
+        "first": 296.1,
+        "last": 451.74
+      },
+      {
+        "way": 205692305,
+        "draws": 119,
+        "first": 296.1,
+        "last": 451.74
+      },
+      {
+        "way": 1187733855,
+        "draws": 119,
+        "first": 296.1,
+        "last": 451.74
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 9,
+    "to": 10,
+    "at": 36640,
+    "href": "/?practice=section&line=dl3&from=9&to=10&under=36640",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "双 D 港东侧人行天桥",
+    "kind": "人行天桥",
+    "entry": 392.1,
+    "frames": 124,
+    "draws": [
+      {
+        "way": 240834772,
+        "draws": 124,
+        "first": 255.1,
+        "last": 412.51
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 10,
+    "to": 9,
+    "at": 36640,
+    "href": "/?practice=section&line=dl3&from=10&to=9&under=36640",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "双 D 港东侧人行天桥",
+    "kind": "人行天桥",
+    "entry": 2321.1,
+    "frames": 66,
+    "draws": [
+      {
+        "way": 240834772,
+        "draws": 66,
+        "first": 2184.1,
+        "last": 2329.56
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 9,
+    "to": 10,
+    "at": 37923,
+    "href": "/?practice=section&line=dl3&from=9&to=10&under=37923",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "数字三路",
+    "kind": "公路桥",
+    "entry": 1675.1,
+    "frames": 122,
+    "draws": [
+      {
+        "way": 1187733865,
+        "draws": 122,
+        "first": 1538.1,
+        "last": 1695.18
+      },
+      {
+        "way": 1187733864,
+        "draws": 122,
+        "first": 1538.1,
+        "last": 1695.18
+      },
+      {
+        "way": 232259038,
+        "draws": 122,
+        "first": 1538.1,
+        "last": 1695.18
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 10,
+    "to": 9,
+    "at": 37935,
+    "href": "/?practice=section&line=dl3&from=10&to=9&under=37935",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "数字三路",
+    "kind": "公路桥",
+    "entry": 1026.1,
+    "frames": 127,
+    "draws": [
+      {
+        "way": 1187733865,
+        "draws": 127,
+        "first": 889.1,
+        "last": 1048.87
+      },
+      {
+        "way": 1187733864,
+        "draws": 127,
+        "first": 889.1,
+        "last": 1048.87
+      },
+      {
+        "way": 232259038,
+        "draws": 127,
+        "first": 889.1,
+        "last": 1048.87
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 10,
+    "to": 11,
+    "at": 40491,
+    "href": "/?practice=section&line=dl3&from=10&to=11&under=40491",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 1453.1,
+    "frames": 60,
+    "draws": [
+      {
+        "way": 207694983,
+        "draws": 60,
+        "first": 1316.1,
+        "last": 1461.55
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 11,
+    "to": 10,
+    "at": 40491,
+    "href": "/?practice=section&line=dl3&from=11&to=10&under=40491",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 8170.1,
+    "frames": 126,
+    "draws": [
+      {
+        "way": 207694983,
+        "draws": 126,
+        "first": 8033.1,
+        "last": 8176.88
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 10,
+    "to": 11,
+    "at": 40580,
+    "href": "/?practice=section&line=dl3&from=10&to=11&under=40580",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "黄海大道",
+    "kind": "公路桥",
+    "entry": 1542.1,
+    "frames": 187,
+    "draws": [
+      {
+        "way": 205692255,
+        "draws": 187,
+        "first": 1405.1,
+        "last": 1569.31
+      },
+      {
+        "way": 205692247,
+        "draws": 187,
+        "first": 1405.1,
+        "last": 1569.31
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 11,
+    "to": 10,
+    "at": 40598,
+    "href": "/?practice=section&line=dl3&from=11&to=10&under=40598",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "黄海大道",
+    "kind": "公路桥",
+    "entry": 8063.1,
+    "frames": 124,
+    "draws": [
+      {
+        "way": 205692255,
+        "draws": 124,
+        "first": 7926.1,
+        "last": 8088.12
+      },
+      {
+        "way": 205692247,
+        "draws": 124,
+        "first": 7926.1,
+        "last": 8088.12
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 10,
+    "to": 11,
+    "at": 40690,
+    "href": "/?practice=section&line=dl3&from=10&to=11&under=40690",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 1652.1,
+    "frames": 107,
+    "draws": [
+      {
+        "way": 207694995,
+        "draws": 107,
+        "first": 1515.1,
+        "last": 1659.38
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 11,
+    "to": 10,
+    "at": 40690,
+    "href": "/?practice=section&line=dl3&from=11&to=10&under=40690",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 7971.1,
+    "frames": 115,
+    "draws": [
+      {
+        "way": 207694995,
+        "draws": 115,
+        "first": 7834.1,
+        "last": 7978.64
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 10,
+    "to": 11,
+    "at": 44369,
+    "href": "/?practice=section&line=dl3&from=10&to=11&under=44369",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "小窑湾至金石滩人行天桥",
+    "kind": "人行天桥",
+    "entry": 5331.1,
+    "frames": 87,
+    "draws": [
+      {
+        "way": 1103338100,
+        "draws": 87,
+        "first": 5194.1,
+        "last": 5337.67
+      }
+    ]
+  },
+  {
+    "id": "dl3",
+    "from": 11,
+    "to": 10,
+    "at": 44369,
+    "href": "/?practice=section&line=dl3&from=11&to=10&under=44369",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "小窑湾至金石滩人行天桥",
+    "kind": "人行天桥",
+    "entry": 4292.1,
+    "frames": 115,
+    "draws": [
+      {
+        "way": 1103338100,
+        "draws": 115,
+        "first": 4155.1,
+        "last": 4309.19
+      }
+    ]
+  },
+  {
+    "id": "dl13",
+    "from": 8,
+    "to": 9,
+    "at": 29822,
+    "href": "/?practice=section&line=dl13&from=8&to=9&under=29822",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "金七线",
+    "kind": "公路桥",
+    "entry": 784.1,
+    "frames": 118,
+    "draws": [
+      {
+        "way": 655037129,
+        "draws": 118,
+        "first": 647.1,
+        "last": 793.73
+      }
+    ]
+  },
+  {
+    "id": "dl13",
+    "from": 9,
+    "to": 8,
+    "at": 29822,
+    "href": "/?practice=section&line=dl13&from=9&to=8&under=29822",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "金七线",
+    "kind": "公路桥",
+    "entry": 7399.1,
+    "frames": 92,
+    "draws": [
+      {
+        "way": 655037129,
+        "draws": 92,
+        "first": 7262.1,
+        "last": 7408.9
+      }
+    ]
+  },
+  {
+    "id": "dl13",
+    "from": 8,
+    "to": 9,
+    "at": 34538,
+    "href": "/?practice=section&line=dl13&from=8&to=9&under=34538",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 5500.1,
+    "frames": 124,
+    "draws": [
+      {
+        "way": 259762652,
+        "draws": 124,
+        "first": 5363.1,
+        "last": 5540.93
+      },
+      {
+        "way": 259762779,
+        "draws": 124,
+        "first": 5363.1,
+        "last": 5540.93
+      }
+    ]
+  },
+  {
+    "id": "dl13",
+    "from": 9,
+    "to": 8,
+    "at": 34557,
+    "href": "/?practice=section&line=dl13&from=9&to=8&under=34557",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 2664.1,
+    "frames": 172,
+    "draws": [
+      {
+        "way": 259762652,
+        "draws": 172,
+        "first": 2527.1,
+        "last": 2735
+      },
+      {
+        "way": 259762779,
+        "draws": 172,
+        "first": 2527.1,
+        "last": 2735
+      }
+    ]
+  },
+  {
+    "id": "dl201",
+    "from": 2,
+    "to": 3,
+    "at": 1015,
+    "href": "/?practice=section&line=dl201&from=2&to=3&under=1015",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "东北路",
+    "kind": "公路桥",
+    "entry": 98.6,
+    "frames": 220,
+    "draws": [
+      {
+        "way": 217853948,
+        "draws": 220,
+        "first": 0,
+        "last": 137.69
+      },
+      {
+        "way": 550970652,
+        "draws": 220,
+        "first": 0,
+        "last": 137.69
+      },
+      {
+        "way": 655179214,
+        "draws": 220,
+        "first": 0,
+        "last": 137.69
+      }
+    ]
+  },
+  {
+    "id": "dl201",
+    "from": 3,
+    "to": 2,
+    "at": 1048,
+    "href": "/?practice=section&line=dl201&from=3&to=2&under=1048",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "东北路",
+    "kind": "公路桥",
+    "entry": 332.6,
+    "frames": 116,
+    "draws": [
+      {
+        "way": 217853948,
+        "draws": 116,
+        "first": 246.6,
+        "last": 373.57
+      },
+      {
+        "way": 550970652,
+        "draws": 116,
+        "first": 246.6,
+        "last": 373.57
+      },
+      {
+        "way": 655179214,
+        "draws": 116,
+        "first": 246.6,
+        "last": 373.57
+      }
+    ]
+  },
+  {
+    "id": "dl202",
+    "from": 1,
+    "to": 2,
+    "at": 1027,
+    "href": "/?practice=section&line=dl202&from=1&to=2&under=1027",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "五一路",
+    "kind": "公路桥",
+    "entry": 387.21,
+    "frames": 63,
+    "draws": [
+      {
+        "way": 49709318,
+        "draws": 63,
+        "first": 301.21,
+        "last": 394.71
+      }
+    ]
+  },
+  {
+    "id": "dl202",
+    "from": 2,
+    "to": 1,
+    "at": 1027,
+    "href": "/?practice=section&line=dl202&from=2&to=1&under=1027",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "五一路",
+    "kind": "公路桥",
+    "entry": 101.21,
+    "frames": 144,
+    "draws": [
+      {
+        "way": 49709318,
+        "draws": 144,
+        "first": 0,
+        "last": 108.49
+      }
+    ]
+  },
+  {
+    "id": "dl202",
+    "from": 2,
+    "to": 3,
+    "at": 1476,
+    "href": "/?practice=section&line=dl202&from=2&to=3&under=1476",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "马栏河跨线桥",
+    "kind": "公路桥",
+    "entry": 321.21,
+    "frames": 133,
+    "draws": [
+      {
+        "way": 206796091,
+        "draws": 133,
+        "first": 235.21,
+        "last": 336.41
+      },
+      {
+        "way": 498326144,
+        "draws": 133,
+        "first": 235.21,
+        "last": 336.41
+      }
+    ]
+  },
+  {
+    "id": "dl202",
+    "from": 3,
+    "to": 2,
+    "at": 1484,
+    "href": "/?practice=section&line=dl202&from=3&to=2&under=1484",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "马栏河跨线桥",
+    "kind": "公路桥",
+    "entry": 579.21,
+    "frames": 85,
+    "draws": [
+      {
+        "way": 206796091,
+        "draws": 85,
+        "first": 493.21,
+        "last": 595.52
+      },
+      {
+        "way": 498326144,
+        "draws": 85,
+        "first": 493.21,
+        "last": 595.52
+      }
+    ]
+  },
+  {
+    "id": "dl202",
+    "from": 10,
+    "to": 11,
+    "at": 7392,
+    "href": "/?practice=section&line=dl202&from=10&to=11&under=7392",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "学苑广场人行天桥",
+    "kind": "人行天桥",
+    "entry": 1408.21,
+    "frames": 90,
+    "draws": [
+      {
+        "way": 813375758,
+        "draws": 90,
+        "first": 1322.21,
+        "last": 1417.44
+      }
+    ]
+  },
+  {
+    "id": "dl202",
+    "from": 11,
+    "to": 10,
+    "at": 7392,
+    "href": "/?practice=section&line=dl202&from=11&to=10&under=7392",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "学苑广场人行天桥",
+    "kind": "人行天桥",
+    "entry": 1338.21,
+    "frames": 420,
+    "draws": [
+      {
+        "way": 813375758,
+        "draws": 420,
+        "first": 1252.21,
+        "last": 1344.42
+      }
+    ]
+  },
+  {
+    "id": "dl202",
+    "from": 13,
+    "to": 14,
+    "at": 9236,
+    "href": "/?practice=section&line=dl202&from=13&to=14&under=9236",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "七贤东路",
+    "kind": "公路桥",
+    "entry": 479.21,
+    "frames": 395,
+    "draws": [
+      {
+        "way": 1271228275,
+        "draws": 395,
+        "first": 393.21,
+        "last": 494.74
+      },
+      {
+        "way": 655228089,
+        "draws": 395,
+        "first": 393.21,
+        "last": 494.74
+      }
+    ]
+  },
+  {
+    "id": "dl202",
+    "from": 14,
+    "to": 13,
+    "at": 9245,
+    "href": "/?practice=section&line=dl202&from=14&to=13&under=9245",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "七贤东路",
+    "kind": "公路桥",
+    "entry": 604.21,
+    "frames": 123,
+    "draws": [
+      {
+        "way": 1271228275,
+        "draws": 123,
+        "first": 518.21,
+        "last": 619.29
+      },
+      {
+        "way": 655228089,
+        "draws": 123,
+        "first": 518.21,
+        "last": 619.29
+      }
+    ]
+  },
+  {
+    "id": "dl202",
+    "from": 17,
+    "to": 18,
+    "at": 12050,
+    "href": "/?practice=section&line=dl202&from=17&to=18&under=12050",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "河口湾大桥",
+    "kind": "公路桥",
+    "entry": 181.21,
+    "frames": 109,
+    "draws": [
+      {
+        "way": 557835491,
+        "draws": 109,
+        "first": 95.21,
+        "last": 240.22
+      },
+      {
+        "way": 1155282201,
+        "draws": 109,
+        "first": 95.21,
+        "last": 240.22
+      }
+    ]
+  },
+  {
+    "id": "dl202",
+    "from": 18,
+    "to": 17,
+    "at": 12103,
+    "href": "/?practice=section&line=dl202&from=18&to=17&under=12103",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "河口湾大桥",
+    "kind": "公路桥",
+    "entry": 146.21,
+    "frames": 91,
+    "draws": [
+      {
+        "way": 557835491,
+        "draws": 91,
+        "first": 60.21,
+        "last": 205.51
+      },
+      {
+        "way": 1155282201,
+        "draws": 91,
+        "first": 60.21,
+        "last": 205.51
+      }
+    ]
+  },
+  {
+    "id": "cq1",
+    "from": 17,
+    "to": 18,
+    "at": 21687,
+    "href": "/?practice=section&line=cq1&from=17&to=18&under=21687",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "双碑大桥",
+    "kind": "公路桥",
+    "entry": 1263.9,
+    "frames": 79,
+    "draws": [
+      {
+        "way": 413060369,
+        "draws": 79,
+        "first": 1126.9,
+        "last": 1298.79
+      },
+      {
+        "way": 736577648,
+        "draws": 79,
+        "first": 1126.9,
+        "last": 1298.79
+      }
+    ]
+  },
+  {
+    "id": "cq1",
+    "from": 18,
+    "to": 17,
+    "at": 21709,
+    "href": "/?practice=section&line=cq1&from=18&to=17&under=21709",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "双碑大桥",
+    "kind": "公路桥",
+    "entry": 500.9,
+    "frames": 87,
+    "draws": [
+      {
+        "way": 413060369,
+        "draws": 87,
+        "first": 363.9,
+        "last": 533.76
+      },
+      {
+        "way": 736577648,
+        "draws": 87,
+        "first": 363.9,
+        "last": 533.76
+      }
+    ]
+  },
+  {
+    "id": "cq2",
+    "from": 1,
+    "to": 2,
+    "at": 1610,
+    "href": "/?practice=section&line=cq2&from=1&to=2&under=1610",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "黄花园大桥",
+    "kind": "公路桥",
+    "entry": 927.5,
+    "frames": 92,
+    "draws": [
+      {
+        "way": 43546530,
+        "draws": 92,
+        "first": 790.5,
+        "last": 961.9
+      },
+      {
+        "way": 176330525,
+        "draws": 92,
+        "first": 790.5,
+        "last": 961.9
+      },
+      {
+        "way": 1531447154,
+        "draws": 92,
+        "first": 790.5,
+        "last": 961.9
+      },
+      {
+        "way": 1531447205,
+        "draws": 92,
+        "first": 790.5,
+        "last": 961.9
+      },
+      {
+        "way": 39933918,
+        "draws": 92,
+        "first": 790.5,
+        "last": 961.9
+      }
+    ]
+  },
+  {
+    "id": "cq2",
+    "from": 2,
+    "to": 1,
+    "at": 1637,
+    "href": "/?practice=section&line=cq2&from=2&to=1&under=1637",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "黄花园大桥",
+    "kind": "公路桥",
+    "entry": 55.5,
+    "frames": 138,
+    "draws": [
+      {
+        "way": 43546530,
+        "draws": 138,
+        "first": 0,
+        "last": 88.89
+      },
+      {
+        "way": 176330525,
+        "draws": 138,
+        "first": 0,
+        "last": 88.89
+      },
+      {
+        "way": 1531447154,
+        "draws": 138,
+        "first": 0,
+        "last": 88.89
+      },
+      {
+        "way": 1531447205,
+        "draws": 138,
+        "first": 0,
+        "last": 88.89
+      },
+      {
+        "way": 39933918,
+        "draws": 138,
+        "first": 0,
+        "last": 88.89
+      }
+    ]
+  },
+  {
+    "id": "cq2",
+    "from": 4,
+    "to": 5,
+    "at": 3271,
+    "href": "/?practice=section&line=cq2&from=4&to=5&under=3271",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "曾家岩大桥",
+    "kind": "公路桥",
+    "entry": 765.5,
+    "frames": 108,
+    "draws": [
+      {
+        "way": 907042301,
+        "draws": 108,
+        "first": 628.5,
+        "last": 785.13
+      },
+      {
+        "way": 907042296,
+        "draws": 108,
+        "first": 628.5,
+        "last": 785.13
+      }
+    ]
+  },
+  {
+    "id": "cq2",
+    "from": 5,
+    "to": 4,
+    "at": 3284,
+    "href": "/?practice=section&line=cq2&from=5&to=4&under=3284",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "曾家岩大桥",
+    "kind": "公路桥",
+    "entry": 965.5,
+    "frames": 86,
+    "draws": [
+      {
+        "way": 907042301,
+        "draws": 86,
+        "first": 828.5,
+        "last": 985.01
+      },
+      {
+        "way": 907042296,
+        "draws": 86,
+        "first": 828.5,
+        "last": 985.01
+      }
+    ]
+  },
+  {
+    "id": "cq2",
+    "from": 4,
+    "to": 5,
+    "at": 4012,
+    "href": "/?practice=section&line=cq2&from=4&to=5&under=4012",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "嘉陵江滨江路",
+    "kind": "公路桥",
+    "entry": 686.5,
+    "frames": 116,
+    "draws": [
+      {
+        "way": 247039110,
+        "draws": 116,
+        "first": 549.5,
+        "last": 800.94
+      },
+      {
+        "way": 583110816,
+        "draws": 116,
+        "first": 549.5,
+        "last": 800.94
+      }
+    ]
+  },
+  {
+    "id": "cq2",
+    "from": 5,
+    "to": 4,
+    "at": 4113,
+    "href": "/?practice=section&line=cq2&from=5&to=4&under=4113",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "嘉陵江滨江路",
+    "kind": "公路桥",
+    "entry": 136.5,
+    "frames": 268,
+    "draws": [
+      {
+        "way": 247039110,
+        "draws": 268,
+        "first": 0,
+        "last": 244.81
+      },
+      {
+        "way": 583110816,
+        "draws": 268,
+        "first": 0,
+        "last": 244.81
+      }
+    ]
+  },
+  {
+    "id": "cq2",
+    "from": 4,
+    "to": 5,
+    "at": 4216,
+    "href": "/?practice=section&line=cq2&from=4&to=5&under=4216",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "嘉陵江大桥",
+    "kind": "公路桥",
+    "entry": 890.5,
+    "frames": 177,
+    "draws": [
+      {
+        "way": 40541141,
+        "draws": 177,
+        "first": 753.5,
+        "last": 897.3
+      }
+    ]
+  },
+  {
+    "id": "cq2",
+    "from": 5,
+    "to": 4,
+    "at": 4216,
+    "href": "/?practice=section&line=cq2&from=5&to=4&under=4216",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "嘉陵江大桥",
+    "kind": "公路桥",
+    "entry": 33.5,
+    "frames": 104,
+    "draws": [
+      {
+        "way": 40541141,
+        "draws": 104,
+        "first": 0,
+        "last": 40.54
+      }
+    ]
+  },
+  {
+    "id": "cq2",
+    "from": 5,
+    "to": 6,
+    "at": 4438,
+    "href": "/?practice=section&line=cq2&from=5&to=6&under=4438",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "渝澳大桥",
+    "kind": "公路桥",
+    "entry": 70.5,
+    "frames": 154,
+    "draws": [
+      {
+        "way": 40541136,
+        "draws": 154,
+        "first": 0,
+        "last": 78.14
+      }
+    ]
+  },
+  {
+    "id": "cq2",
+    "from": 6,
+    "to": 5,
+    "at": 4438,
+    "href": "/?practice=section&line=cq2&from=6&to=5&under=4438",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "渝澳大桥",
+    "kind": "公路桥",
+    "entry": 807.5,
+    "frames": 135,
+    "draws": [
+      {
+        "way": 40541136,
+        "draws": 135,
+        "first": 670.5,
+        "last": 816.17
+      }
+    ]
+  },
+  {
+    "id": "cq3",
+    "from": 15,
+    "to": 16,
+    "at": 23261,
+    "href": "/?practice=section&line=cq3&from=15&to=16&under=23261",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "菜园坝长江大桥",
+    "kind": "公路桥",
+    "entry": 1248.5,
+    "frames": 99,
+    "draws": [
+      {
+        "way": 187934495,
+        "draws": 99,
+        "first": 1111.5,
+        "last": 1256.29
+      }
+    ]
+  },
+  {
+    "id": "cq3",
+    "from": 16,
+    "to": 15,
+    "at": 23261,
+    "href": "/?practice=section&line=cq3&from=16&to=15&under=23261",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "菜园坝长江大桥",
+    "kind": "公路桥",
+    "entry": 54.5,
+    "frames": 132,
+    "draws": [
+      {
+        "way": 187934495,
+        "draws": 132,
+        "first": 0,
+        "last": 60.58
+      }
+    ]
+  },
+  {
+    "id": "cq3",
+    "from": 18,
+    "to": 19,
+    "at": 26806,
+    "href": "/?practice=section&line=cq3&from=18&to=19&under=26806",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 612.5,
+    "frames": 117,
+    "draws": [
+      {
+        "way": 671237369,
+        "draws": 117,
+        "first": 475.5,
+        "last": 646.78
+      },
+      {
+        "way": 366343594,
+        "draws": 117,
+        "first": 475.5,
+        "last": 646.78
+      }
+    ]
+  },
+  {
+    "id": "cq3",
+    "from": 19,
+    "to": 18,
+    "at": 26833,
+    "href": "/?practice=section&line=cq3&from=19&to=18&under=26833",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 81.5,
+    "frames": 127,
+    "draws": [
+      {
+        "way": 671237369,
+        "draws": 127,
+        "first": 0,
+        "last": 115.36
+      },
+      {
+        "way": 366343594,
+        "draws": 127,
+        "first": 0,
+        "last": 115.36
+      }
+    ]
+  },
+  {
+    "id": "cq3",
+    "from": 23,
+    "to": 24,
+    "at": 32498,
+    "href": "/?practice=section&line=cq3&from=23&to=24&under=32498",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 514.5,
+    "frames": 116,
+    "draws": [
+      {
+        "way": 1021402808,
+        "draws": 116,
+        "first": 377.5,
+        "last": 532.47
+      },
+      {
+        "way": 1032436948,
+        "draws": 116,
+        "first": 377.5,
+        "last": 532.47
+      }
+    ]
+  },
+  {
+    "id": "cq3",
+    "from": 24,
+    "to": 23,
+    "at": 32506,
+    "href": "/?practice=section&line=cq3&from=24&to=23&under=32506",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 416.5,
+    "frames": 97,
+    "draws": [
+      {
+        "way": 1021402808,
+        "draws": 97,
+        "first": 279.5,
+        "last": 439.8
+      },
+      {
+        "way": 1032436948,
+        "draws": 97,
+        "first": 279.5,
+        "last": 439.8
+      }
+    ]
+  },
+  {
+    "id": "cq4",
+    "from": 18,
+    "to": 19,
+    "at": 39200,
+    "href": "/?practice=section&line=cq4&from=18&to=19&under=39200",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "渝航大道",
+    "kind": "公路桥",
+    "entry": 996.9,
+    "frames": 83,
+    "draws": [
+      {
+        "way": 773725543,
+        "draws": 83,
+        "first": 859.9,
+        "last": 1029.18
+      },
+      {
+        "way": 773725542,
+        "draws": 83,
+        "first": 859.9,
+        "last": 1029.18
+      }
+    ]
+  },
+  {
+    "id": "cq4",
+    "from": 19,
+    "to": 18,
+    "at": 39221,
+    "href": "/?practice=section&line=cq4&from=19&to=18&under=39221",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "渝航大道",
+    "kind": "公路桥",
+    "entry": 389.9,
+    "frames": 128,
+    "draws": [
+      {
+        "way": 773725543,
+        "draws": 128,
+        "first": 252.9,
+        "last": 419.36
+      },
+      {
+        "way": 773725542,
+        "draws": 128,
+        "first": 252.9,
+        "last": 419.36
+      }
+    ]
+  },
+  {
+    "id": "cq10",
+    "from": 5,
+    "to": 6,
+    "at": 8546,
+    "href": "/?practice=section&line=cq10&from=5&to=6&under=8546",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "曾家岩大桥",
+    "kind": "公路桥",
+    "entry": 737.9,
+    "frames": 108,
+    "draws": [
+      {
+        "way": 907042301,
+        "draws": 108,
+        "first": 600.9,
+        "last": 755.12
+      }
+    ]
+  },
+  {
+    "id": "cq10",
+    "from": 6,
+    "to": 5,
+    "at": 8546,
+    "href": "/?practice=section&line=cq10&from=6&to=5&under=8546",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "曾家岩大桥",
+    "kind": "公路桥",
+    "entry": 68.9,
+    "frames": 130,
+    "draws": [
+      {
+        "way": 907042301,
+        "draws": 130,
+        "first": 0,
+        "last": 77.79
+      }
+    ]
+  },
+  {
+    "id": "cqloop",
+    "from": 23,
+    "to": 24,
+    "at": 36188,
+    "href": "/?practice=section&line=cqloop&from=23&to=24&under=36188",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 2399.9,
+    "frames": 110,
+    "draws": [
+      {
+        "way": 235475059,
+        "draws": 110,
+        "first": 2262.9,
+        "last": 2414.04
+      },
+      {
+        "way": 1281886509,
+        "draws": 110,
+        "first": 2262.9,
+        "last": 2414.04
+      }
+    ]
+  },
+  {
+    "id": "cqloop",
+    "from": 24,
+    "to": 23,
+    "at": 36196,
+    "href": "/?practice=section&line=cqloop&from=24&to=23&under=36196",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 111.9,
+    "frames": 156,
+    "draws": [
+      {
+        "way": 235475059,
+        "draws": 156,
+        "first": 0,
+        "last": 138.61
+      },
+      {
+        "way": 1281886509,
+        "draws": 156,
+        "first": 0,
+        "last": 138.61
+      }
+    ]
+  },
+  {
+    "id": "cqjt",
+    "from": 4,
+    "to": 5,
+    "at": 21538,
+    "href": "/?practice=section&line=cqjt&from=4&to=5&under=21538",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "渝泸高速",
+    "kind": "公路桥",
+    "entry": 3507.9,
+    "frames": 93,
+    "draws": [
+      {
+        "way": 1082498901,
+        "draws": 93,
+        "first": 3370.9,
+        "last": 3549.95
+      },
+      {
+        "way": 1082498902,
+        "draws": 93,
+        "first": 3370.9,
+        "last": 3549.95
+      }
+    ]
+  },
+  {
+    "id": "cqjt",
+    "from": 5,
+    "to": 4,
+    "at": 21554,
+    "href": "/?practice=section&line=cqjt&from=5&to=4&under=21554",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "渝泸高速",
+    "kind": "公路桥",
+    "entry": 730.9,
+    "frames": 102,
+    "draws": [
+      {
+        "way": 1082498901,
+        "draws": 102,
+        "first": 593.9,
+        "last": 758.42
+      },
+      {
+        "way": 1082498902,
+        "draws": 102,
+        "first": 593.9,
+        "last": 758.42
+      }
+    ]
+  },
+  {
+    "id": "cqbt",
+    "from": 3,
+    "to": 4,
+    "at": 14560,
+    "href": "/?practice=section&line=cqbt&from=3&to=4&under=14560",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "合璧津高速",
+    "kind": "公路桥",
+    "entry": 1178.1,
+    "frames": 94,
+    "draws": [
+      {
+        "way": 1125853381,
+        "draws": 94,
+        "first": 1041.1,
+        "last": 1209.33
+      },
+      {
+        "way": 1125853380,
+        "draws": 94,
+        "first": 1041.1,
+        "last": 1209.33
+      }
+    ]
+  },
+  {
+    "id": "cqbt",
+    "from": 4,
+    "to": 3,
+    "at": 14576,
+    "href": "/?practice=section&line=cqbt&from=4&to=3&under=14576",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "合璧津高速",
+    "kind": "公路桥",
+    "entry": 9393.1,
+    "frames": 109,
+    "draws": [
+      {
+        "way": 1125853381,
+        "draws": 109,
+        "first": 9256.1,
+        "last": 9417.03
+      },
+      {
+        "way": 1125853380,
+        "draws": 109,
+        "first": 9256.1,
+        "last": 9417.03
+      }
+    ]
+  },
+  {
+    "id": "cqbt",
+    "from": 4,
+    "to": 5,
+    "at": 27063,
+    "href": "/?practice=section&line=cqbt&from=4&to=5&under=27063",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 3017.1,
+    "frames": 127,
+    "draws": [
+      {
+        "way": 1346368434,
+        "draws": 127,
+        "first": 2880.1,
+        "last": 3025.41
+      }
+    ]
+  },
+  {
+    "id": "cqbt",
+    "from": 5,
+    "to": 4,
+    "at": 27063,
+    "href": "/?practice=section&line=cqbt&from=5&to=4&under=27063",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "name": "公路立交",
+    "kind": "公路桥",
+    "entry": 2342.1,
+    "frames": 119,
+    "draws": [
+      {
+        "way": 1346368434,
+        "draws": 119,
+        "first": 2205.1,
+        "last": 2351.6
+      }
+    ]
+  }
+]

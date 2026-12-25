@@ -1,0 +1,2745 @@
+{
+  "stats": {
+    "lines": 26,
+    "regular": 3397,
+    "reviewed": 171,
+    "overlap": 144,
+    "moved": 170,
+    "spanned": 1,
+    "rendered": 170
+  },
+  "rows": [
+    {
+      "line": "dl3",
+      "upper": "丹东线",
+      "below": "东北路",
+      "road": 18,
+      "edge": 11,
+      "at": 5699,
+      "lower": 3098,
+      "reach": 0,
+      "level": 263,
+      "support": [
+        5799,
+        225,
+        985
+      ]
+    },
+    {
+      "line": "dl3",
+      "upper": "丹东线",
+      "below": "香一街",
+      "road": 19,
+      "edge": 31,
+      "at": 16032,
+      "lower": 2785,
+      "reach": 84,
+      "level": 562,
+      "support": [
+        16032,
+        -125,
+        659
+      ]
+    },
+    {
+      "line": "dl3",
+      "upper": "丹东线",
+      "below": "香一街",
+      "road": 19,
+      "edge": 36,
+      "at": 18617,
+      "lower": 2784,
+      "reach": 0,
+      "level": 600,
+      "support": [
+        18217,
+        175,
+        617
+      ]
+    },
+    {
+      "line": "dl3",
+      "upper": "东北快速路",
+      "below": "东方路",
+      "road": 25,
+      "edge": 11,
+      "at": 5697,
+      "lower": 574,
+      "reach": 0,
+      "level": 736,
+      "support": [
+        5197,
+        0,
+        1620
+      ]
+    },
+    {
+      "line": "dl3",
+      "upper": "东北快速路",
+      "below": "中华路",
+      "road": 29,
+      "edge": 41,
+      "at": 21265,
+      "lower": 2405,
+      "reach": 0,
+      "level": 682,
+      "support": [
+        21065,
+        0,
+        820
+      ]
+    },
+    {
+      "line": "dl3",
+      "upper": "东北路",
+      "below": "东北路",
+      "road": 391,
+      "edge": 26,
+      "at": 13403,
+      "lower": 3100,
+      "reach": 109,
+      "level": 560,
+      "support": [
+        13403,
+        75,
+        658
+      ]
+    },
+    {
+      "line": "dl3",
+      "upper": "东北路",
+      "below": "东北路",
+      "road": 391,
+      "edge": 31,
+      "at": 15981,
+      "lower": 3100,
+      "reach": 104,
+      "level": 599,
+      "support": [
+        15981,
+        75,
+        626
+      ]
+    },
+    {
+      "line": "dl3",
+      "upper": "东北路",
+      "below": "东北路",
+      "road": 391,
+      "edge": 36,
+      "at": 18558,
+      "lower": 3100,
+      "reach": 102,
+      "level": 630,
+      "support": [
+        18558,
+        75,
+        592
+      ]
+    },
+    {
+      "line": "dl3",
+      "upper": "东北路",
+      "below": "东北路",
+      "road": 391,
+      "edge": 41,
+      "at": 21136,
+      "lower": 3100,
+      "reach": 98,
+      "level": 615,
+      "support": [
+        21136,
+        75,
+        599
+      ]
+    },
+    {
+      "line": "dl3",
+      "upper": "",
+      "below": "东北路",
+      "road": 406,
+      "edge": 41,
+      "at": 20942,
+      "lower": 3098,
+      "reach": 0,
+      "level": 140,
+      "support": []
+    },
+    {
+      "line": "dl3",
+      "upper": "",
+      "below": "香一街",
+      "road": 411,
+      "edge": 26,
+      "at": 13313,
+      "lower": 2784,
+      "reach": 0,
+      "level": 555,
+      "support": [
+        12913,
+        0,
+        641
+      ]
+    },
+    {
+      "line": "dl3",
+      "upper": "",
+      "below": "香一街",
+      "road": 412,
+      "edge": 16,
+      "at": 8255,
+      "lower": 2785,
+      "reach": 100,
+      "level": 587,
+      "support": [
+        7255,
+        0,
+        711
+      ]
+    },
+    {
+      "line": "dl3",
+      "upper": "",
+      "below": "",
+      "road": 412,
+      "edge": 36,
+      "at": 18646,
+      "lower": 411,
+      "reach": 0,
+      "level": 205,
+      "support": [
+        18846,
+        0,
+        457
+      ]
+    },
+    {
+      "line": "dl3",
+      "upper": "",
+      "below": "东北路辅路",
+      "road": 412,
+      "edge": 56,
+      "at": 29037,
+      "lower": 614,
+      "reach": 0,
+      "level": 278,
+      "support": [
+        28437,
+        300,
+        634
+      ]
+    },
+    {
+      "line": "dl3",
+      "upper": "疏港路",
+      "below": "",
+      "road": 615,
+      "edge": 36,
+      "at": 18568,
+      "lower": 411,
+      "reach": 106,
+      "level": 145,
+      "support": [
+        18568,
+        -75,
+        891
+      ]
+    },
+    {
+      "line": "dl3",
+      "upper": "振兴路",
+      "below": "",
+      "road": 1545,
+      "edge": 11,
+      "at": 5522,
+      "lower": 1183,
+      "reach": 0,
+      "level": 331,
+      "support": [
+        5122,
+        0,
+        1047
+      ]
+    },
+    {
+      "line": "dl3",
+      "upper": "华北路",
+      "below": "",
+      "road": 1556,
+      "edge": 16,
+      "at": 8296,
+      "lower": 2505,
+      "reach": 103,
+      "level": 182,
+      "support": [
+        8296,
+        -75,
+        1777
+      ]
+    },
+    {
+      "line": "dl3",
+      "upper": "华北路",
+      "below": "",
+      "road": 1556,
+      "edge": 26,
+      "at": 13482,
+      "lower": 197,
+      "reach": 19,
+      "level": 319,
+      "support": [
+        13382,
+        125,
+        1860
+      ]
+    },
+    {
+      "line": "dl3",
+      "upper": "华北路",
+      "below": "振兴路",
+      "road": 1557,
+      "edge": 126,
+      "at": 65173,
+      "lower": 589,
+      "reach": 74,
+      "level": 382,
+      "support": [
+        65173,
+        -225,
+        1752
+      ]
+    },
+    {
+      "line": "dl3",
+      "upper": "鹤大高速",
+      "below": "",
+      "road": 1586,
+      "edge": 226,
+      "at": 117413,
+      "lower": 1183,
+      "reach": 0,
+      "level": 1008,
+      "support": [
+        117013,
+        275,
+        1396
+      ]
+    },
+    {
+      "line": "dl3",
+      "upper": "鹤大高速",
+      "below": "金泉路",
+      "road": 1587,
+      "edge": 206,
+      "at": 107056,
+      "lower": 2391,
+      "reach": 0,
+      "level": 696,
+      "support": [
+        106256,
+        0,
+        2188
+      ]
+    },
+    {
+      "line": "dl3",
+      "upper": "鹤大高速",
+      "below": "",
+      "road": 1587,
+      "edge": 301,
+      "at": 156426,
+      "lower": 1183,
+      "reach": 72,
+      "level": 965,
+      "support": [
+        156426,
+        -125,
+        1372
+      ]
+    },
+    {
+      "line": "dl3",
+      "upper": "",
+      "below": "振兴路",
+      "road": 2505,
+      "edge": 31,
+      "at": 15919,
+      "lower": 589,
+      "reach": 0,
+      "level": 281,
+      "support": [
+        16319,
+        -375,
+        1612
+      ]
+    },
+    {
+      "line": "dl3",
+      "upper": "龙华路",
+      "below": "振兴路",
+      "road": 2620,
+      "edge": 21,
+      "at": 10885,
+      "lower": 3,
+      "reach": 0,
+      "level": 514,
+      "support": [
+        10185,
+        0,
+        762
+      ]
+    },
+    {
+      "line": "dl3",
+      "upper": "东北路",
+      "below": "东北路",
+      "road": 3106,
+      "edge": 26,
+      "at": 13486,
+      "lower": 3100,
+      "reach": 44,
+      "level": 760,
+      "support": [
+        12586,
+        -225,
+        603
+      ]
+    },
+    {
+      "line": "dl3",
+      "upper": "东北路",
+      "below": "海达广场",
+      "road": 3106,
+      "edge": 36,
+      "at": 18673,
+      "lower": 2745,
+      "reach": 0,
+      "level": 628,
+      "support": [
+        18873,
+        0,
+        787
+      ]
+    },
+    {
+      "line": "dl3b",
+      "upper": "鹤大高速",
+      "below": "",
+      "road": 453,
+      "edge": 66,
+      "at": 34254,
+      "lower": 18,
+      "reach": 0,
+      "level": 170,
+      "support": [
+        34254,
+        -275,
+        6856
+      ]
+    },
+    {
+      "line": "dl13",
+      "upper": "沈海高速",
+      "below": "国泰路",
+      "road": 233,
+      "edge": 6,
+      "at": 2969,
+      "lower": 345,
+      "reach": 0,
+      "level": 200,
+      "support": [
+        2569,
+        0,
+        1629
+      ]
+    },
+    {
+      "line": "dl202",
+      "upper": "河口湾大桥",
+      "below": "聚贤路",
+      "road": 1750,
+      "edge": 56,
+      "at": 28887,
+      "lower": 1580,
+      "reach": 0,
+      "level": 683,
+      "support": [
+        29287,
+        0,
+        830
+      ]
+    },
+    {
+      "line": "dl202",
+      "upper": "河口湾大桥",
+      "below": "黄浦路",
+      "road": 1750,
+      "edge": 91,
+      "at": 46941,
+      "lower": 6,
+      "reach": 23,
+      "level": 497,
+      "support": [
+        46941,
+        125,
+        1068
+      ]
+    },
+    {
+      "line": "dl202",
+      "upper": "河口湾大桥",
+      "below": "黄浦路",
+      "road": 1750,
+      "edge": 96,
+      "at": 49520,
+      "lower": 6,
+      "reach": 0,
+      "level": 462,
+      "support": [
+        49520,
+        225,
+        1093
+      ]
+    },
+    {
+      "line": "dl202",
+      "upper": "河口湾大桥",
+      "below": "黄浦路",
+      "road": 1750,
+      "edge": 101,
+      "at": 52099,
+      "lower": 6,
+      "reach": 0,
+      "level": 466,
+      "support": [
+        52099,
+        350,
+        1106
+      ]
+    },
+    {
+      "line": "dl202",
+      "upper": "河口湾大桥",
+      "below": "黄浦路",
+      "road": 1750,
+      "edge": 106,
+      "at": 54678,
+      "lower": 6,
+      "reach": 0,
+      "level": 507,
+      "support": [
+        54278,
+        350,
+        1086
+      ]
+    },
+    {
+      "line": "dl202",
+      "upper": "河口湾大桥",
+      "below": "黄浦路",
+      "road": 1750,
+      "edge": 111,
+      "at": 57257,
+      "lower": 6,
+      "reach": 0,
+      "level": 450,
+      "support": [
+        57257,
+        300,
+        1098
+      ]
+    },
+    {
+      "line": "dl202",
+      "upper": "河口湾大桥",
+      "below": "旅顺南路",
+      "road": 1752,
+      "edge": 111,
+      "at": 57684,
+      "lower": 1888,
+      "reach": 0,
+      "level": 642,
+      "support": [
+        58084,
+        -225,
+        927
+      ]
+    },
+    {
+      "line": "dl202",
+      "upper": "河口湾大桥",
+      "below": "旅顺南路",
+      "road": 1752,
+      "edge": 116,
+      "at": 60282,
+      "lower": 1888,
+      "reach": 0,
+      "level": 611,
+      "support": [
+        60282,
+        -125,
+        960
+      ]
+    },
+    {
+      "line": "qd11",
+      "upper": "滨海公路",
+      "below": "",
+      "road": 5,
+      "edge": 26,
+      "at": 13394,
+      "lower": 839,
+      "reach": 0,
+      "level": 461,
+      "support": [
+        13094,
+        0,
+        3884
+      ]
+    },
+    {
+      "line": "qd11",
+      "upper": "松岭路",
+      "below": "九水东路",
+      "road": 936,
+      "edge": 11,
+      "at": 5626,
+      "lower": 36,
+      "reach": 58,
+      "level": 247,
+      "support": [
+        5726,
+        0,
+        6974
+      ]
+    },
+    {
+      "line": "qd11",
+      "upper": "松岭路",
+      "below": "九水东路",
+      "road": 937,
+      "edge": 6,
+      "at": 3098,
+      "lower": 36,
+      "reach": 0,
+      "level": 249,
+      "support": [
+        2698,
+        0,
+        6991
+      ]
+    },
+    {
+      "line": "qd11",
+      "upper": "",
+      "below": "九水东路",
+      "road": 1010,
+      "edge": 11,
+      "at": 5468,
+      "lower": 36,
+      "reach": 0,
+      "level": 237,
+      "support": [
+        5668,
+        0,
+        6917
+      ]
+    },
+    {
+      "line": "qd11",
+      "upper": "",
+      "below": "九水东路",
+      "road": 1011,
+      "edge": 6,
+      "at": 3096,
+      "lower": 36,
+      "reach": 109,
+      "level": 221,
+      "support": [
+        2996,
+        0,
+        6979
+      ]
+    },
+    {
+      "line": "cq1",
+      "upper": "",
+      "below": "",
+      "road": 578,
+      "edge": 11,
+      "at": 5587,
+      "lower": 659,
+      "reach": 72,
+      "level": 351,
+      "support": [
+        6887,
+        0,
+        20719
+      ]
+    },
+    {
+      "line": "cq1",
+      "upper": "",
+      "below": "嘉勤路",
+      "road": 616,
+      "edge": 56,
+      "at": 28985,
+      "lower": 809,
+      "reach": 21,
+      "level": 937,
+      "support": [
+        28885,
+        225,
+        20905
+      ]
+    },
+    {
+      "line": "cq1",
+      "upper": "",
+      "below": "",
+      "road": 782,
+      "edge": 6,
+      "at": 3068,
+      "lower": 660,
+      "reach": 0,
+      "level": 323,
+      "support": [
+        2568,
+        175,
+        20537
+      ]
+    },
+    {
+      "line": "cq1",
+      "upper": "杨双路",
+      "below": "",
+      "road": 811,
+      "edge": 31,
+      "at": 15841,
+      "lower": 513,
+      "reach": 0,
+      "level": 294,
+      "support": [
+        16041,
+        275,
+        20069
+      ]
+    },
+    {
+      "line": "cq1",
+      "upper": "西双大道",
+      "below": "垄安大道",
+      "road": 814,
+      "edge": 31,
+      "at": 16059,
+      "lower": 783,
+      "reach": 5,
+      "level": 353,
+      "support": [
+        16259,
+        0,
+        28524
+      ]
+    },
+    {
+      "line": "cq1",
+      "upper": "西双大道",
+      "below": "滨河路",
+      "road": 815,
+      "edge": 11,
+      "at": 5696,
+      "lower": 680,
+      "reach": 0,
+      "level": 422,
+      "support": [
+        5396,
+        375,
+        28241
+      ]
+    },
+    {
+      "line": "cq1",
+      "upper": "西双大道",
+      "below": "垄安大道",
+      "road": 815,
+      "edge": 71,
+      "at": 36763,
+      "lower": 784,
+      "reach": 15,
+      "level": 347,
+      "support": [
+        36563,
+        0,
+        28551
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "",
+      "road": 763,
+      "edge": 6,
+      "at": 3108,
+      "lower": 403,
+      "reach": 0,
+      "level": 308,
+      "support": [
+        3508,
+        0,
+        26578
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "",
+      "road": 764,
+      "edge": 11,
+      "at": 5384,
+      "lower": 411,
+      "reach": 0,
+      "level": 501,
+      "support": [
+        5684,
+        0,
+        27015
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "",
+      "road": 765,
+      "edge": 6,
+      "at": 2983,
+      "lower": 403,
+      "reach": 57,
+      "level": 327,
+      "support": [
+        3083,
+        -75,
+        26558
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "",
+      "road": 766,
+      "edge": 31,
+      "at": 15955,
+      "lower": 763,
+      "reach": 0,
+      "level": 575,
+      "support": [
+        16155,
+        75,
+        26637
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "兰海高速",
+      "road": 766,
+      "edge": 41,
+      "at": 21097,
+      "lower": 1554,
+      "reach": 25,
+      "level": 488,
+      "support": [
+        20997,
+        -75,
+        26623
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "兰海高速",
+      "road": 767,
+      "edge": 36,
+      "at": 18374,
+      "lower": 360,
+      "reach": 0,
+      "level": 407,
+      "support": [
+        17674,
+        0,
+        26858
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "",
+      "road": 768,
+      "edge": 6,
+      "at": 3116,
+      "lower": 411,
+      "reach": 0,
+      "level": 524,
+      "support": [
+        3416,
+        0,
+        27038
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "兰海高速",
+      "road": 769,
+      "edge": 11,
+      "at": 5575,
+      "lower": 362,
+      "reach": 95,
+      "level": 383,
+      "support": [
+        5475,
+        0,
+        26670
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "金中大道",
+      "road": 771,
+      "edge": 51,
+      "at": 26331,
+      "lower": 2083,
+      "reach": 0,
+      "level": 477,
+      "support": [
+        25931,
+        -75,
+        25908
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "",
+      "road": 771,
+      "edge": 61,
+      "at": 31523,
+      "lower": 430,
+      "reach": 0,
+      "level": 322,
+      "support": [
+        31023,
+        0,
+        25947
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "中顺大道",
+      "road": 779,
+      "edge": 6,
+      "at": 2862,
+      "lower": 2145,
+      "reach": 0,
+      "level": 166,
+      "support": [
+        1662,
+        0,
+        28466
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "中顺大道",
+      "road": 780,
+      "edge": 16,
+      "at": 8198,
+      "lower": 2144,
+      "reach": 0,
+      "level": 265,
+      "support": [
+        7598,
+        75,
+        28799
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "",
+      "road": 782,
+      "edge": 6,
+      "at": 3079,
+      "lower": 538,
+      "reach": 91,
+      "level": 366,
+      "support": [
+        3079,
+        75,
+        25806
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "",
+      "road": 782,
+      "edge": 31,
+      "at": 15822,
+      "lower": 82,
+      "reach": 0,
+      "level": 168,
+      "support": [
+        15322,
+        0,
+        26215
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "箭河路",
+      "road": 786,
+      "edge": 6,
+      "at": 3113,
+      "lower": 1677,
+      "reach": 0,
+      "level": 381,
+      "support": [
+        4013,
+        0,
+        20764
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "奥体东路",
+      "road": 787,
+      "edge": 16,
+      "at": 8218,
+      "lower": 2225,
+      "reach": 0,
+      "level": 298,
+      "support": [
+        7718,
+        0,
+        28576
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "箭河路",
+      "road": 788,
+      "edge": 11,
+      "at": 5599,
+      "lower": 1676,
+      "reach": 0,
+      "level": 1287,
+      "support": [
+        5799,
+        0,
+        20429
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "",
+      "road": 788,
+      "edge": 16,
+      "at": 8138,
+      "lower": 2403,
+      "reach": 0,
+      "level": 1790,
+      "support": [
+        8338,
+        0,
+        19980
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "",
+      "road": 789,
+      "edge": 6,
+      "at": 3052,
+      "lower": 2403,
+      "reach": 0,
+      "level": 710,
+      "support": [
+        2852,
+        0,
+        20245
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "箭河路",
+      "road": 789,
+      "edge": 36,
+      "at": 18333,
+      "lower": 1676,
+      "reach": 63,
+      "level": 1502,
+      "support": [
+        18233,
+        0,
+        20447
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "",
+      "road": 827,
+      "edge": 11,
+      "at": 5701,
+      "lower": 1994,
+      "reach": 0,
+      "level": 825,
+      "support": [
+        6201,
+        0,
+        19060
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "",
+      "road": 836,
+      "edge": 6,
+      "at": 3105,
+      "lower": 693,
+      "reach": 18,
+      "level": 1393,
+      "support": [
+        2605,
+        0,
+        21239
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "上清寺路",
+      "road": 836,
+      "edge": 21,
+      "at": 10868,
+      "lower": 1961,
+      "reach": 82,
+      "level": 1410,
+      "support": [
+        10768,
+        -75,
+        21236
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "",
+      "road": 842,
+      "edge": 41,
+      "at": 20904,
+      "lower": 725,
+      "reach": 0,
+      "level": 232,
+      "support": [
+        21304,
+        0,
+        20385
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "",
+      "below": "北区路",
+      "road": 850,
+      "edge": 11,
+      "at": 5653,
+      "lower": 2355,
+      "reach": 0,
+      "level": 1414,
+      "support": [
+        6353,
+        -75,
+        20072
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "兰海高速",
+      "below": "",
+      "road": 1553,
+      "edge": 6,
+      "at": 2990,
+      "lower": 403,
+      "reach": 0,
+      "level": 270,
+      "support": [
+        2690,
+        475,
+        26664
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "兰海高速",
+      "below": "西城大道",
+      "road": 1553,
+      "edge": 11,
+      "at": 5482,
+      "lower": 1611,
+      "reach": 0,
+      "level": 463,
+      "support": [
+        5482,
+        475,
+        26525
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "兰海高速",
+      "below": "西城大道",
+      "road": 1554,
+      "edge": 11,
+      "at": 5705,
+      "lower": 1611,
+      "reach": 0,
+      "level": 439,
+      "support": [
+        5705,
+        -425,
+        26542
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "兰海高速",
+      "below": "",
+      "road": 1554,
+      "edge": 16,
+      "at": 8298,
+      "lower": 403,
+      "reach": 0,
+      "level": 282,
+      "support": [
+        8298,
+        -275,
+        26622
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "龙泉路",
+      "below": "",
+      "road": 1571,
+      "edge": 41,
+      "at": 21239,
+      "lower": 547,
+      "reach": 0,
+      "level": 390,
+      "support": [
+        21039,
+        225,
+        26672
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "龙泉路",
+      "below": "",
+      "road": 1571,
+      "edge": 51,
+      "at": 26418,
+      "lower": 536,
+      "reach": 0,
+      "level": 432,
+      "support": [
+        26418,
+        225,
+        26333
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "龙泉路",
+      "below": "",
+      "road": 1571,
+      "edge": 56,
+      "at": 29008,
+      "lower": 536,
+      "reach": 16,
+      "level": 391,
+      "support": [
+        29008,
+        -175,
+        26135
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "龙泉路",
+      "below": "",
+      "road": 1572,
+      "edge": 56,
+      "at": 28933,
+      "lower": 536,
+      "reach": 0,
+      "level": 501,
+      "support": [
+        28733,
+        225,
+        26389
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "龙泉路",
+      "below": "",
+      "road": 1572,
+      "edge": 66,
+      "at": 34100,
+      "lower": 547,
+      "reach": 45,
+      "level": 343,
+      "support": [
+        34100,
+        125,
+        26767
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "龙泉路",
+      "below": "",
+      "road": 1572,
+      "edge": 71,
+      "at": 36683,
+      "lower": 547,
+      "reach": 55,
+      "level": 298,
+      "support": [
+        36683,
+        -125,
+        26831
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "西城大道",
+      "below": "",
+      "road": 1688,
+      "edge": 46,
+      "at": 23919,
+      "lower": 1668,
+      "reach": 0,
+      "level": 941,
+      "support": [
+        23319,
+        -225,
+        26314
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "西城大道",
+      "below": "",
+      "road": 1690,
+      "edge": 21,
+      "at": 10820,
+      "lower": 409,
+      "reach": 2,
+      "level": 672,
+      "support": [
+        10920,
+        225,
+        26323
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "西城大道",
+      "below": "",
+      "road": 1690,
+      "edge": 41,
+      "at": 21125,
+      "lower": 1668,
+      "reach": 0,
+      "level": 813,
+      "support": [
+        20925,
+        -225,
+        26348
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "西城大道",
+      "below": "中顺大道",
+      "road": 1704,
+      "edge": 6,
+      "at": 2997,
+      "lower": 2145,
+      "reach": 30,
+      "level": 217,
+      "support": [
+        2797,
+        0,
+        28439
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "西城大道",
+      "below": "",
+      "road": 1704,
+      "edge": 16,
+      "at": 7993,
+      "lower": 522,
+      "reach": 0,
+      "level": 187,
+      "support": [
+        8293,
+        -175,
+        28264
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "西城大道",
+      "below": "中顺大道",
+      "road": 1705,
+      "edge": 11,
+      "at": 5523,
+      "lower": 2144,
+      "reach": 0,
+      "level": 368,
+      "support": [
+        6123,
+        -125,
+        28353
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "西城大道",
+      "below": "",
+      "road": 1705,
+      "edge": 16,
+      "at": 8034,
+      "lower": 556,
+      "reach": 0,
+      "level": 177,
+      "support": [
+        7834,
+        175,
+        28452
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "锦龙路",
+      "below": "",
+      "road": 2096,
+      "edge": 36,
+      "at": 18643,
+      "lower": 536,
+      "reach": 0,
+      "level": 330,
+      "support": [
+        18643,
+        175,
+        26648
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "锦龙路",
+      "below": "",
+      "road": 2096,
+      "edge": 51,
+      "at": 26411,
+      "lower": 547,
+      "reach": 63,
+      "level": 359,
+      "support": [
+        26411,
+        125,
+        26538
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "火炬大道",
+      "below": "",
+      "road": 2175,
+      "edge": 46,
+      "at": 23720,
+      "lower": 82,
+      "reach": 0,
+      "level": 250,
+      "support": [
+        23120,
+        -225,
+        26213
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "火炬大道",
+      "below": "",
+      "road": 2175,
+      "edge": 51,
+      "at": 26297,
+      "lower": 998,
+      "reach": 49,
+      "level": 252,
+      "support": [
+        26197,
+        -75,
+        26224
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "火炬大道",
+      "below": "",
+      "road": 2175,
+      "edge": 56,
+      "at": 28876,
+      "lower": 547,
+      "reach": 0,
+      "level": 335,
+      "support": [
+        28876,
+        225,
+        26387
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "谢家湾正街",
+      "below": "龙腾大道",
+      "road": 2250,
+      "edge": 16,
+      "at": 8195,
+      "lower": 1544,
+      "reach": 109,
+      "level": 875,
+      "support": [
+        8095,
+        0,
+        25955
+      ]
+    },
+    {
+      "line": "cq2",
+      "upper": "魁星桥",
+      "below": "嘉陵江滨江路",
+      "road": 2288,
+      "edge": 41,
+      "at": 20983,
+      "lower": 1954,
+      "reach": 0,
+      "level": 626,
+      "support": [
+        20183,
+        -75,
+        19765
+      ]
+    },
+    {
+      "line": "cq3",
+      "upper": "嘉陵江大桥",
+      "below": "牛角沱站内单轨2",
+      "road": 35,
+      "edge": 6,
+      "at": 3106,
+      "lower": "牛角沱站内单轨2",
+      "reach": 5,
+      "level": 1062,
+      "support": [
+        2906,
+        0,
+        18235
+      ]
+    },
+    {
+      "line": "cq3",
+      "upper": "嘉陵江大桥",
+      "below": "北滨一路",
+      "road": 35,
+      "edge": 86,
+      "at": 44514,
+      "lower": 3127,
+      "reach": 0,
+      "level": 2800,
+      "support": [
+        44014,
+        0,
+        18538
+      ]
+    },
+    {
+      "line": "cq3",
+      "upper": "嘉陵江大桥",
+      "below": "御龙路",
+      "road": 35,
+      "edge": 106,
+      "at": 54863,
+      "lower": 3080,
+      "reach": 0,
+      "level": 546,
+      "support": [
+        55163,
+        0,
+        20887
+      ]
+    },
+    {
+      "line": "cq3",
+      "upper": "",
+      "below": "箭河路",
+      "road": 1374,
+      "edge": 6,
+      "at": 3113,
+      "lower": 2664,
+      "reach": 0,
+      "level": 389,
+      "support": [
+        4013,
+        0,
+        20764
+      ]
+    },
+    {
+      "line": "cq3",
+      "upper": "",
+      "below": "",
+      "road": 1377,
+      "edge": 6,
+      "at": 3052,
+      "lower": 3492,
+      "reach": 0,
+      "level": 645,
+      "support": [
+        2852,
+        -75,
+        20256
+      ]
+    },
+    {
+      "line": "cq3",
+      "upper": "",
+      "below": "大田坝街",
+      "road": 1422,
+      "edge": 66,
+      "at": 34135,
+      "lower": 3150,
+      "reach": 0,
+      "level": 2880,
+      "support": [
+        34635,
+        75,
+        20207
+      ]
+    },
+    {
+      "line": "cq3",
+      "upper": "",
+      "below": "金兴大道",
+      "road": 1452,
+      "edge": 31,
+      "at": 16042,
+      "lower": 2604,
+      "reach": 0,
+      "level": 313,
+      "support": [
+        16242,
+        0,
+        37362
+      ]
+    },
+    {
+      "line": "cq3",
+      "upper": "",
+      "below": "海峡路",
+      "road": 1464,
+      "edge": 6,
+      "at": 2958,
+      "lower": 726,
+      "reach": 0,
+      "level": 345,
+      "support": [
+        3458,
+        0,
+        27099
+      ]
+    },
+    {
+      "line": "cq3",
+      "upper": "",
+      "below": "烟雨路",
+      "road": 1465,
+      "edge": 36,
+      "at": 18602,
+      "lower": 2883,
+      "reach": 0,
+      "level": 884,
+      "support": [
+        18202,
+        75,
+        26408
+      ]
+    },
+    {
+      "line": "cq3",
+      "upper": "",
+      "below": "",
+      "road": 1470,
+      "edge": 16,
+      "at": 8156,
+      "lower": 2546,
+      "reach": 11,
+      "level": 407,
+      "support": [
+        9756,
+        -75,
+        42431
+      ]
+    },
+    {
+      "line": "cq3",
+      "upper": "",
+      "below": "渝都大道",
+      "road": 1470,
+      "edge": 26,
+      "at": 13250,
+      "lower": 2525,
+      "reach": 0,
+      "level": 439,
+      "support": [
+        13550,
+        -75,
+        42250
+      ]
+    },
+    {
+      "line": "cq3",
+      "upper": "",
+      "below": "",
+      "road": 1472,
+      "edge": 6,
+      "at": 3073,
+      "lower": 1323,
+      "reach": 0,
+      "level": 786,
+      "support": [
+        3373,
+        0,
+        41584
+      ]
+    },
+    {
+      "line": "cq3",
+      "upper": "启航路",
+      "below": "渝都大道",
+      "road": 2547,
+      "edge": 6,
+      "at": 3086,
+      "lower": 2525,
+      "reach": 96,
+      "level": 267,
+      "support": [
+        4086,
+        75,
+        42995
+      ]
+    },
+    {
+      "line": "cq3",
+      "upper": "启航路",
+      "below": "渝都大道",
+      "road": 2548,
+      "edge": 6,
+      "at": 3070,
+      "lower": 2525,
+      "reach": 0,
+      "level": 247,
+      "support": [
+        2470,
+        0,
+        43063
+      ]
+    },
+    {
+      "line": "cq3",
+      "upper": "金渝大道",
+      "below": "渝都大道",
+      "road": 2590,
+      "edge": 6,
+      "at": 2971,
+      "lower": 2524,
+      "reach": 0,
+      "level": 350,
+      "support": [
+        2271,
+        0,
+        30099
+      ]
+    },
+    {
+      "line": "cq3",
+      "upper": "金渝大道",
+      "below": "渝都大道",
+      "road": 2590,
+      "edge": 11,
+      "at": 5448,
+      "lower": 2523,
+      "reach": 0,
+      "level": 290,
+      "support": [
+        5848,
+        0,
+        30095
+      ]
+    },
+    {
+      "line": "cq3",
+      "upper": "金渝大道",
+      "below": "渝都大道",
+      "road": 2591,
+      "edge": 6,
+      "at": 2971,
+      "lower": 2523,
+      "reach": 0,
+      "level": 346,
+      "support": [
+        2271,
+        0,
+        30101
+      ]
+    },
+    {
+      "line": "cq3",
+      "upper": "金渝大道",
+      "below": "渝都大道",
+      "road": 2591,
+      "edge": 11,
+      "at": 5448,
+      "lower": 2524,
+      "reach": 0,
+      "level": 340,
+      "support": [
+        5848,
+        0,
+        30160
+      ]
+    },
+    {
+      "line": "cq3b",
+      "upper": "",
+      "below": "双凤路",
+      "road": 166,
+      "edge": 6,
+      "at": 3065,
+      "lower": 648,
+      "reach": 0,
+      "level": 157,
+      "support": [
+        3265,
+        0,
+        41178
+      ]
+    },
+    {
+      "line": "cq3b",
+      "upper": "",
+      "below": "双凤路",
+      "road": 167,
+      "edge": 6,
+      "at": 3018,
+      "lower": 648,
+      "reach": 0,
+      "level": 160,
+      "support": [
+        3318,
+        0,
+        41145
+      ]
+    },
+    {
+      "line": "cq3b",
+      "upper": "",
+      "below": "双凤路",
+      "road": 168,
+      "edge": 6,
+      "at": 3048,
+      "lower": 648,
+      "reach": 0,
+      "level": 186,
+      "support": [
+        2148,
+        0,
+        41054
+      ]
+    },
+    {
+      "line": "cq3b",
+      "upper": "",
+      "below": "双凤路",
+      "road": 169,
+      "edge": 6,
+      "at": 2877,
+      "lower": 648,
+      "reach": 0,
+      "level": 199,
+      "support": [
+        2277,
+        0,
+        40945
+      ]
+    },
+    {
+      "line": "cq3b",
+      "upper": "举人坝大桥",
+      "below": "",
+      "road": 582,
+      "edge": 31,
+      "at": 15861,
+      "lower": 537,
+      "reach": 0,
+      "level": 1084,
+      "support": [
+        15461,
+        0,
+        32779
+      ]
+    },
+    {
+      "line": "cq3b",
+      "upper": "渝都大道",
+      "below": "",
+      "road": 650,
+      "edge": 6,
+      "at": 3006,
+      "lower": 33,
+      "reach": 0,
+      "level": 171,
+      "support": [
+        3406,
+        -225,
+        41111
+      ]
+    },
+    {
+      "line": "cq3b",
+      "upper": "渝都大道",
+      "below": "",
+      "road": 651,
+      "edge": 6,
+      "at": 3058,
+      "lower": 33,
+      "reach": 0,
+      "level": 176,
+      "support": [
+        2158,
+        -175,
+        41094
+      ]
+    },
+    {
+      "line": "cq4",
+      "upper": "",
+      "below": "龙兴石门大桥",
+      "road": 65,
+      "edge": 6,
+      "at": 2880,
+      "lower": 1141,
+      "reach": 0,
+      "level": 276,
+      "support": [
+        3880,
+        75,
+        22545
+      ]
+    },
+    {
+      "line": "cq5",
+      "upper": "",
+      "below": "益胜路",
+      "road": 745,
+      "edge": 6,
+      "at": 3065,
+      "lower": 3377,
+      "reach": 0,
+      "level": 211,
+      "support": [
+        3265,
+        75,
+        24457
+      ]
+    },
+    {
+      "line": "cq5",
+      "upper": "",
+      "below": "",
+      "road": 801,
+      "edge": 26,
+      "at": 13401,
+      "lower": 798,
+      "reach": 30,
+      "level": 263,
+      "support": [
+        13901,
+        75,
+        21210
+      ]
+    },
+    {
+      "line": "cq5",
+      "upper": "",
+      "below": "益胜路",
+      "road": 3342,
+      "edge": 6,
+      "at": 3023,
+      "lower": 3377,
+      "reach": 0,
+      "level": 386,
+      "support": [
+        3523,
+        175,
+        24595
+      ]
+    },
+    {
+      "line": "cq5",
+      "upper": "",
+      "below": "益胜路",
+      "road": 3342,
+      "edge": 11,
+      "at": 5542,
+      "lower": 3607,
+      "reach": 0,
+      "level": 344,
+      "support": [
+        5842,
+        125,
+        25121
+      ]
+    },
+    {
+      "line": "cq6",
+      "upper": "",
+      "below": "冯时行路",
+      "road": 685,
+      "edge": 6,
+      "at": 3105,
+      "lower": 2504,
+      "reach": 0,
+      "level": 752,
+      "support": [
+        2705,
+        0,
+        23504
+      ]
+    },
+    {
+      "line": "cq6",
+      "upper": "重庆绕城高速",
+      "below": "",
+      "road": 2084,
+      "edge": 11,
+      "at": 5679,
+      "lower": 686,
+      "reach": 0,
+      "level": 1468,
+      "support": [
+        5479,
+        -75,
+        23889
+      ]
+    },
+    {
+      "line": "cq6",
+      "upper": "重庆绕城高速",
+      "below": "",
+      "road": 2085,
+      "edge": 11,
+      "at": 5557,
+      "lower": 69,
+      "reach": 82,
+      "level": 887,
+      "support": [
+        5557,
+        275,
+        24054
+      ]
+    },
+    {
+      "line": "cq6",
+      "upper": "嘉陵江滨江路",
+      "below": "嘉陵江滨江路",
+      "road": 2315,
+      "edge": 71,
+      "at": 36806,
+      "lower": 2441,
+      "reach": 85,
+      "level": 300,
+      "support": [
+        36806,
+        75,
+        16205
+      ]
+    },
+    {
+      "line": "cq6",
+      "upper": "广福大道",
+      "below": "茶园路",
+      "road": 3169,
+      "edge": 21,
+      "at": 10589,
+      "lower": 3010,
+      "reach": 0,
+      "level": 809,
+      "support": [
+        10789,
+        -175,
+        21905
+      ]
+    },
+    {
+      "line": "cq6",
+      "upper": "冯时行路",
+      "below": "",
+      "road": 3375,
+      "edge": 31,
+      "at": 16105,
+      "lower": 2988,
+      "reach": 75,
+      "level": 320,
+      "support": [
+        16105,
+        -75,
+        20077
+      ]
+    },
+    {
+      "line": "cq6",
+      "upper": "冯时行路",
+      "below": "",
+      "road": 3376,
+      "edge": 16,
+      "at": 8257,
+      "lower": 2989,
+      "reach": 20,
+      "level": 284,
+      "support": [
+        8257,
+        -125,
+        20192
+      ]
+    },
+    {
+      "line": "cq6b",
+      "upper": "广福大道",
+      "below": "茶园路",
+      "road": 393,
+      "edge": 6,
+      "at": 3099,
+      "lower": 334,
+      "reach": 0,
+      "level": 889,
+      "support": [
+        2699,
+        75,
+        21890
+      ]
+    },
+    {
+      "line": "cq6b",
+      "upper": "广福大道",
+      "below": "茶园路",
+      "road": 394,
+      "edge": 21,
+      "at": 10589,
+      "lower": 334,
+      "reach": 0,
+      "level": 807,
+      "support": [
+        10789,
+        -75,
+        21961
+      ]
+    },
+    {
+      "line": "cq9",
+      "upper": "",
+      "below": "瑞天路",
+      "road": 378,
+      "edge": 26,
+      "at": 13438,
+      "lower": 2037,
+      "reach": 0,
+      "level": 751,
+      "support": [
+        13238,
+        0,
+        20689
+      ]
+    },
+    {
+      "line": "cq9",
+      "upper": "",
+      "below": "瑞天路",
+      "road": 383,
+      "edge": 51,
+      "at": 26227,
+      "lower": 2037,
+      "reach": 0,
+      "level": 1291,
+      "support": [
+        26527,
+        75,
+        20559
+      ]
+    },
+    {
+      "line": "cq9",
+      "upper": "",
+      "below": "",
+      "road": 386,
+      "edge": 21,
+      "at": 10795,
+      "lower": 390,
+      "reach": 0,
+      "level": 1526,
+      "support": [
+        10295,
+        0,
+        20956
+      ]
+    },
+    {
+      "line": "cq9",
+      "upper": "",
+      "below": "北滨一路",
+      "road": 388,
+      "edge": 26,
+      "at": 13259,
+      "lower": 2201,
+      "reach": 0,
+      "level": 1020,
+      "support": [
+        13959,
+        75,
+        18592
+      ]
+    },
+    {
+      "line": "cq9",
+      "upper": "",
+      "below": "",
+      "road": 388,
+      "edge": 36,
+      "at": 18332,
+      "lower": 385,
+      "reach": 0,
+      "level": 267,
+      "support": [
+        17332,
+        75,
+        18946
+      ]
+    },
+    {
+      "line": "cq9",
+      "upper": "",
+      "below": "",
+      "road": 1099,
+      "edge": 11,
+      "at": 5695,
+      "lower": 1077,
+      "reach": 64,
+      "level": 190,
+      "support": [
+        5695,
+        125,
+        18822
+      ]
+    },
+    {
+      "line": "cq9",
+      "upper": "四纵线",
+      "below": "北滨一路",
+      "road": 1146,
+      "edge": 111,
+      "at": 57605,
+      "lower": 2198,
+      "reach": 0,
+      "level": 4514,
+      "support": [
+        58005,
+        0,
+        18789
+      ]
+    },
+    {
+      "line": "cq9",
+      "upper": "四纵线",
+      "below": "北滨一路",
+      "road": 1146,
+      "edge": 116,
+      "at": 60199,
+      "lower": 2201,
+      "reach": 0,
+      "level": 3962,
+      "support": [
+        60399,
+        0,
+        19303
+      ]
+    },
+    {
+      "line": "cq9",
+      "upper": "四纵线",
+      "below": "",
+      "road": 1146,
+      "edge": 126,
+      "at": 65389,
+      "lower": 583,
+      "reach": 69,
+      "level": 900,
+      "support": [
+        65289,
+        0,
+        22466
+      ]
+    },
+    {
+      "line": "cq9",
+      "upper": "四纵线",
+      "below": "北滨一路",
+      "road": 1147,
+      "edge": 21,
+      "at": 10901,
+      "lower": 2201,
+      "reach": 0,
+      "level": 4118,
+      "support": [
+        10401,
+        0,
+        19182
+      ]
+    },
+    {
+      "line": "cq9",
+      "upper": "四纵线",
+      "below": "北滨一路",
+      "road": 1147,
+      "edge": 26,
+      "at": 13496,
+      "lower": 2198,
+      "reach": 0,
+      "level": 4664,
+      "support": [
+        12696,
+        -75,
+        18656
+      ]
+    },
+    {
+      "line": "cq9",
+      "upper": "南北大道",
+      "below": "李子坝正街",
+      "road": 2803,
+      "edge": 6,
+      "at": 3069,
+      "lower": 2284,
+      "reach": 72,
+      "level": 452,
+      "support": [
+        3169,
+        0,
+        21423
+      ]
+    },
+    {
+      "line": "cq9",
+      "upper": "南北大道",
+      "below": "",
+      "road": 2804,
+      "edge": 26,
+      "at": 13470,
+      "lower": 568,
+      "reach": 36,
+      "level": 347,
+      "support": [
+        12970,
+        525,
+        21462
+      ]
+    },
+    {
+      "line": "cq15",
+      "upper": "",
+      "below": "鼎新大道",
+      "road": 494,
+      "edge": 11,
+      "at": 5564,
+      "lower": 1823,
+      "reach": 0,
+      "level": 265,
+      "support": [
+        5164,
+        75,
+        23648
+      ]
+    },
+    {
+      "line": "cq15",
+      "upper": "",
+      "below": "鼎新大道",
+      "road": 494,
+      "edge": 16,
+      "at": 8084,
+      "lower": 1824,
+      "reach": 14,
+      "level": 220,
+      "support": [
+        7984,
+        0,
+        23669
+      ]
+    },
+    {
+      "line": "cq15",
+      "upper": "",
+      "below": "",
+      "road": 497,
+      "edge": 6,
+      "at": 3073,
+      "lower": 718,
+      "reach": 104,
+      "level": 438,
+      "support": [
+        3073,
+        -75,
+        21051
+      ]
+    },
+    {
+      "line": "cq15",
+      "upper": "",
+      "below": "",
+      "road": 498,
+      "edge": 11,
+      "at": 5673,
+      "lower": 718,
+      "reach": 0,
+      "level": 810,
+      "support": [
+        4573,
+        -75,
+        22079
+      ]
+    },
+    {
+      "line": "cq15",
+      "upper": "鼎新大道",
+      "below": "",
+      "road": 1821,
+      "edge": 111,
+      "at": 57599,
+      "lower": 718,
+      "reach": 103,
+      "level": 1317,
+      "support": [
+        57699,
+        0,
+        22042
+      ]
+    },
+    {
+      "line": "cq15",
+      "upper": "鼎新大道",
+      "below": "",
+      "road": 1822,
+      "edge": 11,
+      "at": 5696,
+      "lower": 498,
+      "reach": 57,
+      "level": 658,
+      "support": [
+        5696,
+        125,
+        22157
+      ]
+    },
+    {
+      "line": "cq18",
+      "upper": "",
+      "below": "益胜路",
+      "road": 12,
+      "edge": 6,
+      "at": 3065,
+      "lower": 771,
+      "reach": 0,
+      "level": 227,
+      "support": [
+        3265,
+        75,
+        24533
+      ]
+    },
+    {
+      "line": "cq18",
+      "upper": "花溪河大桥",
+      "below": "马王坪正街",
+      "road": 205,
+      "edge": 81,
+      "at": 42100,
+      "lower": 202,
+      "reach": 0,
+      "level": 683,
+      "support": [
+        43100,
+        -125,
+        20215
+      ]
+    },
+    {
+      "line": "cq18",
+      "upper": "花溪河大桥",
+      "below": "",
+      "road": 808,
+      "edge": 6,
+      "at": 3110,
+      "lower": 95,
+      "reach": 0,
+      "level": 703,
+      "support": [
+        3610,
+        75,
+        19760
+      ]
+    },
+    {
+      "line": "cqloop",
+      "upper": "",
+      "below": "光电路",
+      "road": 705,
+      "edge": 46,
+      "at": 23712,
+      "lower": 2815,
+      "reach": 0,
+      "level": 786,
+      "support": [
+        25012,
+        0,
+        25562
+      ]
+    },
+    {
+      "line": "cqloop",
+      "upper": "",
+      "below": "烟雨路",
+      "road": 737,
+      "edge": 36,
+      "at": 18602,
+      "lower": 2128,
+      "reach": 0,
+      "level": 485,
+      "support": [
+        18202,
+        75,
+        26408
+      ]
+    },
+    {
+      "line": "cqloop",
+      "upper": "",
+      "below": "桃源路",
+      "road": 2086,
+      "edge": 6,
+      "at": 3117,
+      "lower": 2834,
+      "reach": 94,
+      "level": 310,
+      "support": [
+        3017,
+        0,
+        25083
+      ]
+    },
+    {
+      "line": "cqloop",
+      "upper": "",
+      "below": "桃源路",
+      "road": 2087,
+      "edge": 6,
+      "at": 3008,
+      "lower": 2834,
+      "reach": 76,
+      "level": 310,
+      "support": [
+        2908,
+        0,
+        25145
+      ]
+    },
+    {
+      "line": "cqloop",
+      "upper": "御泰路",
+      "below": "辅仁路",
+      "road": 3316,
+      "edge": 26,
+      "at": 13508,
+      "lower": 3252,
+      "reach": 0,
+      "level": 669,
+      "support": [
+        14208,
+        0,
+        22800
+      ]
+    },
+    {
+      "line": "cqloop",
+      "upper": "御泰路",
+      "below": "盛峰路",
+      "road": 3316,
+      "edge": 31,
+      "at": 16106,
+      "lower": 3107,
+      "reach": 84,
+      "level": 417,
+      "support": [
+        16006,
+        0,
+        22769
+      ]
+    },
+    {
+      "line": "cqjt",
+      "upper": "",
+      "below": "南北大道南段",
+      "road": 445,
+      "edge": 21,
+      "at": 10895,
+      "lower": 619,
+      "reach": 0,
+      "level": 421,
+      "support": [
+        10095,
+        75,
+        29812
+      ]
+    },
+    {
+      "line": "cqjt",
+      "upper": "",
+      "below": "益胜路",
+      "road": 456,
+      "edge": 6,
+      "at": 3065,
+      "lower": 803,
+      "reach": 0,
+      "level": 211,
+      "support": [
+        3265,
+        75,
+        24457
+      ]
+    },
+    {
+      "line": "cqjt",
+      "upper": "跳磴三号桥",
+      "below": "陶乐路",
+      "road": 598,
+      "edge": 41,
+      "at": 21250,
+      "lower": 717,
+      "reach": 0,
+      "level": 674,
+      "support": [
+        21050,
+        -125,
+        22832
+      ]
+    },
+    {
+      "line": "cqjt",
+      "upper": "",
+      "below": "南海大道",
+      "road": 665,
+      "edge": 6,
+      "at": 3117,
+      "lower": 671,
+      "reach": 0,
+      "level": 209,
+      "support": [
+        3517,
+        0,
+        23139
+      ]
+    },
+    {
+      "line": "cqjt",
+      "upper": "",
+      "below": "南海大道",
+      "road": 666,
+      "edge": 6,
+      "at": 2946,
+      "lower": 671,
+      "reach": 0,
+      "level": 152,
+      "support": [
+        1746,
+        -225,
+        23162
+      ]
+    },
+    {
+      "line": "cqjt",
+      "upper": "",
+      "below": "益胜路",
+      "road": 780,
+      "edge": 6,
+      "at": 3023,
+      "lower": 803,
+      "reach": 0,
+      "level": 387,
+      "support": [
+        3423,
+        225,
+        24506
+      ]
+    },
+    {
+      "line": "cqjt",
+      "upper": "",
+      "below": "益胜路",
+      "road": 780,
+      "edge": 11,
+      "at": 5542,
+      "lower": 883,
+      "reach": 0,
+      "level": 344,
+      "support": [
+        5742,
+        225,
+        24909
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "lines": 39,
+  "sections": 805,
+  "driveLinks": 1610,
+  "detailWindows": 11,
+  "differentMeters": 266,
+  "unconfirmed": 11,
+  "widths": [
+    320,
+    360,
+    390,
+    600,
+    630,
+    760,
+    768,
+    844,
+    980,
+    1280,
+    1440
+  ],
+  "download": 309363,
+  "bridgeDownload": 45224,
+  "bridgeRows": 338,
+  "reviewLinks": 22,
+  "heads": 89,
+  "shortMeters": 106
+}

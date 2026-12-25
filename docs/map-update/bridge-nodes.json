@@ -1,0 +1,1739 @@
+{
+  "source": "© OpenStreetMap 贡献者 · OpenStreetMap France 2026-12-19",
+  "counts": {
+    "directions": 78,
+    "ways": 1189,
+    "nodes": 29122,
+    "samples": 2891866,
+    "bridges": 338,
+    "outside": 4,
+    "layerOnly": 1,
+    "edges": 89,
+    "shortMeters": 106,
+    "bridgeWays": 436,
+    "bridgeNodes": 9331,
+    "bridgeSamples": 823806,
+    "wideSections": 8,
+    "wideMeters": 4640,
+    "wideDeck": 271
+  },
+  "directions": [
+    {
+      "line": "dl1",
+      "relation": 6185548,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 1,
+        "nodes": 463,
+        "samples": 26981,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "dl1",
+      "relation": 7951023,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 1,
+        "nodes": 491,
+        "samples": 26979,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "dl2",
+      "relation": 7890239,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 7,
+        "nodes": 541,
+        "samples": 37603,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "dl2",
+      "relation": 5491623,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 6,
+        "nodes": 535,
+        "samples": 37714,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "dl3",
+      "relation": 7908038,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 62,
+        "nodes": 484,
+        "samples": 49095,
+        "bridgeWays": 31,
+        "bridgeNodes": 246,
+        "bridgeSamples": 17679,
+        "bridges": 27,
+        "outside": 0,
+        "layerOnly": 1,
+        "edges": 14,
+        "shortMeters": 14
+      },
+      "wide": [],
+      "layerOnly": [
+        188216331
+      ],
+      "outside": []
+    },
+    {
+      "line": "dl3",
+      "relation": 7908043,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 61,
+        "nodes": 491,
+        "samples": 49101,
+        "bridgeWays": 29,
+        "bridgeNodes": 246,
+        "bridgeSamples": 17678,
+        "bridges": 27,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 15,
+        "shortMeters": 19
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "dl3b",
+      "relation": 3124525,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 8,
+        "nodes": 214,
+        "samples": 13206,
+        "bridgeWays": 8,
+        "bridgeNodes": 221,
+        "bridgeSamples": 13213,
+        "bridges": 1,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "dl3b",
+      "relation": 3123050,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 8,
+        "nodes": 237,
+        "samples": 13214,
+        "bridgeWays": 8,
+        "bridgeNodes": 244,
+        "bridgeSamples": 13221,
+        "bridges": 1,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "dl5",
+      "relation": 15611910,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 2,
+        "nodes": 369,
+        "samples": 23913,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "dl5",
+      "relation": 15611185,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 1,
+        "nodes": 357,
+        "samples": 23889,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "dl12",
+      "relation": 5492211,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 21,
+        "nodes": 762,
+        "samples": 40102,
+        "bridgeWays": 9,
+        "bridgeNodes": 606,
+        "bridgeSamples": 31613,
+        "bridges": 8,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 2,
+        "shortMeters": 2
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "dl12",
+      "relation": 7957872,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 23,
+        "nodes": 724,
+        "samples": 40064,
+        "bridgeWays": 11,
+        "bridgeNodes": 581,
+        "bridgeSamples": 31603,
+        "bridges": 8,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 3,
+        "shortMeters": 3
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "dl13",
+      "relation": 13633614,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 37,
+        "nodes": 338,
+        "samples": 43354,
+        "bridgeWays": 18,
+        "bridgeNodes": 221,
+        "bridgeSamples": 24470,
+        "bridges": 17,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 5,
+        "shortMeters": 5
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "dl13",
+      "relation": 13633352,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 37,
+        "nodes": 386,
+        "samples": 43386,
+        "bridgeWays": 18,
+        "bridgeNodes": 235,
+        "bridgeSamples": 24490,
+        "bridges": 17,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 12,
+        "shortMeters": 16
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "dl201",
+      "relation": 383433,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 3,
+        "nodes": 330,
+        "samples": 10813,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "dl201",
+      "relation": 383432,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 4,
+        "nodes": 260,
+        "samples": 9219,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0,
+        "wideSections": 2,
+        "wideMeters": 791,
+        "wideDeck": 0
+      },
+      "wide": [
+        {
+          "start": 4478,
+          "end": 5266,
+          "samples": 804,
+          "bridges": []
+        },
+        {
+          "start": 8184,
+          "end": 8187,
+          "samples": 5,
+          "bridges": []
+        }
+      ],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "dl202",
+      "relation": 383716,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 14,
+        "nodes": 296,
+        "samples": 12438,
+        "bridgeWays": 6,
+        "bridgeNodes": 48,
+        "bridgeSamples": 2045,
+        "bridges": 6,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "dl202",
+      "relation": 383717,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 11,
+        "nodes": 303,
+        "samples": 12490,
+        "bridgeWays": 5,
+        "bridgeNodes": 46,
+        "bridgeSamples": 2016,
+        "bridges": 5,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 3,
+        "shortMeters": 6
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "sy1",
+      "relation": 7894480,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 2,
+        "nodes": 264,
+        "samples": 43962,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "sy1",
+      "relation": 5490396,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 2,
+        "nodes": 237,
+        "samples": 43935,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "sy2",
+      "relation": 7894588,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 2,
+        "nodes": 205,
+        "samples": 46010,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "sy2",
+      "relation": 5490397,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 2,
+        "nodes": 252,
+        "samples": 46008,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "sy3",
+      "relation": 18482203,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 11,
+        "nodes": 260,
+        "samples": 35958,
+        "bridgeWays": 5,
+        "bridgeNodes": 75,
+        "bridgeSamples": 15904,
+        "bridges": 1,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "sy3",
+      "relation": 18482204,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 9,
+        "nodes": 291,
+        "samples": 35969,
+        "bridgeWays": 3,
+        "bridgeNodes": 102,
+        "bridgeSamples": 15925,
+        "bridges": 1,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "sy4",
+      "relation": 16393679,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 3,
+        "nodes": 172,
+        "samples": 32150,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "sy4",
+      "relation": 16393680,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 3,
+        "nodes": 154,
+        "samples": 32149,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "sy9",
+      "relation": 9893303,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 2,
+        "nodes": 166,
+        "samples": 28393,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "sy9",
+      "relation": 9893304,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 2,
+        "nodes": 165,
+        "samples": 28371,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "sy10",
+      "relation": 11123210,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 1,
+        "nodes": 121,
+        "samples": 27140,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "sy10",
+      "relation": 11123254,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 1,
+        "nodes": 122,
+        "samples": 27134,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "qd1",
+      "relation": 13067814,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 10,
+        "nodes": 668,
+        "samples": 61047,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "qd1",
+      "relation": 13067813,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 11,
+        "nodes": 658,
+        "samples": 61105,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "qd2",
+      "relation": 7844334,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 3,
+        "nodes": 194,
+        "samples": 28556,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "qd2",
+      "relation": 7839800,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 5,
+        "nodes": 209,
+        "samples": 28588,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "qd3",
+      "relation": 7883241,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 5,
+        "nodes": 200,
+        "samples": 24707,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "qd3",
+      "relation": 6517631,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 6,
+        "nodes": 211,
+        "samples": 24744,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "qd4",
+      "relation": 15051219,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 2,
+        "nodes": 234,
+        "samples": 30399,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "qd4",
+      "relation": 15051204,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 2,
+        "nodes": 235,
+        "samples": 30441,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "qd6",
+      "relation": 17518144,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 3,
+        "nodes": 167,
+        "samples": 30323,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "qd6",
+      "relation": 17518159,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 3,
+        "nodes": 174,
+        "samples": 30371,
+        "bridges": 0,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "qd8",
+      "relation": 13068448,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 10,
+        "nodes": 285,
+        "samples": 61052,
+        "bridgeWays": 3,
+        "bridgeNodes": 24,
+        "bridgeSamples": 6684,
+        "bridges": 1,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 1,
+        "shortMeters": 4
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "qd8",
+      "relation": 13068449,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 9,
+        "nodes": 278,
+        "samples": 61081,
+        "bridgeWays": 3,
+        "bridgeNodes": 16,
+        "bridgeSamples": 6677,
+        "bridges": 1,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 1,
+        "shortMeters": 1
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "qd11",
+      "relation": 10467352,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 14,
+        "nodes": 343,
+        "samples": 54655,
+        "bridgeWays": 7,
+        "bridgeNodes": 282,
+        "bridgeSamples": 42751,
+        "bridges": 4,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "qd11",
+      "relation": 10467351,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 12,
+        "nodes": 317,
+        "samples": 54822,
+        "bridgeWays": 5,
+        "bridgeNodes": 260,
+        "bridgeSamples": 42927,
+        "bridges": 4,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "qd13",
+      "relation": 9287539,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 6,
+        "nodes": 393,
+        "samples": 70280,
+        "bridgeWays": 3,
+        "bridgeNodes": 297,
+        "bridgeSamples": 51681,
+        "bridges": 1,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 1,
+        "shortMeters": 1
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "qd13",
+      "relation": 10467727,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 4,
+        "nodes": 387,
+        "samples": 70301,
+        "bridgeWays": 1,
+        "bridgeNodes": 294,
+        "bridgeSamples": 51663,
+        "bridges": 1,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 1,
+        "shortMeters": 1
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cq1",
+      "relation": 2336457,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 16,
+        "nodes": 415,
+        "samples": 43867,
+        "bridgeWays": 5,
+        "bridgeNodes": 137,
+        "bridgeSamples": 17200,
+        "bridges": 3,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cq1",
+      "relation": 2336456,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 16,
+        "nodes": 421,
+        "samples": 43929,
+        "bridgeWays": 5,
+        "bridgeNodes": 143,
+        "bridgeSamples": 17198,
+        "bridges": 3,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0,
+        "wideSections": 1,
+        "wideMeters": 371,
+        "wideDeck": 0
+      },
+      "wide": [
+        {
+          "start": 13159,
+          "end": 13530,
+          "samples": 425,
+          "bridges": []
+        }
+      ],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cq2",
+      "relation": 2353578,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 15,
+        "nodes": 630,
+        "samples": 30878,
+        "bridgeWays": 9,
+        "bridgeNodes": 584,
+        "bridgeSamples": 28040,
+        "bridges": 4,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cq2",
+      "relation": 444083,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 15,
+        "nodes": 633,
+        "samples": 30829,
+        "bridgeWays": 9,
+        "bridgeNodes": 587,
+        "bridgeSamples": 28003,
+        "bridges": 4,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 1,
+        "shortMeters": 1
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cq3",
+      "relation": 2341149,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 18,
+        "nodes": 691,
+        "samples": 54373,
+        "bridgeWays": 8,
+        "bridgeNodes": 532,
+        "bridgeSamples": 40524,
+        "bridges": 6,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cq3",
+      "relation": 2341150,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 18,
+        "nodes": 692,
+        "samples": 54421,
+        "bridgeWays": 8,
+        "bridgeNodes": 530,
+        "bridgeSamples": 40519,
+        "bridges": 6,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cq3b",
+      "relation": 9597503,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 5,
+        "nodes": 104,
+        "samples": 10480,
+        "bridgeWays": 3,
+        "bridgeNodes": 93,
+        "bridgeSamples": 9118,
+        "bridges": 3,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cq3b",
+      "relation": 9597502,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 5,
+        "nodes": 110,
+        "samples": 10499,
+        "bridgeWays": 3,
+        "bridgeNodes": 98,
+        "bridgeSamples": 9130,
+        "bridges": 3,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cq4",
+      "relation": 9171927,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 22,
+        "nodes": 726,
+        "samples": 58371,
+        "bridgeWays": 7,
+        "bridgeNodes": 231,
+        "bridgeSamples": 16590,
+        "bridges": 5,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cq4",
+      "relation": 7677819,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 24,
+        "nodes": 706,
+        "samples": 58400,
+        "bridgeWays": 7,
+        "bridgeNodes": 222,
+        "bridgeSamples": 16617,
+        "bridges": 5,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 1,
+        "shortMeters": 1
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cq5",
+      "relation": 7913722,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 15,
+        "nodes": 460,
+        "samples": 48119,
+        "bridgeWays": 6,
+        "bridgeNodes": 71,
+        "bridgeSamples": 8155,
+        "bridges": 3,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 1,
+        "shortMeters": 1
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cq5",
+      "relation": 7676337,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 15,
+        "nodes": 443,
+        "samples": 48040,
+        "bridgeWays": 6,
+        "bridgeNodes": 70,
+        "bridgeSamples": 8148,
+        "bridges": 3,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0,
+        "wideSections": 1,
+        "wideMeters": 855,
+        "wideDeck": 0
+      },
+      "wide": [
+        {
+          "start": 35482,
+          "end": 36337,
+          "samples": 859,
+          "bridges": []
+        }
+      ],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cq6",
+      "relation": 2768661,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 22,
+        "nodes": 625,
+        "samples": 60481,
+        "bridgeWays": 8,
+        "bridgeNodes": 136,
+        "bridgeSamples": 12933,
+        "bridges": 7,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cq6",
+      "relation": 2768660,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 21,
+        "nodes": 604,
+        "samples": 60423,
+        "bridgeWays": 8,
+        "bridgeNodes": 130,
+        "bridgeSamples": 12907,
+        "bridges": 7,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 4,
+        "shortMeters": 6
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cq6b",
+      "relation": 19293566,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 2,
+        "nodes": 136,
+        "samples": 6321,
+        "bridgeWays": 1,
+        "bridgeNodes": 51,
+        "bridgeSamples": 2061,
+        "bridges": 1,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cq6b",
+      "relation": 19293565,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 2,
+        "nodes": 126,
+        "samples": 6310,
+        "bridgeWays": 1,
+        "bridgeNodes": 61,
+        "bridgeSamples": 2094,
+        "bridges": 1,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cq9",
+      "relation": 14004563,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 24,
+        "nodes": 515,
+        "samples": 39946,
+        "bridgeWays": 5,
+        "bridgeNodes": 42,
+        "bridgeSamples": 2716,
+        "bridges": 5,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cq9",
+      "relation": 14004562,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 21,
+        "nodes": 513,
+        "samples": 40088,
+        "bridgeWays": 5,
+        "bridgeNodes": 39,
+        "bridgeSamples": 2720,
+        "bridges": 5,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 2,
+        "shortMeters": 2,
+        "wideSections": 2,
+        "wideMeters": 1038,
+        "wideDeck": 0
+      },
+      "wide": [
+        {
+          "start": 25244,
+          "end": 25998,
+          "samples": 877,
+          "bridges": []
+        },
+        {
+          "start": 27450,
+          "end": 27734,
+          "samples": 255,
+          "bridges": []
+        }
+      ],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cq10",
+      "relation": 8300862,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 26,
+        "nodes": 519,
+        "samples": 43496,
+        "bridgeWays": 5,
+        "bridgeNodes": 80,
+        "bridgeSamples": 7205,
+        "bridges": 5,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cq10",
+      "relation": 7913721,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 27,
+        "nodes": 546,
+        "samples": 43506,
+        "bridgeWays": 6,
+        "bridgeNodes": 82,
+        "bridgeSamples": 7242,
+        "bridges": 5,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 3,
+        "shortMeters": 3
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cq15",
+      "relation": 17259488,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 21,
+        "nodes": 472,
+        "samples": 49029,
+        "bridgeWays": 6,
+        "bridgeNodes": 43,
+        "bridgeSamples": 5143,
+        "bridges": 5,
+        "outside": 2,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": [
+        1365014785,
+        1492985164
+      ]
+    },
+    {
+      "line": "cq15",
+      "relation": 17259487,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 21,
+        "nodes": 464,
+        "samples": 49025,
+        "bridgeWays": 6,
+        "bridgeNodes": 44,
+        "bridgeSamples": 5147,
+        "bridges": 5,
+        "outside": 2,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0,
+        "wideSections": 1,
+        "wideMeters": 1227,
+        "wideDeck": 0
+      },
+      "wide": [
+        {
+          "start": 20205,
+          "end": 21432,
+          "samples": 1215,
+          "bridges": []
+        }
+      ],
+      "layerOnly": [],
+      "outside": [
+        1365014784,
+        1492985163
+      ]
+    },
+    {
+      "line": "cq18",
+      "relation": 15749312,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 11,
+        "nodes": 344,
+        "samples": 28300,
+        "bridgeWays": 5,
+        "bridgeNodes": 99,
+        "bridgeSamples": 9924,
+        "bridges": 4,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 2,
+        "shortMeters": 2
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cq18",
+      "relation": 15749313,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 11,
+        "nodes": 356,
+        "samples": 28309,
+        "bridgeWays": 5,
+        "bridgeNodes": 95,
+        "bridgeSamples": 9984,
+        "bridges": 4,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 2,
+        "shortMeters": 2
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cqgb",
+      "relation": 3474488,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 10,
+        "nodes": 224,
+        "samples": 26246,
+        "bridgeWays": 5,
+        "bridgeNodes": 48,
+        "bridgeSamples": 5715,
+        "bridges": 5,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cqgb",
+      "relation": 3474487,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 10,
+        "nodes": 223,
+        "samples": 26253,
+        "bridgeWays": 5,
+        "bridgeNodes": 48,
+        "bridgeSamples": 5713,
+        "bridges": 5,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 4,
+        "shortMeters": 4
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cqloop",
+      "relation": 7662492,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 30,
+        "nodes": 545,
+        "samples": 50983,
+        "bridgeWays": 7,
+        "bridgeNodes": 51,
+        "bridgeSamples": 6549,
+        "bridges": 5,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cqloop",
+      "relation": 7676338,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 29,
+        "nodes": 541,
+        "samples": 51064,
+        "bridgeWays": 7,
+        "bridgeNodes": 47,
+        "bridgeSamples": 6550,
+        "bridges": 5,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 3,
+        "shortMeters": 3
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cqjt",
+      "relation": 10176833,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 38,
+        "nodes": 296,
+        "samples": 26484,
+        "bridgeWays": 15,
+        "bridgeNodes": 224,
+        "bridgeSamples": 17846,
+        "bridges": 8,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 1,
+        "shortMeters": 1
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cqjt",
+      "relation": 14434653,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 39,
+        "nodes": 296,
+        "samples": 26501,
+        "bridgeWays": 16,
+        "bridgeNodes": 223,
+        "bridgeSamples": 17864,
+        "bridges": 8,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cqbt",
+      "relation": 17135615,
+      "reverse": false,
+      "counts": {
+        "directions": 1,
+        "ways": 93,
+        "nodes": 399,
+        "samples": 36818,
+        "bridgeWays": 35,
+        "bridgeNodes": 222,
+        "bridgeSamples": 16025,
+        "bridges": 34,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 0,
+        "shortMeters": 0
+      },
+      "wide": [],
+      "layerOnly": [],
+      "outside": []
+    },
+    {
+      "line": "cqbt",
+      "relation": 17135614,
+      "reverse": true,
+      "counts": {
+        "directions": 1,
+        "ways": 95,
+        "nodes": 404,
+        "samples": 36865,
+        "bridgeWays": 36,
+        "bridgeNodes": 224,
+        "bridgeSamples": 15986,
+        "bridges": 35,
+        "outside": 0,
+        "layerOnly": 0,
+        "edges": 7,
+        "shortMeters": 8,
+        "wideSections": 1,
+        "wideMeters": 358,
+        "wideDeck": 271
+      },
+      "wide": [
+        {
+          "start": 995,
+          "end": 1353,
+          "samples": 388,
+          "bridges": [
+            [
+              995,
+              1266
+            ]
+          ]
+        }
+      ],
+      "layerOnly": [],
+      "outside": []
+    }
+  ]
+}

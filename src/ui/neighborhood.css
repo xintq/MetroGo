@@ -1,0 +1,63 @@
+#neighborhood {
+  position:absolute;
+  inset:0;
+  display:none;
+  pointer-events:none;
+  z-index:3;
+}
+[data-view="street"] #neighborhood {display:block}
+.street-box.smoke {
+  pointer-events:auto;
+  position:absolute;
+  left:var(--edge);
+  top:max(14px,env(safe-area-inset-top));
+  display:flex;
+  align-items:flex-start;
+  flex-direction:column;
+  height:auto;
+  border-radius:17px;
+  max-width:calc(100% - var(--edge)*2);
+  padding:7px 10px 11px;
+}
+.street-nav {display:flex;align-items:center;gap:6px;max-width:100%}
+.street-nav button {height:35px; min-width:33px; border-radius:10px; background:#ffffff19;gap:4px}
+.street-nav button:hover {background:#ffffff36}
+.street-nav strong {overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:18px;padding:0 6px}
+#street-mode,#street-follow,#street-along {flex:none;font-size:13px;padding:0 11px;color:#dcf4ff}
+#street-along[aria-pressed="true"],#street-mode {background:#1277de}
+#street-mode:hover {background:#1787ee}
+#street-info {font-size:13px;font-weight:470;line-height:1.35;color:#e4f0fa;padding:7px 5px 0}
+#street-status {position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:#163d67;font-weight:660}
+#neighborhood .photo-credit,#neighborhood .land-credit {
+  display:none;position:absolute;bottom:12px;right:var(--edge);
+  color:#fff;font-size:11px;background:#11243e99;padding:4px 8px;
+  border-radius:6px;text-shadow:0 1px 3px #0006;
+}
+#neighborhood[data-mode="street"] .photo-credit,#neighborhood[data-mode="along"] .photo-credit,#neighborhood[data-mode="aerial"] .land-credit {display:block}
+@media (max-width:700px) and (min-height:501px), (max-aspect-ratio:3/4) {
+  .street-box.smoke {top:max(9px,env(safe-area-inset-top));padding:5px 7px 8px;border-radius:13px}
+  .street-nav {gap:4px}
+  .street-nav #street-follow svg {display:none}
+  .street-nav strong {font-size:15px;padding:0 3px}
+  #street-mode,#street-follow,#street-along {font-size:12px;padding:0 8px;gap:3px}
+  #street-info {font-size:11px;padding-top:6px}
+  #neighborhood .photo-credit,#neighborhood .land-credit {bottom:7px;font-size:10px}
+}
+@media (max-height:590px) and (orientation:landscape) {
+  .street-box.smoke {top:max(7px,env(safe-area-inset-top));padding:4px 6px 6px;border-radius:11px}
+  .street-nav button {height:29px;min-width:28px}
+  .street-nav strong {font-size:14px}
+  #street-info {font-size:11px;padding-top:4px}
+  #neighborhood .photo-credit,#neighborhood .land-credit {bottom:6px;font-size:10px}
+}
+
+/* 站外工具和右侧线路图分别贴边。窄屏为长站名和沿线切换键留出完整的一行。 */
+@media (min-width:701px) and (min-height:461px) {
+  .view:has(#trip-map:not(.folded)) .street-box {max-width:calc(100% - var(--edge)*2 - 254px)}
+}
+
+@media (max-width:415px) {
+  .street-nav #street-mode,.street-nav #street-follow,.street-nav #street-along{padding:0 6px}
+  .street-nav:has(#street-along:not([hidden])) strong{font-size:13px}
+}
+

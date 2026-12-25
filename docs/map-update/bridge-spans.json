@@ -1,0 +1,275 @@
+[
+  {
+    "id": "dl3",
+    "piers": 626,
+    "columns": 667,
+    "divided": 0,
+    "shortRuns": 1252,
+    "drift": 0,
+    "longest": 56,
+    "abutments": 1,
+    "special": []
+  },
+  {
+    "id": "dl3b",
+    "piers": 464,
+    "columns": 503,
+    "divided": 0,
+    "shortRuns": 928,
+    "drift": 0,
+    "longest": 56,
+    "abutments": 0,
+    "special": []
+  },
+  {
+    "id": "dl12",
+    "piers": 1168,
+    "columns": 1208,
+    "divided": 42,
+    "shortRuns": 2336,
+    "drift": 0,
+    "longest": 56,
+    "abutments": 0,
+    "special": []
+  },
+  {
+    "id": "dl13",
+    "piers": 869,
+    "columns": 917,
+    "divided": 0,
+    "shortRuns": 1738,
+    "drift": 0,
+    "longest": 56,
+    "abutments": 0,
+    "special": []
+  },
+  {
+    "id": "sy3",
+    "piers": 581,
+    "columns": 672,
+    "divided": 0,
+    "shortRuns": 1162,
+    "drift": 0,
+    "longest": 56,
+    "abutments": 0,
+    "special": []
+  },
+  {
+    "id": "qd8",
+    "piers": 239,
+    "columns": 247,
+    "divided": 0,
+    "shortRuns": 478,
+    "drift": 0,
+    "longest": 35,
+    "abutments": 0,
+    "special": []
+  },
+  {
+    "id": "qd11",
+    "piers": 1519,
+    "columns": 1641,
+    "divided": 0,
+    "shortRuns": 3038,
+    "drift": 0,
+    "longest": 56,
+    "abutments": 0,
+    "special": []
+  },
+  {
+    "id": "qd13",
+    "piers": 1828,
+    "columns": 1850,
+    "divided": 0,
+    "shortRuns": 3656,
+    "drift": 0,
+    "longest": 56,
+    "abutments": 0,
+    "special": []
+  },
+  {
+    "id": "cq1",
+    "piers": 612,
+    "columns": 674,
+    "divided": 0,
+    "shortRuns": 1224,
+    "drift": 0,
+    "longest": 56,
+    "abutments": 0,
+    "special": []
+  },
+  {
+    "id": "cq2",
+    "piers": 1128,
+    "columns": 1327,
+    "divided": 24,
+    "shortRuns": 2256,
+    "drift": 0,
+    "longest": 48,
+    "abutments": 0,
+    "special": []
+  },
+  {
+    "id": "cq3",
+    "piers": 1625,
+    "columns": 2016,
+    "divided": 0,
+    "shortRuns": 3250,
+    "drift": 0,
+    "longest": 48,
+    "abutments": 0,
+    "special": []
+  },
+  {
+    "id": "cq3b",
+    "piers": 380,
+    "columns": 423,
+    "divided": 0,
+    "shortRuns": 760,
+    "drift": 0,
+    "longest": 55,
+    "abutments": 0,
+    "special": [
+      [
+        866,
+        921
+      ],
+      [
+        986,
+        1040
+      ]
+    ]
+  },
+  {
+    "id": "cq4",
+    "piers": 612,
+    "columns": 683,
+    "divided": 48,
+    "shortRuns": 1224,
+    "drift": 0,
+    "longest": 56,
+    "abutments": 0,
+    "special": []
+  },
+  {
+    "id": "cq5",
+    "piers": 268,
+    "columns": 296,
+    "divided": 0,
+    "shortRuns": 536,
+    "drift": 0,
+    "longest": 35,
+    "abutments": 0,
+    "special": []
+  },
+  {
+    "id": "cq6",
+    "piers": 419,
+    "columns": 436,
+    "divided": 56,
+    "shortRuns": 838,
+    "drift": 0,
+    "longest": 49,
+    "abutments": 0,
+    "special": []
+  },
+  {
+    "id": "cq6b",
+    "piers": 92,
+    "columns": 107,
+    "divided": 42,
+    "shortRuns": 184,
+    "drift": 0,
+    "longest": 41,
+    "abutments": 0,
+    "special": []
+  },
+  {
+    "id": "cq9",
+    "piers": 80,
+    "columns": 98,
+    "divided": 0,
+    "shortRuns": 160,
+    "drift": 0,
+    "longest": 56,
+    "abutments": 0,
+    "special": []
+  },
+  {
+    "id": "cq10",
+    "piers": 224,
+    "columns": 226,
+    "divided": 0,
+    "shortRuns": 448,
+    "drift": 0,
+    "longest": 42,
+    "abutments": 0,
+    "special": []
+  },
+  {
+    "id": "cq15",
+    "piers": 173,
+    "columns": 173,
+    "divided": 0,
+    "shortRuns": 346,
+    "drift": 0,
+    "longest": 35,
+    "abutments": 0,
+    "special": []
+  },
+  {
+    "id": "cq18",
+    "piers": 310,
+    "columns": 350,
+    "divided": 64,
+    "shortRuns": 620,
+    "drift": 0,
+    "longest": 35,
+    "abutments": 0,
+    "special": []
+  },
+  {
+    "id": "cqgb",
+    "piers": 188,
+    "columns": 194,
+    "divided": 0,
+    "shortRuns": 376,
+    "drift": 0,
+    "longest": 34,
+    "abutments": 0,
+    "special": []
+  },
+  {
+    "id": "cqloop",
+    "piers": 160,
+    "columns": 161,
+    "divided": 0,
+    "shortRuns": 320,
+    "drift": 0,
+    "longest": 56,
+    "abutments": 0,
+    "special": []
+  },
+  {
+    "id": "cqjt",
+    "piers": 638,
+    "columns": 676,
+    "divided": 0,
+    "shortRuns": 1276,
+    "drift": 0,
+    "longest": 56,
+    "abutments": 0,
+    "special": []
+  },
+  {
+    "id": "cqbt",
+    "piers": 615,
+    "columns": 650,
+    "divided": 103,
+    "shortRuns": 1230,
+    "drift": 0,
+    "longest": 56,
+    "abutments": 0,
+    "special": []
+  }
+]

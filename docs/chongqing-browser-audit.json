@@ -1,0 +1,920 @@
+{
+  "entry": "http://127.0.0.1:5188/",
+  "checked": "2026-12-19T02:23:50.319Z",
+  "environment": {
+    "runtime": "Bun 1.4.5",
+    "renderer": "Chrome / WebGL 2",
+    "platform": "Apple M2 Pro, macOS",
+    "mobile": "桌面 Chrome 模拟 390 × 844，3 倍像素密度"
+  },
+  "unitTests": {
+    "passed": 72,
+    "failed": 0,
+    "assertions": 61846,
+    "files": 13
+  },
+  "release": {
+    "files": 8461,
+    "bytes": 5922453738,
+    "sha256": "全部一致",
+    "resource": "dist/assets/index-Dzipkdo-.js",
+    "buildSha256": "f7e1372d7e12fe12f11860f11da25f1349afc598fee51d368fe7f593eed52a6e"
+  },
+  "notes": [
+    "地形点与三维模型的量化偏差不代表现场实测精度。",
+    "两种视角的模型数有重叠。",
+    "绿像素比例仅用于定位过黑、空画面或异常反光，不能推算真实绿地覆盖率。",
+    "本表汇总本轮多个构建的实测。四城站区、23 组外景、接缝修复后数据和 4 组单窗口性能取自最终发布版。",
+    "整线试跑用于验证行驶逻辑。性能测试使用单个浏览器窗口，from 与 to 为各自始发站起算的米数，ready 和帧间隔以毫秒计。"
+  ],
+  "treeClearance": {
+    "instances": 5047074,
+    "added": 486119,
+    "beds": 6927,
+    "triangles": 7387443,
+    "compared": 13103507,
+    "probes": 893898,
+    "trackMargin": 2.001162689007558,
+    "soilDelta": 0.004999990413693922,
+    "conflicts": 0
+  },
+  "vegetation": [
+    {
+      "section": "scenes",
+      "count": 16,
+      "retained": 4432841,
+      "excluded": 174378,
+      "added": 249314,
+      "checked": 249314,
+      "beds": 921,
+      "bedShrubs": 5490,
+      "maxHeightErrorCm": 0.5,
+      "bytes": 2831786,
+      "addedByModel": {
+        "cq-river": 8419,
+        "cq-avenue": 41562,
+        "cq-hill": 17419,
+        "cq-brush": 171598,
+        "cq-young": 6246,
+        "cq-fork": 4070
+      }
+    },
+    {
+      "section": "areas",
+      "count": 282,
+      "retained": 121187,
+      "excluded": 21869,
+      "added": 236805,
+      "checked": 236805,
+      "beds": 248,
+      "bedShrubs": 1437,
+      "maxHeightErrorCm": 0.49999,
+      "bytes": 2323521,
+      "addedByModel": {
+        "cq-river": 11659,
+        "cq-avenue": 54542,
+        "cq-hill": 29499,
+        "cq-brush": 125221,
+        "cq-young": 5447,
+        "cq-fork": 10437
+      }
+    }
+  ],
+  "osmSha256": "1ce48e619434bbc47bff8bb43f7b5c3d5d7f10f254a13d933bd3684a690e8e81",
+  "stationViews": {
+    "total": 844,
+    "unique": 737,
+    "groups": [
+      {
+        "group": "cq",
+        "total": 346,
+        "unique": 282,
+        "panoramas": 323,
+        "photo": 23,
+        "aerial": 346,
+        "along": 0,
+        "railViews": 0
+      },
+      {
+        "group": "northeast",
+        "total": 303,
+        "unique": 279,
+        "panoramas": 294,
+        "photo": 9,
+        "aerial": 303,
+        "along": 46,
+        "railViews": 5
+      },
+      {
+        "group": "qd",
+        "total": 195,
+        "unique": 176,
+        "panoramas": 169,
+        "photo": 26,
+        "aerial": 195,
+        "along": 9,
+        "railViews": 0
+      }
+    ]
+  },
+  "seam": {
+    "station": "果园物流枢纽",
+    "camera": "默认鸟瞰",
+    "canvas": [
+      1366,
+      573
+    ],
+    "values": [
+      {
+        "stage": "原始分块",
+        "size": 1149,
+        "median": 6.67,
+        "p75": 13.33,
+        "p90": 20,
+        "p95": 31.33,
+        "atLeast12": 359
+      },
+      {
+        "stage": "统一影像与法线",
+        "size": 1149,
+        "median": 2.33,
+        "p75": 6,
+        "p90": 20.33,
+        "p95": 31,
+        "atLeast12": 197
+      },
+      {
+        "stage": "统一影像、法线和植被地类",
+        "size": 1149,
+        "median": 1,
+        "p75": 1.33,
+        "p90": 13.33,
+        "p95": 29.33,
+        "atLeast12": 117
+      }
+    ]
+  },
+  "fieldViews": [
+    {
+      "line": "cq1",
+      "at": 32592,
+      "time": "sun",
+      "weather": "clear",
+      "treeTextures": 21,
+      "front": {
+        "error": 0,
+        "range": 223,
+        "greenPercent": 11.03
+      },
+      "outside": {
+        "error": 0,
+        "range": 251,
+        "greenPercent": 26.09
+      }
+    },
+    {
+      "line": "cq2",
+      "at": 4595,
+      "time": "sun",
+      "weather": "clear",
+      "treeTextures": 21,
+      "front": {
+        "error": 0,
+        "range": 238,
+        "greenPercent": 27.77
+      },
+      "outside": {
+        "error": 0,
+        "range": 254,
+        "greenPercent": 39.69
+      }
+    },
+    {
+      "line": "cq3",
+      "at": 43620,
+      "time": "sun",
+      "weather": "clear",
+      "treeTextures": 21,
+      "front": {
+        "error": 0,
+        "range": 226,
+        "greenPercent": 17.4
+      },
+      "outside": {
+        "error": 0,
+        "range": 253,
+        "greenPercent": 35.08
+      }
+    },
+    {
+      "line": "cq3b",
+      "at": 6318,
+      "time": "sun",
+      "weather": "clear",
+      "treeTextures": 21,
+      "front": {
+        "error": 0,
+        "range": 220,
+        "greenPercent": 28.31
+      },
+      "outside": {
+        "error": 0,
+        "range": 255,
+        "greenPercent": 9.7
+      }
+    },
+    {
+      "line": "cq4",
+      "at": 26001,
+      "time": "sun",
+      "weather": "clear",
+      "treeTextures": 21,
+      "front": {
+        "error": 0,
+        "range": 225,
+        "greenPercent": 31.59
+      },
+      "outside": {
+        "error": 0,
+        "range": 253,
+        "greenPercent": 51.18
+      }
+    },
+    {
+      "line": "cq5",
+      "at": 46642,
+      "time": "sun",
+      "weather": "clear",
+      "treeTextures": 21,
+      "front": {
+        "error": 0,
+        "range": 217,
+        "greenPercent": 4.66
+      },
+      "outside": {
+        "error": 0,
+        "range": 255,
+        "greenPercent": 12.06
+      }
+    },
+    {
+      "line": "cq6",
+      "at": 52464,
+      "time": "sun",
+      "weather": "clear",
+      "treeTextures": 21,
+      "front": {
+        "error": 0,
+        "range": 238,
+        "greenPercent": 26.06
+      },
+      "outside": {
+        "error": 0,
+        "range": 254,
+        "greenPercent": 42.86
+      }
+    },
+    {
+      "line": "cq6b",
+      "at": 778,
+      "time": "sun",
+      "weather": "clear",
+      "treeTextures": 21,
+      "front": {
+        "error": 0,
+        "range": 228,
+        "greenPercent": 15.14
+      },
+      "outside": {
+        "error": 0,
+        "range": 254,
+        "greenPercent": 35.14
+      }
+    },
+    {
+      "line": "cq9",
+      "at": 9084,
+      "time": "sun",
+      "weather": "clear",
+      "treeTextures": 18,
+      "front": {
+        "error": 0,
+        "range": 225,
+        "greenPercent": 9.05
+      },
+      "outside": {
+        "error": 0,
+        "range": 254,
+        "greenPercent": 13.53
+      }
+    },
+    {
+      "line": "cq10",
+      "at": 28132,
+      "time": "sun",
+      "weather": "clear",
+      "treeTextures": 21,
+      "front": {
+        "error": 0,
+        "range": 240,
+        "greenPercent": 10.15
+      },
+      "outside": {
+        "error": 0,
+        "range": 249,
+        "greenPercent": 31.88
+      }
+    },
+    {
+      "line": "cq15",
+      "at": 17864,
+      "time": "sun",
+      "weather": "clear",
+      "treeTextures": 21,
+      "front": {
+        "error": 0,
+        "range": 223,
+        "greenPercent": 30.88
+      },
+      "outside": {
+        "error": 0,
+        "range": 242,
+        "greenPercent": 44.66
+      }
+    },
+    {
+      "line": "cq18",
+      "at": 4998,
+      "time": "sun",
+      "weather": "clear",
+      "treeTextures": 21,
+      "front": {
+        "error": 0,
+        "range": 223,
+        "greenPercent": 30.65
+      },
+      "outside": {
+        "error": 0,
+        "range": 255,
+        "greenPercent": 29.23
+      }
+    },
+    {
+      "line": "cqgb",
+      "at": 688,
+      "time": "sun",
+      "weather": "clear",
+      "treeTextures": 21,
+      "front": {
+        "error": 0,
+        "range": 225,
+        "greenPercent": 28.96
+      },
+      "outside": {
+        "error": 0,
+        "range": 253,
+        "greenPercent": 43.15
+      }
+    },
+    {
+      "line": "cqloop",
+      "at": 35200,
+      "time": "sun",
+      "weather": "clear",
+      "treeTextures": 21,
+      "front": {
+        "error": 0,
+        "range": 230,
+        "greenPercent": 13.16
+      },
+      "outside": {
+        "error": 0,
+        "range": 247,
+        "greenPercent": 4.33
+      }
+    },
+    {
+      "line": "cqjt",
+      "at": 12380,
+      "time": "sun",
+      "weather": "clear",
+      "treeTextures": 21,
+      "front": {
+        "error": 0,
+        "range": 223,
+        "greenPercent": 16.12
+      },
+      "outside": {
+        "error": 0,
+        "range": 255,
+        "greenPercent": 22.2
+      }
+    },
+    {
+      "line": "cqbt",
+      "at": 11398,
+      "time": "sun",
+      "weather": "clear",
+      "treeTextures": 18,
+      "front": {
+        "error": 0,
+        "range": 224,
+        "greenPercent": 28.34
+      },
+      "outside": {
+        "error": 0,
+        "range": 248,
+        "greenPercent": 38.69
+      }
+    },
+    {
+      "line": "cq2",
+      "at": 5465,
+      "time": "night",
+      "weather": "rain",
+      "treeTextures": 21,
+      "front": {
+        "error": 0,
+        "range": 252,
+        "greenPercent": 17.5
+      },
+      "outside": {
+        "error": 0,
+        "range": 254,
+        "greenPercent": 25.71
+      }
+    },
+    {
+      "line": "cq3",
+      "at": 23184,
+      "time": "sun",
+      "weather": "snow",
+      "treeTextures": 21,
+      "front": {
+        "error": 0,
+        "range": 236,
+        "greenPercent": 0.45
+      },
+      "outside": {
+        "error": 0,
+        "range": 250,
+        "greenPercent": 0.09
+      }
+    },
+    {
+      "line": "cqjt",
+      "at": 12617,
+      "time": "sun",
+      "weather": "clear",
+      "treeTextures": 21,
+      "front": {
+        "error": 0,
+        "range": 255,
+        "greenPercent": 0.73
+      },
+      "outside": {
+        "error": 0,
+        "range": 252,
+        "greenPercent": 0.05
+      }
+    },
+    {
+      "line": "cqjt",
+      "at": 15258,
+      "time": "dusk",
+      "weather": "clouds",
+      "treeTextures": 21,
+      "front": {
+        "error": 0,
+        "range": 205,
+        "greenPercent": 1.22
+      },
+      "outside": {
+        "error": 0,
+        "range": 255,
+        "greenPercent": 1.14
+      }
+    },
+    {
+      "line": "dl12",
+      "at": 21500,
+      "time": "sun",
+      "weather": "clear",
+      "treeTextures": 0,
+      "front": {
+        "error": 0,
+        "range": 226,
+        "greenPercent": 19.81
+      },
+      "outside": {
+        "error": 0,
+        "range": 254,
+        "greenPercent": 38.05
+      }
+    },
+    {
+      "line": "sy3",
+      "at": 7408,
+      "time": "sun",
+      "weather": "clear",
+      "treeTextures": 0,
+      "front": {
+        "error": 0,
+        "range": 211,
+        "greenPercent": 13.76
+      },
+      "outside": {
+        "error": 0,
+        "range": 251,
+        "greenPercent": 21.09
+      }
+    },
+    {
+      "line": "qd11",
+      "at": 31136,
+      "time": "sun",
+      "weather": "clear",
+      "treeTextures": 0,
+      "front": {
+        "error": 0,
+        "range": 215,
+        "greenPercent": 25.15
+      },
+      "outside": {
+        "error": 0,
+        "range": 254,
+        "greenPercent": 29.87
+      }
+    }
+  ],
+  "crossingCheck": {
+    "lines": 16,
+    "points": 1193370,
+    "pillars": 17645
+  },
+  "traffic": {
+    "lines": 26,
+    "frames": 144636,
+    "vehicles": 11164756,
+    "overlaps": 0
+  },
+  "passengers": [
+    {
+      "line": "dl12",
+      "station": "塔河湾",
+      "side": "右",
+      "before": 12,
+      "after": 12,
+      "exchanges": 4,
+      "cumulativeModels": 16
+    },
+    {
+      "line": "dl12",
+      "station": "旅顺",
+      "side": "左",
+      "before": 10,
+      "after": 11,
+      "exchanges": 4,
+      "cumulativeModels": 24
+    },
+    {
+      "line": "sy3",
+      "station": "马贝",
+      "side": "右",
+      "before": 11,
+      "after": 11,
+      "exchanges": 4,
+      "cumulativeModels": 26
+    },
+    {
+      "line": "qd11",
+      "station": "青岛科大",
+      "side": "左",
+      "before": 10,
+      "after": 10,
+      "exchanges": 4,
+      "cumulativeModels": 26
+    },
+    {
+      "line": "dl3",
+      "station": "后盐",
+      "side": "右",
+      "before": 10,
+      "after": 10,
+      "exchanges": 3,
+      "cumulativeModels": 26
+    },
+    {
+      "line": "dl201",
+      "station": "大连火车站",
+      "side": "右",
+      "before": 10,
+      "after": 10,
+      "exchanges": 4,
+      "cumulativeModels": 26
+    },
+    {
+      "line": "dl202",
+      "station": "星海广场",
+      "side": "右",
+      "before": 10,
+      "after": 10,
+      "exchanges": 3,
+      "cumulativeModels": 26
+    },
+    {
+      "line": "cq2",
+      "station": "李子坝",
+      "side": "右",
+      "before": 10,
+      "after": 10,
+      "exchanges": 3,
+      "cumulativeModels": 26
+    },
+    {
+      "line": "cq3",
+      "station": "重庆工商大学",
+      "side": "右",
+      "before": 9,
+      "after": 9,
+      "exchanges": 3,
+      "cumulativeModels": 26
+    },
+    {
+      "line": "cqloop",
+      "station": "重庆大学",
+      "side": "左",
+      "before": 10,
+      "after": 10,
+      "exchanges": 4,
+      "cumulativeModels": 26
+    }
+  ],
+  "changesInMotion": {
+    "cases": 32,
+    "frames": 1024,
+    "empty": 0,
+    "blackFrames": 0,
+    "blackPulses": 0
+  },
+  "practice": "李子坝双向穿楼、到站、开关门、出站以及存档恢复通过",
+  "trains": [
+    {
+      "line": "cq2",
+      "direction": "鱼洞",
+      "startedAt": "较场口",
+      "view": "驾驶室",
+      "rate": 8,
+      "season": "summer",
+      "weather": [
+        "rain"
+      ],
+      "stations": 24,
+      "transitions": 3,
+      "seconds": 310,
+      "maxAbsStopErrorMeters": 0,
+      "lizibaErrorMeters": 0,
+      "automaticWiperSamples": {
+        "open": 530,
+        "covered": 41
+      }
+    },
+    {
+      "line": "cq2",
+      "direction": "较场口",
+      "startedAt": "鱼洞",
+      "view": "车外",
+      "rate": 8,
+      "season": "summer",
+      "weather": [
+        "mist",
+        "overcast",
+        "rain",
+        "mist",
+        "clouds",
+        "clear",
+        "clouds",
+        "rain",
+        "overcast",
+        "rain",
+        "clouds",
+        "clear",
+        "clouds",
+        "clear",
+        "mist",
+        "clouds",
+        "rain",
+        "clouds",
+        "clear",
+        "mist",
+        "clouds",
+        "rain",
+        "overcast",
+        "rain",
+        "clouds",
+        "rain",
+        "overcast",
+        "rain",
+        "mist",
+        "clear",
+        "overcast",
+        "clouds",
+        "clear"
+      ],
+      "stations": 24,
+      "transitions": 3,
+      "seconds": 317,
+      "maxAbsStopErrorMeters": 0,
+      "lizibaErrorMeters": 0
+    }
+  ],
+  "benchmarks": [
+    {
+      "label": "desk-final",
+      "section": "牛角沱至李子坝",
+      "from": 4470,
+      "to": 5011,
+      "ready": 1858,
+      "initial": 3346,
+      "frames": 1560,
+      "fps": 58,
+      "p95": 17,
+      "max": 100,
+      "peak": [
+        [
+          3470,
+          100
+        ],
+        [
+          3970,
+          83
+        ]
+      ],
+      "long": [
+        [
+          3371,
+          102
+        ],
+        [
+          3893,
+          82
+        ],
+        [
+          4496,
+          62
+        ],
+        [
+          5973,
+          52
+        ]
+      ],
+      "imagery": 8,
+      "firstMap": 2649,
+      "camera": "outside",
+      "weather": "clear",
+      "rate": 1,
+      "practice": true,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "mobile": false
+    },
+    {
+      "label": "mobile-final",
+      "section": "牛角沱至李子坝",
+      "from": 4463,
+      "to": 5003,
+      "ready": 1799,
+      "initial": 2843,
+      "frames": 1579,
+      "fps": 59,
+      "p95": 17,
+      "max": 67,
+      "peak": [],
+      "long": [
+        [
+          2882,
+          76
+        ],
+        [
+          2959,
+          56
+        ],
+        [
+          3304,
+          59
+        ],
+        [
+          3952,
+          66
+        ]
+      ],
+      "imagery": 8,
+      "firstMap": 2158,
+      "camera": "outside",
+      "weather": "clear",
+      "rate": 1,
+      "practice": true,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mobile": true
+    },
+    {
+      "label": "return-final",
+      "section": "佛图关至李子坝",
+      "from": 24306,
+      "to": 24841,
+      "ready": 1869,
+      "initial": 3008,
+      "frames": 1822,
+      "fps": 58,
+      "p95": 17,
+      "max": 83,
+      "peak": [
+        [
+          4114,
+          83
+        ]
+      ],
+      "long": [
+        [
+          3065,
+          54
+        ],
+        [
+          3315,
+          57
+        ],
+        [
+          3805,
+          67
+        ],
+        [
+          4037,
+          85
+        ],
+        [
+          30531,
+          64
+        ]
+      ],
+      "imagery": 9,
+      "firstMap": 2213,
+      "camera": "outside",
+      "weather": "clear",
+      "rate": 1,
+      "practice": true,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "mobile": false
+    },
+    {
+      "label": "return-mobile-final",
+      "section": "佛图关至李子坝",
+      "from": 24306,
+      "to": 24840,
+      "ready": 1729,
+      "initial": 2818,
+      "frames": 1848,
+      "fps": 59,
+      "p95": 17,
+      "max": 83,
+      "peak": [
+        [
+          3785,
+          83
+        ]
+      ],
+      "long": [
+        [
+          2886,
+          65
+        ],
+        [
+          3715,
+          75
+        ],
+        [
+          30401,
+          58
+        ]
+      ],
+      "imagery": 9,
+      "firstMap": 2086,
+      "camera": "outside",
+      "weather": "clear",
+      "rate": 1,
+      "practice": true,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mobile": true
+    }
+  ]
+}

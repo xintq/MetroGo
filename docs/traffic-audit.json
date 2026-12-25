@@ -1,0 +1,210 @@
+[
+  {
+    "line": "dl3",
+    "frames": 13776,
+    "vehicles": 1576151,
+    "overlaps": 0,
+    "near": 470918,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "dl3b",
+    "frames": 3792,
+    "vehicles": 336774,
+    "overlaps": 0,
+    "near": 95971,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "dl12",
+    "frames": 9840,
+    "vehicles": 605635,
+    "overlaps": 0,
+    "near": 203752,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "dl13",
+    "frames": 12348,
+    "vehicles": 701501,
+    "overlaps": 0,
+    "near": 200410,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "dl201",
+    "frames": 2592,
+    "vehicles": 192553,
+    "overlaps": 0,
+    "near": 52329,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "dl202",
+    "frames": 3552,
+    "vehicles": 336405,
+    "overlaps": 0,
+    "near": 94999,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "sy3",
+    "frames": 4716,
+    "vehicles": 155821,
+    "overlaps": 0,
+    "near": 37734,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "qd8",
+    "frames": 2040,
+    "vehicles": 86149,
+    "overlaps": 0,
+    "near": 12761,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "qd11",
+    "frames": 12612,
+    "vehicles": 819801,
+    "overlaps": 0,
+    "near": 264425,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "qd13",
+    "frames": 14868,
+    "vehicles": 575465,
+    "overlaps": 0,
+    "near": 164514,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "cq1",
+    "frames": 5016,
+    "vehicles": 401705,
+    "overlaps": 0,
+    "near": 93090,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "cq2",
+    "frames": 8100,
+    "vehicles": 883493,
+    "overlaps": 0,
+    "near": 240837,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "cq3",
+    "frames": 11892,
+    "vehicles": 1266578,
+    "overlaps": 0,
+    "near": 385665,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "cq3b",
+    "frames": 2676,
+    "vehicles": 253736,
+    "overlaps": 0,
+    "near": 73673,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "cq4",
+    "frames": 4836,
+    "vehicles": 394482,
+    "overlaps": 0,
+    "near": 129715,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "cq5",
+    "frames": 2340,
+    "vehicles": 280518,
+    "overlaps": 0,
+    "near": 86074,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "cq6",
+    "frames": 3744,
+    "vehicles": 301816,
+    "overlaps": 0,
+    "near": 82414,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "cq6b",
+    "frames": 576,
+    "vehicles": 69526,
+    "overlaps": 0,
+    "near": 16439,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "cq9",
+    "frames": 936,
+    "vehicles": 84499,
+    "overlaps": 0,
+    "near": 19966,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "cq10",
+    "frames": 2172,
+    "vehicles": 157803,
+    "overlaps": 0,
+    "near": 36215,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "cq15",
+    "frames": 1764,
+    "vehicles": 91514,
+    "overlaps": 0,
+    "near": 25310,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "cq18",
+    "frames": 2856,
+    "vehicles": 286880,
+    "overlaps": 0,
+    "near": 88375,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "cqgb",
+    "frames": 1560,
+    "vehicles": 120989,
+    "overlaps": 0,
+    "near": 34364,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "cqloop",
+    "frames": 2112,
+    "vehicles": 245624,
+    "overlaps": 0,
+    "near": 64203,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "cqjt",
+    "frames": 5976,
+    "vehicles": 556676,
+    "overlaps": 0,
+    "near": 172314,
+    "nearOverlaps": 0
+  },
+  {
+    "line": "cqbt",
+    "frames": 7896,
+    "vehicles": 380412,
+    "overlaps": 0,
+    "near": 93402,
+    "nearOverlaps": 0
+  }
+]

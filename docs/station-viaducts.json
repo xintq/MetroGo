@@ -1,0 +1,1402 @@
+[
+  {
+    "name": "dl3 大连站",
+    "spans": 98,
+    "piers": 16,
+    "clearance": 9.19,
+    "slope": 0.0056
+  },
+  {
+    "name": "dl3 香炉礁",
+    "spans": 168,
+    "piers": 29,
+    "clearance": 9.02,
+    "slope": 0.0083
+  },
+  {
+    "name": "dl3 金家街",
+    "spans": 92,
+    "piers": 15,
+    "clearance": 7.79,
+    "slope": 0.056
+  },
+  {
+    "name": "dl3 泉水",
+    "spans": 12,
+    "piers": 2,
+    "clearance": 7.78,
+    "slope": 0.056
+  },
+  {
+    "name": "dl3 后盐",
+    "spans": 168,
+    "piers": 29,
+    "clearance": 9.85,
+    "slope": 0.02
+  },
+  {
+    "name": "dl3 大连湾",
+    "spans": 160,
+    "piers": 31,
+    "clearance": 7.83,
+    "slope": 0.0284
+  },
+  {
+    "name": "dl3 金马路",
+    "spans": 168,
+    "piers": 30,
+    "clearance": 7.78,
+    "slope": 0.056
+  },
+  {
+    "name": "dl3 开发区",
+    "spans": 168,
+    "piers": 32,
+    "clearance": 9.33,
+    "slope": 0.0268
+  },
+  {
+    "name": "dl3b 九里",
+    "spans": 98,
+    "piers": 15,
+    "clearance": 7.78,
+    "slope": 0.056
+  },
+  {
+    "name": "dl3b 十九局",
+    "spans": 168,
+    "piers": 30,
+    "clearance": 9.46,
+    "slope": 0.015
+  },
+  {
+    "name": "dl3b 和平路",
+    "spans": 168,
+    "piers": 29,
+    "clearance": 8.77,
+    "slope": 0.0234
+  },
+  {
+    "name": "dl3b 东山路",
+    "spans": 168,
+    "piers": 35,
+    "clearance": 9.48,
+    "slope": 0.0167
+  },
+  {
+    "name": "dl3b 鸿玮澜山",
+    "spans": 168,
+    "piers": 28,
+    "clearance": 9.62,
+    "slope": 0.025
+  },
+  {
+    "name": "dl3b 通世泰",
+    "spans": 168,
+    "piers": 30,
+    "clearance": 8.45,
+    "slope": 0.0302
+  },
+  {
+    "name": "dl3b 开发区",
+    "spans": 98,
+    "piers": 16,
+    "clearance": 9.79,
+    "slope": 0.0153
+  },
+  {
+    "name": "dl12 蔡大岭",
+    "spans": 168,
+    "piers": 30,
+    "clearance": 7.79,
+    "slope": 0.0513
+  },
+  {
+    "name": "dl12 黄泥川",
+    "spans": 150,
+    "piers": 27,
+    "clearance": 7.81,
+    "slope": 0.056
+  },
+  {
+    "name": "dl12 龙王塘",
+    "spans": 168,
+    "piers": 31,
+    "clearance": 9.41,
+    "slope": 0.0134
+  },
+  {
+    "name": "dl12 塔河湾",
+    "spans": 168,
+    "piers": 32,
+    "clearance": 7.78,
+    "slope": 0.0227
+  },
+  {
+    "name": "dl12 旅顺",
+    "spans": 168,
+    "piers": 30,
+    "clearance": 8.49,
+    "slope": 0.015
+  },
+  {
+    "name": "dl12 铁山",
+    "spans": 168,
+    "piers": 42,
+    "clearance": 9.63,
+    "slope": 0.0157
+  },
+  {
+    "name": "dl12 旅顺新港",
+    "spans": 98,
+    "piers": 16,
+    "clearance": 9.81,
+    "slope": 0.0268
+  },
+  {
+    "name": "dl13 普兰店振兴街",
+    "spans": 98,
+    "piers": 15,
+    "clearance": 8.94,
+    "slope": 0.005
+  },
+  {
+    "name": "dl13 普兰店开发区",
+    "spans": 168,
+    "piers": 30,
+    "clearance": 9.33,
+    "slope": 0.0083
+  },
+  {
+    "name": "dl13 海湾高中",
+    "spans": 168,
+    "piers": 31,
+    "clearance": 9.31,
+    "slope": 0.0067
+  },
+  {
+    "name": "dl13 大医三院",
+    "spans": 168,
+    "piers": 30,
+    "clearance": 9.67,
+    "slope": 0.0033
+  },
+  {
+    "name": "dl13 长店堡",
+    "spans": 133,
+    "piers": 23,
+    "clearance": 7.77,
+    "slope": 0.056
+  },
+  {
+    "name": "dl13 石河北海",
+    "spans": 168,
+    "piers": 29,
+    "clearance": 9.51,
+    "slope": 0.0084
+  },
+  {
+    "name": "dl13 普湾体育场",
+    "spans": 168,
+    "piers": 30,
+    "clearance": 9.7,
+    "slope": 0.0083
+  },
+  {
+    "name": "dl13 石河黄旗",
+    "spans": 61,
+    "piers": 12,
+    "clearance": 7.78,
+    "slope": 0.056
+  },
+  {
+    "name": "dl13 三十里堡",
+    "spans": 30,
+    "piers": 5,
+    "clearance": 7.78,
+    "slope": 0.056
+  },
+  {
+    "name": "dl13 二十里堡",
+    "spans": 28,
+    "piers": 7,
+    "clearance": 7.78,
+    "slope": 0.056
+  },
+  {
+    "name": "dl13 十三里",
+    "spans": 167,
+    "piers": 29,
+    "clearance": 8.45,
+    "slope": 0.025
+  },
+  {
+    "name": "dl13 九里",
+    "spans": 98,
+    "piers": 15,
+    "clearance": 8.54,
+    "slope": 0.0167
+  },
+  {
+    "name": "dl202 解放广场",
+    "spans": 12,
+    "piers": 4,
+    "clearance": 5.84,
+    "slope": 0.0553
+  },
+  {
+    "name": "dl202 星海公园",
+    "spans": 52,
+    "piers": 12,
+    "clearance": 5.82,
+    "slope": 0.0553
+  },
+  {
+    "name": "dl202 黑石礁",
+    "spans": 123,
+    "piers": 24,
+    "clearance": 5.76,
+    "slope": 0.0553
+  },
+  {
+    "name": "dl202 学苑广场地铁站",
+    "spans": 15,
+    "piers": 5,
+    "clearance": 5.79,
+    "slope": 0.0551
+  },
+  {
+    "name": "dl202 海事大学",
+    "spans": 63,
+    "piers": 15,
+    "clearance": 5.83,
+    "slope": 0.0553
+  },
+  {
+    "name": "dl202 万达广场",
+    "spans": 6,
+    "piers": 3,
+    "clearance": 5.83,
+    "slope": 0.0553
+  },
+  {
+    "name": "sy3 李达",
+    "spans": 98,
+    "piers": 14,
+    "clearance": 9.88,
+    "slope": 0.0044
+  },
+  {
+    "name": "sy3 铁西汽车工厂",
+    "spans": 168,
+    "piers": 28,
+    "clearance": 9.84,
+    "slope": 0.0083
+  },
+  {
+    "name": "sy3 马贝",
+    "spans": 168,
+    "piers": 32,
+    "clearance": 9.88,
+    "slope": 0.0033
+  },
+  {
+    "name": "sy3 中德大街",
+    "spans": 168,
+    "piers": 29,
+    "clearance": 9.68,
+    "slope": 0.0033
+  },
+  {
+    "name": "sy3 细河悠谷",
+    "spans": 168,
+    "piers": 31,
+    "clearance": 9.45,
+    "slope": 0.0166
+  },
+  {
+    "name": "sy3 翟家",
+    "spans": 168,
+    "piers": 31,
+    "clearance": 9.33,
+    "slope": 0.0117
+  },
+  {
+    "name": "sy3 工业大学",
+    "spans": 168,
+    "piers": 27,
+    "clearance": 9.55,
+    "slope": 0.0034
+  },
+  {
+    "name": "sy3 宁官",
+    "spans": 168,
+    "piers": 27,
+    "clearance": 7.78,
+    "slope": 0.056
+  },
+  {
+    "name": "sy3 余良",
+    "spans": 168,
+    "piers": 32,
+    "clearance": 8.98,
+    "slope": 0.0085
+  },
+  {
+    "name": "qd8 胶东",
+    "spans": 168,
+    "piers": 27,
+    "clearance": 9.75,
+    "slope": 0.02
+  },
+  {
+    "name": "qd11 张村",
+    "spans": 154,
+    "piers": 29,
+    "clearance": 9.33,
+    "slope": 0.0164
+  },
+  {
+    "name": "qd11 枯桃",
+    "spans": 168,
+    "piers": 29,
+    "clearance": 8.27,
+    "slope": 0.02
+  },
+  {
+    "name": "qd11 海洋大学",
+    "spans": 168,
+    "piers": 31,
+    "clearance": 7.81,
+    "slope": 0.0312
+  },
+  {
+    "name": "qd11 世博园",
+    "spans": 168,
+    "piers": 29,
+    "clearance": 7.79,
+    "slope": 0.056
+  },
+  {
+    "name": "qd11 北宅",
+    "spans": 168,
+    "piers": 30,
+    "clearance": 8.65,
+    "slope": 0.0301
+  },
+  {
+    "name": "qd11 北九水",
+    "spans": 168,
+    "piers": 30,
+    "clearance": 9.2,
+    "slope": 0.0302
+  },
+  {
+    "name": "qd11 庙石",
+    "spans": 168,
+    "piers": 30,
+    "clearance": 12.4,
+    "slope": 0.0301
+  },
+  {
+    "name": "qd11 浦里",
+    "spans": 168,
+    "piers": 44,
+    "clearance": 8.51,
+    "slope": 0.0267
+  },
+  {
+    "name": "qd11 鳌山卫",
+    "spans": 168,
+    "piers": 31,
+    "clearance": 7.79,
+    "slope": 0.0284
+  },
+  {
+    "name": "qd11 山东大学",
+    "spans": 168,
+    "piers": 29,
+    "clearance": 8.33,
+    "slope": 0.0234
+  },
+  {
+    "name": "qd11 蓝色硅谷",
+    "spans": 168,
+    "piers": 29,
+    "clearance": 7.78,
+    "slope": 0.056
+  },
+  {
+    "name": "qd11 水泊",
+    "spans": 168,
+    "piers": 30,
+    "clearance": 9.28,
+    "slope": 0.005
+  },
+  {
+    "name": "qd11 博览中心",
+    "spans": 127,
+    "piers": 23,
+    "clearance": 8.78,
+    "slope": 0.0285
+  },
+  {
+    "name": "qd11 温泉东",
+    "spans": 168,
+    "piers": 29,
+    "clearance": 7.78,
+    "slope": 0.0558
+  },
+  {
+    "name": "qd11 皋虞",
+    "spans": 168,
+    "piers": 29,
+    "clearance": 8.75,
+    "slope": 0.0148
+  },
+  {
+    "name": "qd11 臧村",
+    "spans": 168,
+    "piers": 29,
+    "clearance": 7.78,
+    "slope": 0.035
+  },
+  {
+    "name": "qd11 钱谷山",
+    "spans": 98,
+    "piers": 17,
+    "clearance": 9.44,
+    "slope": 0.0019
+  },
+  {
+    "name": "qd13 隐珠",
+    "spans": 168,
+    "piers": 29,
+    "clearance": 9.09,
+    "slope": 0.0084
+  },
+  {
+    "name": "qd13 凤凰山路",
+    "spans": 168,
+    "piers": 29,
+    "clearance": 7.81,
+    "slope": 0.056
+  },
+  {
+    "name": "qd13 双珠路",
+    "spans": 168,
+    "piers": 29,
+    "clearance": 9.29,
+    "slope": 0.0067
+  },
+  {
+    "name": "qd13 世纪大道",
+    "spans": 168,
+    "piers": 32,
+    "clearance": 8.61,
+    "slope": 0.0067
+  },
+  {
+    "name": "qd13 盛海路(世博城)",
+    "spans": 168,
+    "piers": 28,
+    "clearance": 9.25,
+    "slope": 0.01
+  },
+  {
+    "name": "qd13 大珠山",
+    "spans": 168,
+    "piers": 30,
+    "clearance": 8.95,
+    "slope": 0.0099
+  },
+  {
+    "name": "qd13 张家楼",
+    "spans": 168,
+    "piers": 30,
+    "clearance": 7.78,
+    "slope": 0.0321
+  },
+  {
+    "name": "qd13 古镇口",
+    "spans": 168,
+    "piers": 30,
+    "clearance": 9.48,
+    "slope": 0.015
+  },
+  {
+    "name": "qd13 龙湾",
+    "spans": 168,
+    "piers": 31,
+    "clearance": 8.94,
+    "slope": 0.0267
+  },
+  {
+    "name": "qd13 琅琊",
+    "spans": 168,
+    "piers": 30,
+    "clearance": 7.78,
+    "slope": 0.056
+  },
+  {
+    "name": "qd13 贡口湾",
+    "spans": 168,
+    "piers": 30,
+    "clearance": 9.54,
+    "slope": 0.005
+  },
+  {
+    "name": "qd13 董家口港",
+    "spans": 168,
+    "piers": 30,
+    "clearance": 9.1,
+    "slope": 0.005
+  },
+  {
+    "name": "qd13 泊里",
+    "spans": 168,
+    "piers": 29,
+    "clearance": 9.51,
+    "slope": 0.005
+  },
+  {
+    "name": "qd13 董家口火车站",
+    "spans": 98,
+    "piers": 16,
+    "clearance": 7.78,
+    "slope": 0.056
+  },
+  {
+    "name": "cq1 磁器口",
+    "spans": 157,
+    "piers": 34,
+    "clearance": 11.43,
+    "slope": 0.0351
+  },
+  {
+    "name": "cq1 石井坡",
+    "spans": 168,
+    "piers": 40,
+    "clearance": 11.13,
+    "slope": 0.025
+  },
+  {
+    "name": "cq1 双碑",
+    "spans": 168,
+    "piers": 29,
+    "clearance": 8.17,
+    "slope": 0.0384
+  },
+  {
+    "name": "cq1 赖家桥",
+    "spans": 168,
+    "piers": 27,
+    "clearance": 13.87,
+    "slope": 0.0283
+  },
+  {
+    "name": "cq1 微电园",
+    "spans": 168,
+    "piers": 26,
+    "clearance": 13.39,
+    "slope": 0.0233
+  },
+  {
+    "name": "cq1 陈家桥",
+    "spans": 168,
+    "piers": 27,
+    "clearance": 12.74,
+    "slope": 0.025
+  },
+  {
+    "name": "cq1 大学城",
+    "spans": 168,
+    "piers": 37,
+    "clearance": 13.11,
+    "slope": 0.03
+  },
+  {
+    "name": "cq1 尖顶坡",
+    "spans": 168,
+    "piers": 27,
+    "clearance": 9.23,
+    "slope": 0.0367
+  },
+  {
+    "name": "cq1 璧山",
+    "spans": 98,
+    "piers": 14,
+    "clearance": 12.64,
+    "slope": 0.0134
+  },
+  {
+    "name": "cq2 黄花园",
+    "spans": 168,
+    "piers": 31,
+    "clearance": 16.26,
+    "slope": 0.056
+  },
+  {
+    "name": "cq2 大溪沟",
+    "spans": 168,
+    "piers": 41,
+    "clearance": 9.15,
+    "slope": 0.0351
+  },
+  {
+    "name": "cq2 曾家岩",
+    "spans": 168,
+    "piers": 55,
+    "clearance": 7.63,
+    "slope": 0.056
+  },
+  {
+    "name": "cq2 牛角沱",
+    "spans": 168,
+    "piers": 32,
+    "clearance": 7.83,
+    "slope": 0.056
+  },
+  {
+    "name": "cq2 李子坝",
+    "spans": 168,
+    "piers": 33,
+    "clearance": 7.93,
+    "slope": 0.056
+  },
+  {
+    "name": "cq2 佛图关",
+    "spans": 168,
+    "piers": 27,
+    "clearance": 7.93,
+    "slope": 0.056
+  },
+  {
+    "name": "cq2 袁家岗",
+    "spans": 168,
+    "piers": 34,
+    "clearance": 10.91,
+    "slope": 0.0462
+  },
+  {
+    "name": "cq2 谢家湾",
+    "spans": 168,
+    "piers": 32,
+    "clearance": 11.14,
+    "slope": 0.0473
+  },
+  {
+    "name": "cq2 杨家坪",
+    "spans": 168,
+    "piers": 28,
+    "clearance": 9.93,
+    "slope": 0.0383
+  },
+  {
+    "name": "cq2 动物园",
+    "spans": 168,
+    "piers": 45,
+    "clearance": 12.31,
+    "slope": 0.0334
+  },
+  {
+    "name": "cq2 大堰村",
+    "spans": 168,
+    "piers": 27,
+    "clearance": 11.92,
+    "slope": 0.0383
+  },
+  {
+    "name": "cq2 马王场",
+    "spans": 168,
+    "piers": 29,
+    "clearance": 7.82,
+    "slope": 0.056
+  },
+  {
+    "name": "cq2 平安",
+    "spans": 168,
+    "piers": 27,
+    "clearance": 10.35,
+    "slope": 0.056
+  },
+  {
+    "name": "cq2 大渡口",
+    "spans": 168,
+    "piers": 41,
+    "clearance": 8.27,
+    "slope": 0.056
+  },
+  {
+    "name": "cq2 新山村",
+    "spans": 168,
+    "piers": 36,
+    "clearance": 10.82,
+    "slope": 0.0384
+  },
+  {
+    "name": "cq2 天堂堡",
+    "spans": 168,
+    "piers": 29,
+    "clearance": 9.78,
+    "slope": 0.03
+  },
+  {
+    "name": "cq2 建桥",
+    "spans": 168,
+    "piers": 28,
+    "clearance": 9.36,
+    "slope": 0.0417
+  },
+  {
+    "name": "cq2 金家湾",
+    "spans": 168,
+    "piers": 27,
+    "clearance": 12.16,
+    "slope": 0.0367
+  },
+  {
+    "name": "cq2 刘家坝",
+    "spans": 168,
+    "piers": 27,
+    "clearance": 7.83,
+    "slope": 0.056
+  },
+  {
+    "name": "cq2 白居寺",
+    "spans": 168,
+    "piers": 31,
+    "clearance": 9.73,
+    "slope": 0.0367
+  },
+  {
+    "name": "cq2 大江",
+    "spans": 168,
+    "piers": 29,
+    "clearance": 9.28,
+    "slope": 0.0551
+  },
+  {
+    "name": "cq2 鱼洞",
+    "spans": 98,
+    "piers": 14,
+    "clearance": 12.97,
+    "slope": 0.042
+  },
+  {
+    "name": "cq3 鱼洞",
+    "spans": 98,
+    "piers": 19,
+    "clearance": 12.38,
+    "slope": 0.015
+  },
+  {
+    "name": "cq3 金竹",
+    "spans": 168,
+    "piers": 33,
+    "clearance": 8.02,
+    "slope": 0.056
+  },
+  {
+    "name": "cq3 鱼胡路",
+    "spans": 168,
+    "piers": 30,
+    "clearance": 9.57,
+    "slope": 0.0467
+  },
+  {
+    "name": "cq3 学堂湾",
+    "spans": 168,
+    "piers": 26,
+    "clearance": 11.17,
+    "slope": 0.0501
+  },
+  {
+    "name": "cq3 大山村",
+    "spans": 168,
+    "piers": 27,
+    "clearance": 9.84,
+    "slope": 0.01
+  },
+  {
+    "name": "cq3 花溪",
+    "spans": 168,
+    "piers": 43,
+    "clearance": 11.67,
+    "slope": 0.0183
+  },
+  {
+    "name": "cq3 岔路口",
+    "spans": 168,
+    "piers": 52,
+    "clearance": 7.78,
+    "slope": 0.0559
+  },
+  {
+    "name": "cq3 九公里",
+    "spans": 168,
+    "piers": 35,
+    "clearance": 11.95,
+    "slope": 0.0433
+  },
+  {
+    "name": "cq3 麒龙",
+    "spans": 168,
+    "piers": 33,
+    "clearance": 7.75,
+    "slope": 0.056
+  },
+  {
+    "name": "cq3 八公里",
+    "spans": 168,
+    "piers": 33,
+    "clearance": 12.49,
+    "slope": 0.0433
+  },
+  {
+    "name": "cq3 重庆交通大学",
+    "spans": 168,
+    "piers": 28,
+    "clearance": 7.78,
+    "slope": 0.056
+  },
+  {
+    "name": "cq3 六公里",
+    "spans": 168,
+    "piers": 28,
+    "clearance": 11.8,
+    "slope": 0.0435
+  },
+  {
+    "name": "cq3 重庆工商大学",
+    "spans": 168,
+    "piers": 45,
+    "clearance": 12.18,
+    "slope": 0.046
+  },
+  {
+    "name": "cq3 四公里",
+    "spans": 168,
+    "piers": 41,
+    "clearance": 12.8,
+    "slope": 0.0267
+  },
+  {
+    "name": "cq3 铜元局",
+    "spans": 107,
+    "piers": 28,
+    "clearance": 19.64,
+    "slope": 0.056
+  },
+  {
+    "name": "cq3 牛角沱",
+    "spans": 151,
+    "piers": 27,
+    "clearance": 7.77,
+    "slope": 0.056
+  },
+  {
+    "name": "cq3 华新街",
+    "spans": 93,
+    "piers": 13,
+    "clearance": 7.78,
+    "slope": 0.056
+  },
+  {
+    "name": "cq3 唐家院子",
+    "spans": 168,
+    "piers": 28,
+    "clearance": 11.13,
+    "slope": 0.056
+  },
+  {
+    "name": "cq3 狮子坪",
+    "spans": 137,
+    "piers": 23,
+    "clearance": 11.96,
+    "slope": 0.05
+  },
+  {
+    "name": "cq3 童家院子",
+    "spans": 38,
+    "piers": 8,
+    "clearance": 7.78,
+    "slope": 0.056
+  },
+  {
+    "name": "cq3 金渝",
+    "spans": 168,
+    "piers": 29,
+    "clearance": 11.12,
+    "slope": 0.0552
+  },
+  {
+    "name": "cq3 金童路",
+    "spans": 168,
+    "piers": 28,
+    "clearance": 11.33,
+    "slope": 0.05
+  },
+  {
+    "name": "cq3 鸳鸯",
+    "spans": 168,
+    "piers": 35,
+    "clearance": 9.56,
+    "slope": 0.025
+  },
+  {
+    "name": "cq3 园博园",
+    "spans": 168,
+    "piers": 37,
+    "clearance": 13.43,
+    "slope": 0.0367
+  },
+  {
+    "name": "cq3 翠云",
+    "spans": 168,
+    "piers": 27,
+    "clearance": 8.73,
+    "slope": 0.056
+  },
+  {
+    "name": "cq3 长福路",
+    "spans": 168,
+    "piers": 37,
+    "clearance": 12.44,
+    "slope": 0.0235
+  },
+  {
+    "name": "cq3 回兴",
+    "spans": 168,
+    "piers": 53,
+    "clearance": 12.32,
+    "slope": 0.048
+  },
+  {
+    "name": "cq3 双龙",
+    "spans": 168,
+    "piers": 43,
+    "clearance": 8.76,
+    "slope": 0.056
+  },
+  {
+    "name": "cq3 碧津",
+    "spans": 168,
+    "piers": 29,
+    "clearance": 13.95,
+    "slope": 0.0134
+  },
+  {
+    "name": "cq3b 碧津",
+    "spans": 98,
+    "piers": 16,
+    "clearance": 14.04,
+    "slope": 0.0068
+  },
+  {
+    "name": "cq3b 双凤桥",
+    "spans": 163,
+    "piers": 35,
+    "clearance": 10.89,
+    "slope": 0.0251
+  },
+  {
+    "name": "cq3b 高堡湖",
+    "spans": 168,
+    "piers": 30,
+    "clearance": 12.52,
+    "slope": 0.056
+  },
+  {
+    "name": "cq3b 观月路",
+    "spans": 168,
+    "piers": 41,
+    "clearance": 9.39,
+    "slope": 0.056
+  },
+  {
+    "name": "cq3b 莲花",
+    "spans": 168,
+    "piers": 31,
+    "clearance": 7.78,
+    "slope": 0.056
+  },
+  {
+    "name": "cq3b 举人坝",
+    "spans": 98,
+    "piers": 15,
+    "clearance": 7.79,
+    "slope": 0.056
+  },
+  {
+    "name": "cq4 黄岭",
+    "spans": 98,
+    "piers": 16,
+    "clearance": 8.62,
+    "slope": 0.0384
+  },
+  {
+    "name": "cq4 石船",
+    "spans": 168,
+    "piers": 28,
+    "clearance": 7.76,
+    "slope": 0.056
+  },
+  {
+    "name": "cq4 桐梓林",
+    "spans": 168,
+    "piers": 44,
+    "clearance": 8.96,
+    "slope": 0.0384
+  },
+  {
+    "name": "cq4 果园物流枢纽",
+    "spans": 168,
+    "piers": 37,
+    "clearance": 7.75,
+    "slope": 0.056
+  },
+  {
+    "name": "cq4 鹿栖",
+    "spans": 168,
+    "piers": 27,
+    "clearance": 7.79,
+    "slope": 0.056
+  },
+  {
+    "name": "cq4 太平冲",
+    "spans": 168,
+    "piers": 41,
+    "clearance": 7.79,
+    "slope": 0.056
+  },
+  {
+    "name": "cq4 寸滩",
+    "spans": 168,
+    "piers": 34,
+    "clearance": 7.77,
+    "slope": 0.056
+  },
+  {
+    "name": "cq5 忠恕沱",
+    "spans": 103,
+    "piers": 22,
+    "clearance": 16.46,
+    "slope": 0.0385
+  },
+  {
+    "name": "cq5 中梁山",
+    "spans": 168,
+    "piers": 32,
+    "clearance": 12.9,
+    "slope": 0.0334
+  },
+  {
+    "name": "cq5 金建路",
+    "spans": 168,
+    "piers": 28,
+    "clearance": 11.93,
+    "slope": 0.015
+  },
+  {
+    "name": "cq5 华岩中心",
+    "spans": 168,
+    "piers": 28,
+    "clearance": 13.2,
+    "slope": 0.0216
+  },
+  {
+    "name": "cq5 跳磴",
+    "spans": 98,
+    "piers": 13,
+    "clearance": 11.02,
+    "slope": 0.0317
+  },
+  {
+    "name": "cq6 刘家坪",
+    "spans": 168,
+    "piers": 51,
+    "clearance": 9.42,
+    "slope": 0.0384
+  },
+  {
+    "name": "cq6 大剧院",
+    "spans": 100,
+    "piers": 28,
+    "clearance": 7.78,
+    "slope": 0.056
+  },
+  {
+    "name": "cq6 大竹林",
+    "spans": 168,
+    "piers": 30,
+    "clearance": 13.73,
+    "slope": 0.0384
+  },
+  {
+    "name": "cq6 康庄",
+    "spans": 168,
+    "piers": 27,
+    "clearance": 14.05,
+    "slope": 0.0384
+  },
+  {
+    "name": "cq6 九曲河",
+    "spans": 168,
+    "piers": 33,
+    "clearance": 9.12,
+    "slope": 0.0385
+  },
+  {
+    "name": "cq6 龙凤溪",
+    "spans": 99,
+    "piers": 27,
+    "clearance": 7.78,
+    "slope": 0.056
+  },
+  {
+    "name": "cq6b 刘家坪",
+    "spans": 98,
+    "piers": 51,
+    "clearance": 11.19,
+    "slope": 0.0384
+  },
+  {
+    "name": "cq6b 百乐园",
+    "spans": 134,
+    "piers": 23,
+    "clearance": 13.01,
+    "slope": 0.0335
+  },
+  {
+    "name": "cq9 化龙桥",
+    "spans": 141,
+    "piers": 25,
+    "clearance": 7.76,
+    "slope": 0.056
+  },
+  {
+    "name": "cq9 溉澜溪",
+    "spans": 131,
+    "piers": 22,
+    "clearance": 7.81,
+    "slope": 0.0558
+  },
+  {
+    "name": "cq9 丛岩寺",
+    "spans": 144,
+    "piers": 21,
+    "clearance": 7.78,
+    "slope": 0.056
+  },
+  {
+    "name": "cq9 花石沟",
+    "spans": 30,
+    "piers": 2,
+    "clearance": 7.86,
+    "slope": 0.056
+  },
+  {
+    "name": "cq10 曾家岩",
+    "spans": 89,
+    "piers": 55,
+    "clearance": 7.77,
+    "slope": 0.056
+  },
+  {
+    "name": "cq10 长河",
+    "spans": 168,
+    "piers": 27,
+    "clearance": 13.19,
+    "slope": 0.025
+  },
+  {
+    "name": "cq15 井口",
+    "spans": 64,
+    "piers": 8,
+    "clearance": 15.74,
+    "slope": 0.056
+  },
+  {
+    "name": "cq18 跳磴南",
+    "spans": 98,
+    "piers": 14,
+    "clearance": 9.72,
+    "slope": 0.03
+  },
+  {
+    "name": "cq18 跳磴",
+    "spans": 168,
+    "piers": 29,
+    "clearance": 8.15,
+    "slope": 0.0384
+  },
+  {
+    "name": "cq18 金鳌山",
+    "spans": 145,
+    "piers": 48,
+    "clearance": 9.16,
+    "slope": 0.0413
+  },
+  {
+    "name": "cq18 伏牛溪",
+    "spans": 144,
+    "piers": 23,
+    "clearance": 7.81,
+    "slope": 0.056
+  },
+  {
+    "name": "cq18 茄子溪",
+    "spans": 104,
+    "piers": 14,
+    "clearance": 16.36,
+    "slope": 0.0384
+  },
+  {
+    "name": "cq18 巴滨路湿地公园",
+    "spans": 100,
+    "piers": 15,
+    "clearance": 7.81,
+    "slope": 0.056
+  },
+  {
+    "name": "cq18 李家沱大桥",
+    "spans": 168,
+    "piers": 28,
+    "clearance": 7.75,
+    "slope": 0.056
+  },
+  {
+    "name": "cqgb 沙河坝",
+    "spans": 98,
+    "piers": 14,
+    "clearance": 10.83,
+    "slope": 0.0119
+  },
+  {
+    "name": "cqgb 红岩坪",
+    "spans": 168,
+    "piers": 28,
+    "clearance": 7.76,
+    "slope": 0.056
+  },
+  {
+    "name": "cqloop 海棠溪",
+    "spans": 168,
+    "piers": 26,
+    "clearance": 7.8,
+    "slope": 0.0559
+  },
+  {
+    "name": "cqloop 罗家坝",
+    "spans": 168,
+    "piers": 32,
+    "clearance": 10.11,
+    "slope": 0.0217
+  },
+  {
+    "name": "cqloop 四公里",
+    "spans": 97,
+    "piers": 12,
+    "clearance": 7.8,
+    "slope": 0.056
+  },
+  {
+    "name": "cqjt 跳磴",
+    "spans": 98,
+    "piers": 12,
+    "clearance": 7.79,
+    "slope": 0.056
+  },
+  {
+    "name": "cqjt 石林寺",
+    "spans": 168,
+    "piers": 27,
+    "clearance": 13.62,
+    "slope": 0.0283
+  },
+  {
+    "name": "cqjt 九龙园",
+    "spans": 96,
+    "piers": 14,
+    "clearance": 7.79,
+    "slope": 0.056
+  },
+  {
+    "name": "cqjt 双福",
+    "spans": 168,
+    "piers": 27,
+    "clearance": 13.31,
+    "slope": 0.0233
+  },
+  {
+    "name": "cqjt 享堂",
+    "spans": 168,
+    "piers": 31,
+    "clearance": 12.8,
+    "slope": 0.02
+  },
+  {
+    "name": "cqjt 江津高铁",
+    "spans": 168,
+    "piers": 27,
+    "clearance": 10.96,
+    "slope": 0.0334
+  },
+  {
+    "name": "cqjt 圣泉寺",
+    "spans": 98,
+    "piers": 13,
+    "clearance": 11.06,
+    "slope": 0.0234
+  },
+  {
+    "name": "cqbt 璧山",
+    "spans": 98,
+    "piers": 30,
+    "clearance": 12.07,
+    "slope": 0.0251
+  },
+  {
+    "name": "cqbt 璧城",
+    "spans": 12,
+    "piers": 4,
+    "clearance": 8.33,
+    "slope": 0.056
+  },
+  {
+    "name": "cqbt 河边",
+    "spans": 50,
+    "piers": 10,
+    "clearance": 7.79,
+    "slope": 0.056
+  },
+  {
+    "name": "cqbt 庆隆",
+    "spans": 64,
+    "piers": 13,
+    "clearance": 7.78,
+    "slope": 0.056
+  },
+  {
+    "name": "cqbt 科创新城",
+    "spans": 51,
+    "piers": 10,
+    "clearance": 7.77,
+    "slope": 0.056
+  },
+  {
+    "name": "cqbt 铜梁龙城天街",
+    "spans": 168,
+    "piers": 29,
+    "clearance": 12.51,
+    "slope": 0.0167
+  },
+  {
+    "name": "cqbt 铜梁西",
+    "spans": 98,
+    "piers": 22,
+    "clearance": 10.76,
+    "slope": 0.0033
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "cq1",
+    "tiles": 13,
+    "area": 2396323.2,
+    "shore": 21708.2,
+    "clipped": 5018,
+    "newTriangles": 2504,
+    "maxError": 0.0
+  },
+  {
+    "id": "cq2",
+    "tiles": 26,
+    "area": 7414137.1,
+    "shore": 39373.1,
+    "clipped": 14690,
+    "newTriangles": 4256,
+    "maxError": 0.0
+  },
+  {
+    "id": "cq3",
+    "tiles": 21,
+    "area": 6451732.2,
+    "shore": 32973.0,
+    "clipped": 12714,
+    "newTriangles": 3782,
+    "maxError": 0.0
+  },
+  {
+    "id": "cq4",
+    "tiles": 28,
+    "area": 7611541.2,
+    "shore": 37638.9,
+    "clipped": 15012,
+    "newTriangles": 4287,
+    "maxError": 0.0
+  },
+  {
+    "id": "cq5",
+    "tiles": 4,
+    "area": 1208602.9,
+    "shore": 6260.7,
+    "clipped": 2410,
+    "newTriangles": 686,
+    "maxError": 0.0
+  },
+  {
+    "id": "cq6",
+    "tiles": 23,
+    "area": 6112568.8,
+    "shore": 32733.3,
+    "clipped": 12191,
+    "newTriangles": 3683,
+    "maxError": 0.0
+  },
+  {
+    "id": "cq9",
+    "tiles": 15,
+    "area": 4648542.2,
+    "shore": 21775.4,
+    "clipped": 9144,
+    "newTriangles": 2431,
+    "maxError": 0.0
+  },
+  {
+    "id": "cq10",
+    "tiles": 10,
+    "area": 3503468.0,
+    "shore": 17719.8,
+    "clipped": 6914,
+    "newTriangles": 1875,
+    "maxError": 0.0
+  },
+  {
+    "id": "cq15",
+    "tiles": 12,
+    "area": 2153703.3,
+    "shore": 21393.3,
+    "clipped": 4620,
+    "newTriangles": 2410,
+    "maxError": 0.0
+  },
+  {
+    "id": "cq18",
+    "tiles": 16,
+    "area": 5017997.1,
+    "shore": 18568.6,
+    "clipped": 9742,
+    "newTriangles": 2299,
+    "maxError": 0.0
+  },
+  {
+    "id": "cqgb",
+    "tiles": 10,
+    "area": 1130103.7,
+    "shore": 17704.1,
+    "clipped": 2564,
+    "newTriangles": 1982,
+    "maxError": 0.0
+  },
+  {
+    "id": "cqloop",
+    "tiles": 23,
+    "area": 7285879.3,
+    "shore": 33080.3,
+    "clipped": 14315,
+    "newTriangles": 3929,
+    "maxError": 0.0
+  },
+  {
+    "id": "cqjt",
+    "tiles": 3,
+    "area": 368379.7,
+    "shore": 10048.0,
+    "clipped": 986,
+    "newTriangles": 1324,
+    "maxError": 0.0
+  },
+  {
+    "id": "cqbt",
+    "tiles": 8,
+    "area": 482120.1,
+    "shore": 12760.6,
+    "clipped": 1248,
+    "newTriangles": 1485,
+    "maxError": 0.0
+  }
+]

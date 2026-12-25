@@ -1,0 +1,1462 @@
+{
+  "cq1": {
+    "candidates": 4,
+    "ignored": {
+      "地形": 2,
+      "避让": 1
+    },
+    "places": [
+      {
+        "way": 1269045614,
+        "street": 1245007777,
+        "kind": "basketball",
+        "squareMeters": 267.8,
+        "grade": 0.0232,
+        "fill": 1048,
+        "goals": 0,
+        "outlines": 14,
+        "access": [
+          {
+            "way": 1245007777,
+            "grade": 0.1275,
+            "ends": [
+              -28113.221,
+              -4781.502,
+              -28099.03,
+              -4776.13
+            ],
+            "faces": 20
+          }
+        ],
+        "treeSetbacks": 0
+      }
+    ],
+    "connections": [
+      {
+        "way": 1244597860,
+        "type": "footway",
+        "streets": [
+          1244597859,
+          1271469904
+        ],
+        "twoEnds": true,
+        "faces": 32,
+        "meters": 25.2,
+        "grade": 0.06623,
+        "width": 1.92
+      },
+      {
+        "way": 1268385814,
+        "type": "steps",
+        "streets": [
+          1268385809,
+          485339392
+        ],
+        "twoEnds": false,
+        "faces": 16,
+        "meters": 1.09,
+        "grade": 0.147,
+        "width": 1.92
+      }
+    ],
+    "skipped": {
+      "折返": 1,
+      "端高差": 1
+    },
+    "curbCuts": 28,
+    "foundations": {
+      "abutments": 55,
+      "feet": 3,
+      "exposed": 3
+    }
+  },
+  "cq10": {
+    "candidates": 0,
+    "ignored": {},
+    "places": [],
+    "connections": [
+      {
+        "way": 847120061,
+        "type": "steps",
+        "streets": [
+          847120072,
+          847120062
+        ],
+        "twoEnds": false,
+        "faces": 15,
+        "meters": 4.01,
+        "grade": 0.147,
+        "width": 1.92
+      }
+    ],
+    "skipped": {
+      "固定设施": 1
+    },
+    "curbCuts": 10,
+    "foundations": {
+      "abutments": 252,
+      "feet": 59,
+      "exposed": 59
+    }
+  },
+  "cq15": {
+    "candidates": 0,
+    "ignored": {},
+    "places": [],
+    "foundations": {
+      "abutments": 181,
+      "feet": 14,
+      "exposed": 14
+    }
+  },
+  "cq18": {
+    "candidates": 0,
+    "ignored": {},
+    "places": [],
+    "foundations": {
+      "abutments": 127,
+      "feet": 12,
+      "exposed": 12
+    }
+  },
+  "cq2": {
+    "candidates": 9,
+    "ignored": {
+      "地形": 6
+    },
+    "places": [
+      {
+        "way": 1442743343,
+        "street": 630291534,
+        "kind": "basketball",
+        "squareMeters": 525.9,
+        "grade": 0.0232,
+        "fill": 1937,
+        "goals": 0,
+        "outlines": 78,
+        "access": [],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 1055327962,
+        "street": 1055327961,
+        "kind": "parking",
+        "squareMeters": 646.3,
+        "grade": 0.17175,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 226,
+        "access": [],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 1442743353,
+        "street": 1442743355,
+        "kind": "parking",
+        "squareMeters": 646.9,
+        "grade": 0.11646,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 116,
+        "access": [
+          {
+            "way": 630291534,
+            "grade": 0.13809,
+            "ends": [
+              -6365.92,
+              19634.675,
+              -6365.005,
+              19632.155
+            ],
+            "faces": 21
+          }
+        ],
+        "treeSetbacks": 0
+      }
+    ],
+    "connections": [
+      {
+        "way": 846585577,
+        "type": "footway",
+        "streets": [
+          846585578,
+          1266769460
+        ],
+        "twoEnds": true,
+        "faces": 30,
+        "meters": 35.13,
+        "grade": 0.14144,
+        "width": 1.56,
+        "offset": -0.36
+      },
+      {
+        "way": 1040430873,
+        "type": "pedestrian",
+        "streets": [
+          560457688,
+          734140918
+        ],
+        "twoEnds": true,
+        "faces": 26,
+        "meters": 5.29,
+        "grade": 0.14203,
+        "width": 1.56,
+        "offset": 0.0
+      }
+    ],
+    "skipped": {
+      "端高差": 1,
+      "固定设施": 2
+    },
+    "curbCuts": 29,
+    "foundations": {
+      "abutments": 147,
+      "feet": 63,
+      "exposed": 63
+    }
+  },
+  "cq3": {
+    "candidates": 15,
+    "ignored": {
+      "地形": 2,
+      "边界": 1
+    },
+    "places": [
+      {
+        "way": 1442743343,
+        "street": 630291534,
+        "kind": "basketball",
+        "squareMeters": 525.9,
+        "grade": 0.0232,
+        "fill": 1936,
+        "goals": 0,
+        "outlines": 78,
+        "access": [],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 809893052,
+        "street": 809893051,
+        "kind": "parking",
+        "squareMeters": 554.3,
+        "grade": 0.08059,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 109,
+        "access": [],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 810332188,
+        "street": 810332185,
+        "kind": "parking",
+        "squareMeters": 2401.5,
+        "grade": 0.15897,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 353,
+        "access": [],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 859685884,
+        "street": 859698236,
+        "kind": "parking",
+        "squareMeters": 3784.9,
+        "grade": 0.10565,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 257,
+        "access": [],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 859685885,
+        "street": 859698229,
+        "kind": "parking",
+        "squareMeters": 4909.6,
+        "grade": 0.09112,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 594,
+        "access": [],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 859685888,
+        "street": 859698199,
+        "kind": "parking",
+        "squareMeters": 3096.6,
+        "grade": 0.16985,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 467,
+        "access": [],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 859685889,
+        "street": 859698213,
+        "kind": "parking",
+        "squareMeters": 2381.6,
+        "grade": 0.15246,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 436,
+        "access": [],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 1041054387,
+        "street": 1041054382,
+        "kind": "parking",
+        "squareMeters": 1841.6,
+        "grade": 0.11942,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 205,
+        "access": [],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 1176121001,
+        "street": 1176121002,
+        "kind": "parking",
+        "squareMeters": 4324.8,
+        "grade": 0.01903,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 146,
+        "access": [],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 1442743353,
+        "street": 1442743355,
+        "kind": "parking",
+        "squareMeters": 646.9,
+        "grade": 0.11646,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 116,
+        "access": [
+          {
+            "way": 630291534,
+            "grade": 0.1384,
+            "ends": [
+              44.84,
+              -192.405,
+              45.755,
+              -194.925
+            ],
+            "faces": 21
+          }
+        ],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 1486821783,
+        "street": 1486821785,
+        "kind": "parking",
+        "squareMeters": 3473.3,
+        "grade": 0.14751,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 263,
+        "access": [],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 1582689607,
+        "street": 1582689601,
+        "kind": "parking",
+        "squareMeters": 607.0,
+        "grade": 0.17538,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 287,
+        "access": [],
+        "treeSetbacks": 0
+      }
+    ],
+    "connections": [],
+    "skipped": {
+      "端高差": 2,
+      "固定设施": 3,
+      "坡度或地形": 1
+    },
+    "curbCuts": 7,
+    "foundations": {
+      "abutments": 225,
+      "feet": 35,
+      "exposed": 35
+    }
+  },
+  "cq3b": {
+    "candidates": 7,
+    "ignored": {
+      "边界": 1,
+      "地形": 1
+    },
+    "places": [
+      {
+        "way": 859685875,
+        "street": 859992655,
+        "kind": "parking",
+        "squareMeters": 4333.0,
+        "grade": 0.10597,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 761,
+        "access": [],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 859685884,
+        "street": 859698236,
+        "kind": "parking",
+        "squareMeters": 3784.2,
+        "grade": 0.10565,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 255,
+        "access": [],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 859685885,
+        "street": 859698229,
+        "kind": "parking",
+        "squareMeters": 4909.6,
+        "grade": 0.09112,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 595,
+        "access": [],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 859685888,
+        "street": 859698199,
+        "kind": "parking",
+        "squareMeters": 3096.7,
+        "grade": 0.16985,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 468,
+        "access": [],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 859685889,
+        "street": 859698213,
+        "kind": "parking",
+        "squareMeters": 2381.1,
+        "grade": 0.15247,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 444,
+        "access": [],
+        "treeSetbacks": 0
+      }
+    ],
+    "connections": [],
+    "skipped": {
+      "坡度或地形": 1
+    },
+    "curbCuts": 0,
+    "foundations": {
+      "abutments": 49,
+      "feet": 3,
+      "exposed": 3
+    }
+  },
+  "cq4": {
+    "candidates": 1,
+    "ignored": {
+      "避让": 1
+    },
+    "places": [],
+    "foundations": {
+      "abutments": 186,
+      "feet": 19,
+      "exposed": 19
+    }
+  },
+  "cq5": {
+    "candidates": 0,
+    "ignored": {},
+    "places": [],
+    "foundations": {
+      "abutments": 295,
+      "feet": 42,
+      "exposed": 42
+    }
+  },
+  "cq6": {
+    "candidates": 7,
+    "ignored": {
+      "避让": 1,
+      "地形": 5
+    },
+    "places": [
+      {
+        "way": 1217268423,
+        "street": 1217268422,
+        "kind": "parking",
+        "squareMeters": 371.9,
+        "grade": 0.14229,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 94,
+        "access": [],
+        "treeSetbacks": 0
+      }
+    ],
+    "connections": [
+      {
+        "way": 1350384972,
+        "type": "footway",
+        "streets": [
+          1350384971,
+          533172581
+        ],
+        "twoEnds": false,
+        "faces": 16,
+        "meters": 6.74,
+        "grade": 0.07815,
+        "width": 1.26,
+        "offset": 0.0
+      }
+    ],
+    "skipped": {
+      "端高差": 4,
+      "固定设施": 1
+    },
+    "curbCuts": 7,
+    "foundations": {
+      "abutments": 295,
+      "feet": 96,
+      "exposed": 101
+    }
+  },
+  "cq6b": {
+    "candidates": 1,
+    "ignored": {
+      "地形": 1
+    },
+    "places": [],
+    "foundations": {
+      "abutments": 37,
+      "feet": 7,
+      "exposed": 7
+    }
+  },
+  "cq9": {
+    "candidates": 3,
+    "ignored": {
+      "避让": 1,
+      "地形": 2
+    },
+    "places": [],
+    "foundations": {
+      "abutments": 207,
+      "feet": 61,
+      "exposed": 61
+    }
+  },
+  "cqbt": {
+    "candidates": 0,
+    "ignored": {},
+    "places": [],
+    "foundations": {
+      "abutments": 54,
+      "feet": 0,
+      "exposed": 0
+    }
+  },
+  "cqgb": {
+    "candidates": 0,
+    "ignored": {},
+    "places": [],
+    "foundations": {
+      "abutments": 127,
+      "feet": 18,
+      "exposed": 18
+    }
+  },
+  "cqjt": {
+    "candidates": 2,
+    "ignored": {
+      "地形": 1
+    },
+    "places": [
+      {
+        "way": 90883954,
+        "street": 90883963,
+        "kind": "soccer",
+        "squareMeters": 7189.4,
+        "grade": 0.00861,
+        "fill": 496,
+        "goals": 2,
+        "outlines": 44,
+        "access": [
+          {
+            "way": 90883963,
+            "grade": 0.02315,
+            "ends": [
+              -8643.257,
+              1724.4,
+              -8664.418,
+              1726.317
+            ],
+            "faces": 12
+          }
+        ],
+        "treeSetbacks": 0
+      }
+    ],
+    "curbCuts": 6,
+    "foundations": {
+      "abutments": 88,
+      "feet": 2,
+      "exposed": 2
+    }
+  },
+  "cqloop": {
+    "candidates": 6,
+    "ignored": {
+      "地形": 3,
+      "避让": 3
+    },
+    "places": [],
+    "connections": [
+      {
+        "way": 860214923,
+        "type": "steps",
+        "streets": [
+          860214916,
+          860214926
+        ],
+        "twoEnds": false,
+        "faces": 17,
+        "meters": 19.35,
+        "grade": 0.04275,
+        "width": 1.92
+      }
+    ],
+    "skipped": {
+      "端高差": 1
+    },
+    "curbCuts": 10,
+    "foundations": {
+      "abutments": 301,
+      "feet": 43,
+      "exposed": 43
+    }
+  },
+  "dl12": {
+    "candidates": 0,
+    "ignored": {},
+    "places": [],
+    "foundations": {
+      "abutments": 17,
+      "feet": 11,
+      "exposed": 11
+    }
+  },
+  "dl13": {
+    "candidates": 0,
+    "ignored": {},
+    "places": [],
+    "foundations": {
+      "abutments": 31,
+      "feet": 0,
+      "exposed": 0
+    }
+  },
+  "dl201": {
+    "candidates": 7,
+    "ignored": {
+      "地形": 4
+    },
+    "places": [
+      {
+        "way": 228871788,
+        "street": 820375724,
+        "kind": "parking",
+        "squareMeters": 2360.7,
+        "grade": 0.17765,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 962,
+        "access": [],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 820375733,
+        "street": 923368018,
+        "kind": "parking",
+        "squareMeters": 2848.2,
+        "grade": 0.09539,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 353,
+        "access": [
+          {
+            "way": 842914391,
+            "grade": 0.06682,
+            "ends": [
+              3564.545,
+              145.707,
+              3560.662,
+              146.455
+            ],
+            "faces": 26
+          }
+        ],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 1496795054,
+        "street": 1496795056,
+        "kind": "parking",
+        "squareMeters": 351.7,
+        "grade": 0.04771,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 30,
+        "access": [],
+        "treeSetbacks": 0
+      }
+    ],
+    "connections": [
+      {
+        "way": 38826527,
+        "type": "pedestrian",
+        "streets": [
+          252843822,
+          207895028
+        ],
+        "twoEnds": true,
+        "faces": 27,
+        "meters": 92.69,
+        "grade": 0.03417,
+        "width": 1.56,
+        "offset": 0.0
+      },
+      {
+        "way": 38826527,
+        "type": "pedestrian",
+        "streets": [
+          207895028,
+          207895027
+        ],
+        "twoEnds": false,
+        "faces": 25,
+        "meters": 65.11,
+        "grade": 0.02917,
+        "width": 1.26,
+        "offset": 0.0
+      },
+      {
+        "way": 1496795067,
+        "type": "path",
+        "streets": [
+          1496795068,
+          817406156
+        ],
+        "twoEnds": true,
+        "faces": 96,
+        "meters": 38.74,
+        "grade": 0.14875,
+        "width": 1.92
+      }
+    ],
+    "skipped": {},
+    "curbCuts": 33,
+    "foundations": {
+      "abutments": 14,
+      "feet": 6,
+      "exposed": 6
+    }
+  },
+  "dl202": {
+    "candidates": 24,
+    "ignored": {
+      "避让": 3,
+      "地形": 6
+    },
+    "places": [
+      {
+        "way": 155722800,
+        "street": 33203733,
+        "kind": "volleyball",
+        "squareMeters": 791.4,
+        "grade": 0.02303,
+        "fill": 1641,
+        "goals": 0,
+        "outlines": 12,
+        "access": [
+          {
+            "way": 33203733,
+            "grade": 0.02326,
+            "ends": [
+              -3341.304,
+              4258.47,
+              -3346.87,
+              4258.94
+            ],
+            "faces": 22
+          }
+        ],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 909818442,
+        "street": 628984782,
+        "kind": "soccer",
+        "squareMeters": 1891.6,
+        "grade": 0.01805,
+        "fill": 541,
+        "goals": 2,
+        "outlines": 25,
+        "access": [],
+        "treeSetbacks": 4
+      },
+      {
+        "way": 909818443,
+        "street": 628984782,
+        "kind": "basketball",
+        "squareMeters": 2878.8,
+        "grade": 0.0232,
+        "fill": 1582,
+        "goals": 0,
+        "outlines": 201,
+        "access": [
+          {
+            "way": 628984782,
+            "grade": 0.10699,
+            "ends": [
+              -681.816,
+              3284.477,
+              -670.96,
+              3296.63
+            ],
+            "faces": 18
+          },
+          {
+            "way": 628984589,
+            "grade": 0.06498,
+            "ends": [
+              -690.825,
+              3338.473,
+              -674.039,
+              3329.693
+            ],
+            "faces": 20
+          }
+        ],
+        "treeSetbacks": 1
+      },
+      {
+        "way": 989299063,
+        "street": 989299062,
+        "kind": "soccer",
+        "squareMeters": 3012.0,
+        "grade": 0.01985,
+        "fill": 2431,
+        "goals": 2,
+        "outlines": 110,
+        "access": [
+          {
+            "way": 989299062,
+            "grade": 0.15003,
+            "ends": [
+              -6939.157,
+              8154.264,
+              -6936.28,
+              8169.97
+            ],
+            "faces": 28
+          }
+        ],
+        "treeSetbacks": 5
+      },
+      {
+        "way": 989299067,
+        "street": 989299066,
+        "kind": "soccer",
+        "squareMeters": 1722.9,
+        "grade": 0.023,
+        "fill": 873,
+        "goals": 2,
+        "outlines": 142,
+        "access": [
+          {
+            "way": 989299066,
+            "grade": 0.05619,
+            "ends": [
+              -6931.198,
+              8123.572,
+              -6936.494,
+              8120.222
+            ],
+            "faces": 18
+          }
+        ],
+        "treeSetbacks": 5,
+        "tramSetbackMeters": 0.2
+      },
+      {
+        "way": 997174396,
+        "street": 909818423,
+        "kind": "basketball",
+        "squareMeters": 674.4,
+        "grade": 0.02306,
+        "fill": 1368,
+        "goals": 0,
+        "outlines": 164,
+        "access": [
+          {
+            "way": 909818423,
+            "grade": 0.04783,
+            "ends": [
+              -849.865,
+              3478.186,
+              -839.853,
+              3475.75
+            ],
+            "faces": 16
+          }
+        ],
+        "treeSetbacks": 1
+      },
+      {
+        "way": 1076297182,
+        "street": 484310887,
+        "kind": "soccer",
+        "squareMeters": 1480.9,
+        "grade": 0.0232,
+        "fill": 1050,
+        "goals": 2,
+        "outlines": 18,
+        "access": [
+          {
+            "way": 484310887,
+            "grade": 0.06947,
+            "ends": [
+              -804.715,
+              2107.477,
+              -811.513,
+              2097.601
+            ],
+            "faces": 6
+          }
+        ],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 1076297184,
+        "street": 483142242,
+        "kind": "tennis",
+        "squareMeters": 246.8,
+        "grade": 0.0232,
+        "fill": 2121,
+        "goals": 0,
+        "outlines": 24,
+        "access": [
+          {
+            "way": 483142242,
+            "grade": 0.07565,
+            "ends": [
+              -462.31,
+              1972.064,
+              -465.06,
+              1958.07
+            ],
+            "faces": 42
+          },
+          {
+            "way": 483142241,
+            "grade": 0.0636,
+            "ends": [
+              -478.745,
+              1972.744,
+              -475.74,
+              1957.83
+            ],
+            "faces": 33
+          }
+        ],
+        "treeSetbacks": 1
+      },
+      {
+        "way": 1076297185,
+        "street": 483142242,
+        "kind": "tennis",
+        "squareMeters": 261.6,
+        "grade": 0.0232,
+        "fill": 1699,
+        "goals": 0,
+        "outlines": 12,
+        "access": [],
+        "treeSetbacks": 3
+      },
+      {
+        "way": 680095331,
+        "street": 680095332,
+        "kind": "parking",
+        "squareMeters": 1993.2,
+        "grade": 0.11453,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 75,
+        "access": [
+          {
+            "way": 923234664,
+            "grade": 0.06795,
+            "ends": [
+              -2422.785,
+              4915.934,
+              -2420.007,
+              4913.469
+            ],
+            "faces": 15
+          }
+        ],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 1429695420,
+        "street": 1464353240,
+        "kind": "parking",
+        "squareMeters": 1711.5,
+        "grade": 0.03617,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 203,
+        "access": [],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 1450828744,
+        "street": 1473300795,
+        "kind": "parking",
+        "squareMeters": 1416.0,
+        "grade": 0.1447,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 121,
+        "access": [],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 1533180457,
+        "street": 1474036431,
+        "kind": "parking",
+        "squareMeters": 1550.1,
+        "grade": 0.10199,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 97,
+        "access": [],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 1559253773,
+        "street": 1559253774,
+        "kind": "parking",
+        "squareMeters": 275.5,
+        "grade": 0.06872,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 93,
+        "access": [],
+        "treeSetbacks": 0
+      },
+      {
+        "way": -925497434,
+        "street": 925497434,
+        "kind": "parking",
+        "squareMeters": 311.3,
+        "grade": 0.02303,
+        "fill": 1317,
+        "goals": 0,
+        "outlines": 208,
+        "access": [
+          {
+            "way": 925497434,
+            "grade": 0.11852,
+            "ends": [
+              -3983.948,
+              4620.034,
+              -3973.144,
+              4612.924
+            ],
+            "faces": 6
+          }
+        ],
+        "treeSetbacks": 0
+      }
+    ],
+    "connections": [
+      {
+        "way": 405134899,
+        "type": "footway",
+        "streets": [
+          405134898,
+          405134895
+        ],
+        "twoEnds": true,
+        "faces": 40,
+        "meters": 18.15,
+        "grade": 0.14352,
+        "width": 1.92
+      },
+      {
+        "way": 485058278,
+        "type": "footway",
+        "streets": [
+          52531806,
+          485058299
+        ],
+        "twoEnds": false,
+        "faces": 30,
+        "meters": 42.82,
+        "grade": 0.03782,
+        "width": 1.92
+      },
+      {
+        "way": 485058278,
+        "type": "footway",
+        "streets": [
+          485058299,
+          485058282
+        ],
+        "twoEnds": true,
+        "faces": 21,
+        "meters": 72.74,
+        "grade": 0.0282,
+        "width": 1.26,
+        "offset": 0.0
+      },
+      {
+        "way": 485058278,
+        "type": "footway",
+        "streets": [
+          485058282,
+          485058281
+        ],
+        "twoEnds": true,
+        "faces": 15,
+        "meters": 31.17,
+        "grade": 0.06807,
+        "width": 1.26,
+        "offset": 0.0
+      },
+      {
+        "way": 485058278,
+        "type": "footway",
+        "streets": [
+          485058281,
+          485058280
+        ],
+        "twoEnds": true,
+        "faces": 21,
+        "meters": 33.88,
+        "grade": 0.03621,
+        "width": 1.56,
+        "offset": 0.0
+      },
+      {
+        "way": 485058278,
+        "type": "footway",
+        "streets": [
+          485058280,
+          485058279
+        ],
+        "twoEnds": true,
+        "faces": 32,
+        "meters": 10.99,
+        "grade": 0.14727,
+        "width": 1.92
+      },
+      {
+        "way": 485058278,
+        "type": "footway",
+        "streets": [
+          485058279,
+          485058276
+        ],
+        "twoEnds": false,
+        "faces": 50,
+        "meters": 28.38,
+        "grade": 0.05558,
+        "width": 1.92
+      },
+      {
+        "way": 813835970,
+        "type": "footway",
+        "streets": [
+          843771838,
+          376996712
+        ],
+        "twoEnds": false,
+        "faces": 13,
+        "meters": 11.87,
+        "grade": 0.14088,
+        "width": 1.92
+      },
+      {
+        "way": 843771840,
+        "type": "steps",
+        "streets": [
+          843771841,
+          33277431
+        ],
+        "twoEnds": false,
+        "faces": 15,
+        "meters": 3.35,
+        "grade": 0.147,
+        "width": 1.56,
+        "offset": -0.36
+      },
+      {
+        "way": 918075446,
+        "type": "footway",
+        "streets": [
+          52531797,
+          33276032
+        ],
+        "twoEnds": false,
+        "faces": 20,
+        "meters": 35.82,
+        "grade": 0.01281,
+        "width": 1.92
+      },
+      {
+        "way": 918075448,
+        "type": "footway",
+        "streets": [
+          867162188,
+          376996712
+        ],
+        "twoEnds": true,
+        "marked": 10
+      }
+    ],
+    "skipped": {
+      "坡度或地形": 1,
+      "已有铺装或另有车道": 1,
+      "固定设施": 1
+    },
+    "curbCuts": 114,
+    "foundations": {
+      "abutments": 9,
+      "feet": 6,
+      "exposed": 6
+    }
+  },
+  "dl3": {
+    "candidates": 8,
+    "ignored": {
+      "林地": 1,
+      "边界": 1,
+      "不相连": 1,
+      "地形": 2
+    },
+    "places": [
+      {
+        "way": 689913569,
+        "street": 1103897874,
+        "kind": "parking",
+        "squareMeters": 2386.4,
+        "grade": 0.14112,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 159,
+        "access": [],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 691851127,
+        "street": 689913602,
+        "kind": "parking",
+        "squareMeters": 1947.7,
+        "grade": 0.06894,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 452,
+        "access": [],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 1102157278,
+        "street": 1102157279,
+        "kind": "parking",
+        "squareMeters": 284.7,
+        "grade": 0.12419,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 196,
+        "access": [],
+        "treeSetbacks": 0
+      }
+    ],
+    "connections": [
+      {
+        "way": 720711869,
+        "type": "steps",
+        "streets": [
+          720711865,
+          720711868
+        ],
+        "twoEnds": true,
+        "faces": 21,
+        "meters": 15.25,
+        "grade": 0.04992,
+        "width": 1.56,
+        "offset": 0.0
+      },
+      {
+        "way": 720711871,
+        "type": "steps",
+        "streets": [
+          720711866,
+          687333931
+        ],
+        "twoEnds": true,
+        "faces": 26,
+        "meters": 19.86,
+        "grade": 0.05593,
+        "width": 1.92
+      }
+    ],
+    "skipped": {
+      "坡度或地形": 1
+    },
+    "curbCuts": 19,
+    "foundations": {
+      "abutments": 71,
+      "feet": 18,
+      "exposed": 18
+    }
+  },
+  "dl3b": {
+    "candidates": 1,
+    "ignored": {},
+    "places": [
+      {
+        "way": 1280901270,
+        "street": 1280901269,
+        "kind": "parking",
+        "squareMeters": 1853.0,
+        "grade": 0.04872,
+        "fill": 0,
+        "goals": 0,
+        "outlines": 82,
+        "access": [
+          {
+            "way": 1280901269,
+            "grade": 0.03492,
+            "ends": [
+              -1607.672,
+              3560.327,
+              -1607.247,
+              3567.197
+            ],
+            "faces": 9
+          }
+        ],
+        "treeSetbacks": 0
+      }
+    ],
+    "curbCuts": 4,
+    "foundations": {
+      "abutments": 2,
+      "feet": 0,
+      "exposed": 0
+    }
+  },
+  "qd11": {
+    "candidates": 3,
+    "ignored": {
+      "地形": 1
+    },
+    "places": [
+      {
+        "way": 557397778,
+        "street": 557397774,
+        "kind": "basketball",
+        "squareMeters": 454.9,
+        "grade": 0.02303,
+        "fill": 1251,
+        "goals": 0,
+        "outlines": 16,
+        "access": [
+          {
+            "way": 557397774,
+            "grade": 0.14939,
+            "ends": [
+              4960.546,
+              -9525.286,
+              4960.661,
+              -9526.483
+            ],
+            "faces": 11
+          }
+        ],
+        "treeSetbacks": 0
+      },
+      {
+        "way": 1575790668,
+        "street": 1575790648,
+        "kind": "basketball",
+        "squareMeters": 413.4,
+        "grade": 0.0232,
+        "fill": 2119,
+        "goals": 0,
+        "outlines": 63,
+        "access": [],
+        "treeSetbacks": 0
+      }
+    ],
+    "curbCuts": 5,
+    "foundations": {
+      "abutments": 18,
+      "feet": 12,
+      "exposed": 12
+    }
+  },
+  "qd13": {
+    "candidates": 0,
+    "ignored": {},
+    "places": [],
+    "foundations": {
+      "abutments": 7,
+      "feet": 0,
+      "exposed": 0
+    }
+  },
+  "qd8": {
+    "candidates": 0,
+    "ignored": {},
+    "places": [],
+    "foundations": {
+      "abutments": 6,
+      "feet": 0,
+      "exposed": 0
+    }
+  },
+  "sy3": {
+    "candidates": 0,
+    "ignored": {},
+    "places": [],
+    "foundations": {
+      "abutments": 4,
+      "feet": 0,
+      "exposed": 0
+    }
+  }
+}

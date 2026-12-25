@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" role="img" aria-labelledby="departure-title departure-desc">
+  <title id="departure-title">地铁出发！迎面出发</title>
+  <desc id="departure-desc">一列蓝白色地铁沿向前展开的双轨迎面驶来。弧形挡风玻璃映着天光，黄色方向屏和两盏车灯亮起。</desc>
+  <g stroke="#112F55" stroke-linejoin="round">
+    <path d="M28 115H100L106 121H22Z" fill="#112F55" stroke-width="2"/>
+    <path d="M35 92 7 121H24L51 96ZM93 92 121 121H104L77 96Z" fill="#1559EA" stroke-width="5"/>
+    <path d="M64 7C36 7 21 14 18 33L13 74C11 87 16 95 27 100C46 109 82 109 101 100C112 95 117 87 115 74L110 33C107 14 92 7 64 7Z" fill="#1559EA" stroke-width="6"/>
+  </g>
+  <path d="M64 15C39 15 27 21 25 36L20 72C19 80 22 85 30 88L51 95Q64 99 77 95L98 88C106 85 109 80 108 72L103 36C101 21 89 15 64 15Z" fill="#FFFFFF"/>
+  <path d="M64 20C40 20 30 25 28 38L25 54Q24 62 32 64Q64 73 96 64Q104 62 103 54L100 38C98 25 88 20 64 20Z" fill="#112F55"/>
+  <path d="M32 43Q33 40 37 40H93Q96 40 96.5 44L98 55Q99 59 94 60Q64 68 34 60Q29 59 30 55Z" fill="#1559EA" opacity=".45"/>
+  <path d="M44 40H56L40 61.5 34 60Q31.5 59.5 30.5 58ZM62 40H68L50.5 63.2 45 62.4Z" fill="#77E2FF"/>
+  <rect x="46" y="26" width="36" height="8" rx="4" fill="#FFC329"/>
+  <path d="M24 71Q35 72 46 78L50 87Q36 86 27 81Q23 79 24 71ZM104 71Q93 72 82 78L78 87Q92 86 101 81Q105 79 104 71Z" fill="#FFC329" stroke="#112F55" stroke-width="4.5" stroke-linejoin="round"/>
+</svg>

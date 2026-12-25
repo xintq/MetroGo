@@ -1,0 +1,5481 @@
+{
+  "totals": {
+    "checked": 28975,
+    "pairs": 432,
+    "separated": 27853,
+    "length": 139827.58,
+    "merged": 1122,
+    "conflicts": 0
+  },
+  "records": [
+    {
+      "line": "cq1",
+      "checked": 805,
+      "pairs": 18,
+      "separated": 792,
+      "length": 4099.19,
+      "merged": 13,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            595,
+            596
+          ],
+          "name": "平安大道",
+          "segments": 13,
+          "length": 67.59,
+          "minLane": 3.224,
+          "minGap": 0.3615,
+          "overlapBefore": 1.1147
+        },
+        {
+          "roads": [
+            597,
+            598
+          ],
+          "name": "至德路",
+          "segments": 6,
+          "length": 31.07,
+          "minLane": 3.4285,
+          "minGap": 0.3467,
+          "overlapBefore": 0.1461
+        },
+        {
+          "roads": [
+            613,
+            614
+          ],
+          "name": "沙杨路",
+          "segments": 5,
+          "length": 25.91,
+          "minLane": 3.397,
+          "minGap": 0.354,
+          "overlapBefore": 0.3508
+        },
+        {
+          "roads": [
+            618,
+            619
+          ],
+          "name": "金沙东路",
+          "segments": 41,
+          "length": 208.2,
+          "minLane": 2.987,
+          "minGap": 0.3577,
+          "overlapBefore": 2.3152
+        },
+        {
+          "roads": [
+            622,
+            623
+          ],
+          "name": "大学城东路",
+          "segments": 69,
+          "length": 358.79,
+          "minLane": 3.2563,
+          "minGap": 0.3585,
+          "overlapBefore": 0.9513
+        },
+        {
+          "roads": [
+            662,
+            663
+          ],
+          "name": "学城大道",
+          "segments": 328,
+          "length": 1701.45,
+          "minLane": 2.9833,
+          "minGap": 0.3585,
+          "overlapBefore": 2.3302
+        },
+        {
+          "roads": [
+            664,
+            665
+          ],
+          "name": "学城大道",
+          "segments": 10,
+          "length": 50.88,
+          "minLane": 3.033,
+          "minGap": 0.3565,
+          "overlapBefore": 2.0275
+        },
+        {
+          "roads": [
+            702,
+            703
+          ],
+          "name": "沙坪坝站西路",
+          "segments": 8,
+          "length": 40.25,
+          "minLane": 3.339,
+          "minGap": 0.3546,
+          "overlapBefore": 0.5064
+        },
+        {
+          "roads": [
+            734,
+            739
+          ],
+          "name": "杨双路",
+          "segments": 5,
+          "length": 25.97,
+          "minLane": 2.949,
+          "minGap": 0.3671,
+          "overlapBefore": 2.6411
+        },
+        {
+          "roads": [
+            741,
+            742
+          ],
+          "name": "渝碚路",
+          "segments": 40,
+          "length": 207.39,
+          "minLane": 3.0827,
+          "minGap": 0.3569,
+          "overlapBefore": 1.7271
+        },
+        {
+          "roads": [
+            807,
+            808
+          ],
+          "name": "渝璧路",
+          "segments": 28,
+          "length": 145.5,
+          "minLane": 3.2045,
+          "minGap": 0.3481,
+          "overlapBefore": 0.8551
+        },
+        {
+          "roads": [
+            835,
+            836
+          ],
+          "name": "磁童路",
+          "segments": 14,
+          "length": 71.07,
+          "minLane": 3.2935,
+          "minGap": 0.3367,
+          "overlapBefore": 0.5871
+        },
+        {
+          "roads": [
+            837,
+            838
+          ],
+          "name": "磁童路",
+          "segments": 5,
+          "length": 25.28,
+          "minLane": 3.3285,
+          "minGap": 0.3534,
+          "overlapBefore": 0.5669
+        },
+        {
+          "roads": [
+            884,
+            885
+          ],
+          "name": "大学城辅路",
+          "segments": 48,
+          "length": 249.57,
+          "minLane": 2.7215,
+          "minGap": 0.2552,
+          "overlapBefore": 2.9775
+        },
+        {
+          "roads": [
+            930,
+            931
+          ],
+          "name": "教院路",
+          "segments": 21,
+          "length": 108.91,
+          "minLane": 3.2285,
+          "minGap": 0.3574,
+          "overlapBefore": 0.9642
+        },
+        {
+          "roads": [
+            933,
+            934
+          ],
+          "name": "国盛大道",
+          "segments": 76,
+          "length": 392.03,
+          "minLane": 2.6968,
+          "minGap": 0.3572,
+          "overlapBefore": 5.0075
+        },
+        {
+          "roads": [
+            935,
+            936
+          ],
+          "name": "国盛大道",
+          "segments": 2,
+          "length": 10.29,
+          "minLane": 2.67,
+          "minGap": 0.3067,
+          "overlapBefore": 5.2781
+        },
+        {
+          "roads": [
+            937,
+            938
+          ],
+          "name": "溪景路",
+          "segments": 73,
+          "length": 379.06,
+          "minLane": 2.67,
+          "minGap": 0.3491,
+          "overlapBefore": 1.5974
+        }
+      ]
+    },
+    {
+      "line": "cq10",
+      "checked": 1632,
+      "pairs": 25,
+      "separated": 1588,
+      "length": 8232.59,
+      "merged": 44,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            649,
+            2004
+          ],
+          "name": "江南大道",
+          "segments": 16,
+          "length": 82.87,
+          "minLane": 2.9802,
+          "minGap": 0.3809,
+          "overlapBefore": 2.8145
+        },
+        {
+          "roads": [
+            687,
+            688
+          ],
+          "name": "长江滨江路",
+          "segments": 12,
+          "length": 62.35,
+          "minLane": 3.1825,
+          "minGap": 0.358,
+          "overlapBefore": 1.2801
+        },
+        {
+          "roads": [
+            1542,
+            1543
+          ],
+          "name": "人民路",
+          "segments": 29,
+          "length": 149.82,
+          "minLane": 3.212,
+          "minGap": 0.36,
+          "overlapBefore": 1.0106
+        },
+        {
+          "roads": [
+            1820,
+            1821
+          ],
+          "name": "渝都大道",
+          "segments": 485,
+          "length": 2520.17,
+          "minLane": 2.6777,
+          "minGap": 0.0331,
+          "overlapBefore": 5.0539
+        },
+        {
+          "roads": [
+            1824,
+            1978
+          ],
+          "name": "渝都大道",
+          "segments": 6,
+          "length": 31.15,
+          "minLane": 3.2067,
+          "minGap": 0.3602,
+          "overlapBefore": 0.6013
+        },
+        {
+          "roads": [
+            1855,
+            1856
+          ],
+          "name": "建新东路",
+          "segments": 148,
+          "length": 768.61,
+          "minLane": 3.186,
+          "minGap": 0.3365,
+          "overlapBefore": 1.2789
+        },
+        {
+          "roads": [
+            1906,
+            1907
+          ],
+          "name": "渝航路",
+          "segments": 58,
+          "length": 299.92,
+          "minLane": 2.67,
+          "minGap": 0.0351,
+          "overlapBefore": 3.4253
+        },
+        {
+          "roads": [
+            1944,
+            1945
+          ],
+          "name": "中山二路",
+          "segments": 19,
+          "length": 97.88,
+          "minLane": 3.04,
+          "minGap": 0.3148,
+          "overlapBefore": 1.5354
+        },
+        {
+          "roads": [
+            1973,
+            1974
+          ],
+          "name": "黄观路",
+          "segments": 165,
+          "length": 853.12,
+          "minLane": 2.808,
+          "minGap": 0.3431,
+          "overlapBefore": 2.5325
+        },
+        {
+          "roads": [
+            1979,
+            1980
+          ],
+          "name": "渝都大道",
+          "segments": 21,
+          "length": 108.09,
+          "minLane": 3.1485,
+          "minGap": 0.3666,
+          "overlapBefore": 1.1699
+        },
+        {
+          "roads": [
+            1986,
+            1987
+          ],
+          "name": "金果大道",
+          "segments": 77,
+          "length": 399.94,
+          "minLane": 3.2655,
+          "minGap": 0.3448,
+          "overlapBefore": 0.9476
+        },
+        {
+          "roads": [
+            2061,
+            2062
+          ],
+          "name": "南坪东路",
+          "segments": 39,
+          "length": 202.22,
+          "minLane": 3.2685,
+          "minGap": 0.3518,
+          "overlapBefore": 0.9405
+        },
+        {
+          "roads": [
+            2078,
+            2079
+          ],
+          "name": "包茂高速",
+          "segments": 78,
+          "length": 405.46,
+          "minLane": 3.5525,
+          "minGap": 0.3579,
+          "overlapBefore": 2.3517
+        },
+        {
+          "roads": [
+            2103,
+            2104
+          ],
+          "name": "五福路",
+          "segments": 34,
+          "length": 175.02,
+          "minLane": 2.992,
+          "minGap": 0.3341,
+          "overlapBefore": 1.9421
+        },
+        {
+          "roads": [
+            2208,
+            2209
+          ],
+          "name": "机场东一路",
+          "segments": 95,
+          "length": 492.75,
+          "minLane": 2.825,
+          "minGap": 0.3568,
+          "overlapBefore": 2.5761
+        },
+        {
+          "roads": [
+            2214,
+            2215
+          ],
+          "name": "航宾大道",
+          "segments": 9,
+          "length": 46.2,
+          "minLane": 2.7778,
+          "minGap": 0.3176,
+          "overlapBefore": 4.0009
+        },
+        {
+          "roads": [
+            2216,
+            2217
+          ],
+          "name": "翔安路",
+          "segments": 6,
+          "length": 31.01,
+          "minLane": 3.2977,
+          "minGap": 0.3583,
+          "overlapBefore": 0.4133
+        },
+        {
+          "roads": [
+            2322,
+            2323
+          ],
+          "name": "南滨路",
+          "segments": 10,
+          "length": 51.78,
+          "minLane": 3.4525,
+          "minGap": 0.3633,
+          "overlapBefore": 0.227
+        },
+        {
+          "roads": [
+            2332,
+            2333
+          ],
+          "name": "辅仁路",
+          "segments": 39,
+          "length": 202.19,
+          "minLane": 3.287,
+          "minGap": 0.3346,
+          "overlapBefore": 0.7187
+        },
+        {
+          "roads": [
+            2334,
+            2335
+          ],
+          "name": "南坪东路",
+          "segments": 27,
+          "length": 140.03,
+          "minLane": 3.2285,
+          "minGap": 0.32,
+          "overlapBefore": 1.0107
+        },
+        {
+          "roads": [
+            2412,
+            2413
+          ],
+          "name": "梧桐路",
+          "segments": 69,
+          "length": 357.65,
+          "minLane": 3.4085,
+          "minGap": 0.3515,
+          "overlapBefore": 0.2684
+        },
+        {
+          "roads": [
+            2476,
+            2477
+          ],
+          "name": "机场东路",
+          "segments": 73,
+          "length": 378.69,
+          "minLane": 2.9627,
+          "minGap": 0.3449,
+          "overlapBefore": 2.3848
+        },
+        {
+          "roads": [
+            2477,
+            2753
+          ],
+          "name": "机场东路",
+          "segments": 1,
+          "length": 5.23,
+          "minLane": 2.964,
+          "minGap": 0.4833,
+          "overlapBefore": 0.8809
+        },
+        {
+          "roads": [
+            2680,
+            2681
+          ],
+          "name": "辅仁大道",
+          "segments": 42,
+          "length": 214.68,
+          "minLane": 3.1265,
+          "minGap": 0.3348,
+          "overlapBefore": 1.4346
+        },
+        {
+          "roads": [
+            2687,
+            2688
+          ],
+          "name": "民强路",
+          "segments": 30,
+          "length": 155.76,
+          "minLane": 3.1715,
+          "minGap": 0.3441,
+          "overlapBefore": 1.0668
+        }
+      ]
+    },
+    {
+      "line": "cq15",
+      "checked": 798,
+      "pairs": 21,
+      "separated": 778,
+      "length": 4035.44,
+      "merged": 20,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            480,
+            481
+          ],
+          "name": "金渝大道",
+          "segments": 52,
+          "length": 269.61,
+          "minLane": 3.1372,
+          "minGap": 0.3587,
+          "overlapBefore": 1.418
+        },
+        {
+          "roads": [
+            482,
+            483
+          ],
+          "name": "金渝大道",
+          "segments": 55,
+          "length": 285.82,
+          "minLane": 2.9902,
+          "minGap": 0.2143,
+          "overlapBefore": 2.5367
+        },
+        {
+          "roads": [
+            694,
+            695
+          ],
+          "name": "渝都大道",
+          "segments": 251,
+          "length": 1303.52,
+          "minLane": 2.6772,
+          "minGap": 0.3556,
+          "overlapBefore": 5.0567
+        },
+        {
+          "roads": [
+            696,
+            697
+          ],
+          "name": "渝都大道",
+          "segments": 39,
+          "length": 202.62,
+          "minLane": 3.2495,
+          "minGap": 0.3569,
+          "overlapBefore": 0.5178
+        },
+        {
+          "roads": [
+            698,
+            1053
+          ],
+          "name": "渝都大道",
+          "segments": 6,
+          "length": 31.15,
+          "minLane": 3.2417,
+          "minGap": 0.3627,
+          "overlapBefore": 0.6013
+        },
+        {
+          "roads": [
+            1021,
+            1022
+          ],
+          "name": "金州大道",
+          "segments": 11,
+          "length": 57.16,
+          "minLane": 3.034,
+          "minGap": 0.3397,
+          "overlapBefore": 2.1704
+        },
+        {
+          "roads": [
+            1069,
+            1070
+          ],
+          "name": "金果大道",
+          "segments": 77,
+          "length": 399.94,
+          "minLane": 3.2655,
+          "minGap": 0.3468,
+          "overlapBefore": 0.9476
+        },
+        {
+          "roads": [
+            1142,
+            1143
+          ],
+          "name": "机场西路",
+          "segments": 17,
+          "length": 87.94,
+          "minLane": 2.95,
+          "minGap": 0.3275,
+          "overlapBefore": 2.5158
+        },
+        {
+          "roads": [
+            1174,
+            1175
+          ],
+          "name": "航宾大道",
+          "segments": 8,
+          "length": 41.07,
+          "minLane": 2.7778,
+          "minGap": 0.364,
+          "overlapBefore": 4.0009
+        },
+        {
+          "roads": [
+            1205,
+            1206
+          ],
+          "name": "金通大道",
+          "segments": 11,
+          "length": 57.05,
+          "minLane": 3.238,
+          "minGap": 0.3474,
+          "overlapBefore": 1.0354
+        },
+        {
+          "roads": [
+            1221,
+            1222
+          ],
+          "name": "机场东一路",
+          "segments": 26,
+          "length": 134.85,
+          "minLane": 2.9015,
+          "minGap": 0.359,
+          "overlapBefore": 2.2335
+        },
+        {
+          "roads": [
+            1226,
+            1227
+          ],
+          "name": "翔安路",
+          "segments": 6,
+          "length": 31.01,
+          "minLane": 3.2977,
+          "minGap": 0.3572,
+          "overlapBefore": 0.4133
+        },
+        {
+          "roads": [
+            1591,
+            1593
+          ],
+          "name": "礼慈路",
+          "segments": 8,
+          "length": 41.44,
+          "minLane": 3.2965,
+          "minGap": 0.3423,
+          "overlapBefore": 0.6461
+        },
+        {
+          "roads": [
+            1604,
+            1605
+          ],
+          "name": "礼博路",
+          "segments": 10,
+          "length": 51.79,
+          "minLane": 3.4115,
+          "minGap": 0.35,
+          "overlapBefore": 0.2264
+        },
+        {
+          "roads": [
+            1606,
+            1607
+          ],
+          "name": "礼博路",
+          "segments": 19,
+          "length": 98.54,
+          "minLane": 3.257,
+          "minGap": 0.3275,
+          "overlapBefore": 0.7232
+        },
+        {
+          "roads": [
+            1741,
+            1742
+          ],
+          "name": "礼敬路",
+          "segments": 13,
+          "length": 67.42,
+          "minLane": 3.3635,
+          "minGap": 0.3478,
+          "overlapBefore": 0.4309
+        },
+        {
+          "roads": [
+            1791,
+            1792
+          ],
+          "name": "机场东路",
+          "segments": 73,
+          "length": 378.69,
+          "minLane": 2.9627,
+          "minGap": 0.3449,
+          "overlapBefore": 2.3848
+        },
+        {
+          "roads": [
+            1792,
+            2019
+          ],
+          "name": "机场东路",
+          "segments": 1,
+          "length": 5.23,
+          "minLane": 2.964,
+          "minGap": 0.4846,
+          "overlapBefore": 0.8809
+        },
+        {
+          "roads": [
+            1842,
+            1843
+          ],
+          "name": "礼铭路",
+          "segments": 4,
+          "length": 20.77,
+          "minLane": 3.433,
+          "minGap": 0.3499,
+          "overlapBefore": 0.0804
+        },
+        {
+          "roads": [
+            1847,
+            1848
+          ],
+          "name": "湖云街",
+          "segments": 75,
+          "length": 387.08,
+          "minLane": 3.263,
+          "minGap": 0.3296,
+          "overlapBefore": 0.9692
+        },
+        {
+          "roads": [
+            1931,
+            1932
+          ],
+          "name": "怡和路",
+          "segments": 16,
+          "length": 82.75,
+          "minLane": 3.2695,
+          "minGap": 0.3533,
+          "overlapBefore": 0.7575
+        }
+      ]
+    },
+    {
+      "line": "cq18",
+      "checked": 764,
+      "pairs": 10,
+      "separated": 755,
+      "length": 3911.18,
+      "merged": 9,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            202,
+            203
+          ],
+          "name": "马王坪正街",
+          "segments": 187,
+          "length": 969.3,
+          "minLane": 2.828,
+          "minGap": 0.3035,
+          "overlapBefore": 3.5488
+        },
+        {
+          "roads": [
+            543,
+            547
+          ],
+          "name": "巴滨路",
+          "segments": 5,
+          "length": 25.97,
+          "minLane": 3.4435,
+          "minGap": 0.3566,
+          "overlapBefore": 0.0823
+        },
+        {
+          "roads": [
+            544,
+            545
+          ],
+          "name": "巴滨路",
+          "segments": 68,
+          "length": 352.72,
+          "minLane": 3.2235,
+          "minGap": 0.3538,
+          "overlapBefore": 1.0252
+        },
+        {
+          "roads": [
+            546,
+            548
+          ],
+          "name": "巴滨路",
+          "segments": 149,
+          "length": 772.94,
+          "minLane": 2.887,
+          "minGap": 0.3447,
+          "overlapBefore": 2.3168
+        },
+        {
+          "roads": [
+            608,
+            609
+          ],
+          "name": "星港路",
+          "segments": 175,
+          "length": 908.31,
+          "minLane": 2.9165,
+          "minGap": 0.3332,
+          "overlapBefore": 2.2042
+        },
+        {
+          "roads": [
+            618,
+            619
+          ],
+          "name": "钓鱼嘴大道",
+          "segments": 8,
+          "length": 41.58,
+          "minLane": 3.2863,
+          "minGap": 0.3548,
+          "overlapBefore": 0.7513
+        },
+        {
+          "roads": [
+            620,
+            621
+          ],
+          "name": "钓鱼嘴大道",
+          "segments": 23,
+          "length": 119.18,
+          "minLane": 3.0553,
+          "minGap": 0.3584,
+          "overlapBefore": 2.1833
+        },
+        {
+          "roads": [
+            649,
+            650
+          ],
+          "name": "汇光路",
+          "segments": 97,
+          "length": 501.98,
+          "minLane": 3.2365,
+          "minGap": 0.3558,
+          "overlapBefore": 0.9278
+        },
+        {
+          "roads": [
+            661,
+            662
+          ],
+          "name": "汇滨二路",
+          "segments": 25,
+          "length": 129.52,
+          "minLane": 2.963,
+          "minGap": 0.3397,
+          "overlapBefore": 2.0593
+        },
+        {
+          "roads": [
+            663,
+            664
+          ],
+          "name": "汇滨二路",
+          "segments": 18,
+          "length": 89.67,
+          "minLane": 3.265,
+          "minGap": 0.3499,
+          "overlapBefore": 0.9494
+        }
+      ]
+    },
+    {
+      "line": "cq2",
+      "checked": 1982,
+      "pairs": 39,
+      "separated": 1954,
+      "length": 10128.7,
+      "merged": 28,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            359,
+            360
+          ],
+          "name": "兰海高速",
+          "segments": 74,
+          "length": 384.41,
+          "minLane": 3.6143,
+          "minGap": 0.3583,
+          "overlapBefore": 2.0624
+        },
+        {
+          "roads": [
+            363,
+            364
+          ],
+          "name": "兰海高速",
+          "segments": 31,
+          "length": 160.91,
+          "minLane": 3.5363,
+          "minGap": 0.3713,
+          "overlapBefore": 2.4571
+        },
+        {
+          "roads": [
+            866,
+            896
+          ],
+          "name": "建新南路",
+          "segments": 30,
+          "length": 155.41,
+          "minLane": 3.1603,
+          "minGap": 0.3591,
+          "overlapBefore": 1.5062
+        },
+        {
+          "roads": [
+            894,
+            895
+          ],
+          "name": "长江滨江路",
+          "segments": 12,
+          "length": 62.32,
+          "minLane": 3.1745,
+          "minGap": 0.3861,
+          "overlapBefore": 1.2829
+        },
+        {
+          "roads": [
+            897,
+            898
+          ],
+          "name": "长江一路",
+          "segments": 27,
+          "length": 140.09,
+          "minLane": 3.0137,
+          "minGap": 0.3523,
+          "overlapBefore": 2.403
+        },
+        {
+          "roads": [
+            897,
+            899
+          ],
+          "name": "长江一路",
+          "segments": 8,
+          "length": 41.5,
+          "minLane": 3.3877,
+          "minGap": 0.3494,
+          "overlapBefore": 0.1727
+        },
+        {
+          "roads": [
+            1466,
+            1467
+          ],
+          "name": "人民路",
+          "segments": 29,
+          "length": 149.82,
+          "minLane": 3.212,
+          "minGap": 0.3579,
+          "overlapBefore": 1.0106
+        },
+        {
+          "roads": [
+            1546,
+            1547
+          ],
+          "name": "金桥路",
+          "segments": 36,
+          "length": 186.79,
+          "minLane": 3.3935,
+          "minGap": 0.3573,
+          "overlapBefore": 0.4643
+        },
+        {
+          "roads": [
+            1602,
+            1991
+          ],
+          "name": "长江二路",
+          "segments": 39,
+          "length": 202.39,
+          "minLane": 2.8413,
+          "minGap": 0.3572,
+          "overlapBefore": 3.1278
+        },
+        {
+          "roads": [
+            1648,
+            1649
+          ],
+          "name": "建新东路",
+          "segments": 51,
+          "length": 264.97,
+          "minLane": 3.287,
+          "minGap": 0.3337,
+          "overlapBefore": 0.8345
+        },
+        {
+          "roads": [
+            1714,
+            1717
+          ],
+          "name": "金桥路",
+          "segments": 73,
+          "length": 378.48,
+          "minLane": 3.3525,
+          "minGap": 0.3455,
+          "overlapBefore": 0.4561
+        },
+        {
+          "roads": [
+            1780,
+            1781
+          ],
+          "name": "菜袁路",
+          "segments": 68,
+          "length": 352.11,
+          "minLane": 2.93,
+          "minGap": 0.3564,
+          "overlapBefore": 2.9363
+        },
+        {
+          "roads": [
+            1785,
+            1786
+          ],
+          "name": "奥体路",
+          "segments": 35,
+          "length": 181.77,
+          "minLane": 3.292,
+          "minGap": 0.3575,
+          "overlapBefore": 0.6931
+        },
+        {
+          "roads": [
+            1799,
+            1800
+          ],
+          "name": "经纬大道",
+          "segments": 111,
+          "length": 575.53,
+          "minLane": 2.6867,
+          "minGap": 0.3387,
+          "overlapBefore": 4.1297
+        },
+        {
+          "roads": [
+            1815,
+            1816
+          ],
+          "name": "杨渡路",
+          "segments": 26,
+          "length": 134.9,
+          "minLane": 3.353,
+          "minGap": 0.3482,
+          "overlapBefore": 0.5935
+        },
+        {
+          "roads": [
+            1849,
+            1850
+          ],
+          "name": "新华路",
+          "segments": 85,
+          "length": 440.87,
+          "minLane": 2.938,
+          "minGap": 0.3245,
+          "overlapBefore": 1.9984
+        },
+        {
+          "roads": [
+            1998,
+            2000
+          ],
+          "name": "金沙门路",
+          "segments": 15,
+          "length": 67.35,
+          "minLane": 3.1975,
+          "minGap": 0.3471,
+          "overlapBefore": 1.0461
+        },
+        {
+          "roads": [
+            1998,
+            2001
+          ],
+          "name": "金沙门路",
+          "segments": 56,
+          "length": 290.02,
+          "minLane": 3.119,
+          "minGap": 0.3567,
+          "overlapBefore": 1.3951
+        },
+        {
+          "roads": [
+            1999,
+            2000
+          ],
+          "name": "金沙门路",
+          "segments": 28,
+          "length": 144.96,
+          "minLane": 3.137,
+          "minGap": 0.3413,
+          "overlapBefore": 1.2819
+        },
+        {
+          "roads": [
+            2004,
+            2005
+          ],
+          "name": "黄观路",
+          "segments": 170,
+          "length": 883.42,
+          "minLane": 2.808,
+          "minGap": 0.3431,
+          "overlapBefore": 2.5325
+        },
+        {
+          "roads": [
+            2025,
+            2026
+          ],
+          "name": "长江二路",
+          "segments": 12,
+          "length": 62.2,
+          "minLane": 3.262,
+          "minGap": 0.3415,
+          "overlapBefore": 0.9206
+        },
+        {
+          "roads": [
+            2027,
+            2028
+          ],
+          "name": "大黄路",
+          "segments": 70,
+          "length": 363.03,
+          "minLane": 3.1935,
+          "minGap": 0.3062,
+          "overlapBefore": 1.0265
+        },
+        {
+          "roads": [
+            2067,
+            2068
+          ],
+          "name": "御龙路",
+          "segments": 18,
+          "length": 93.19,
+          "minLane": 3.1315,
+          "minGap": 0.3776,
+          "overlapBefore": 1.2614
+        },
+        {
+          "roads": [
+            2079,
+            2080
+          ],
+          "name": "北滨一路",
+          "segments": 49,
+          "length": 254.67,
+          "minLane": 3.3825,
+          "minGap": 0.3572,
+          "overlapBefore": 0.5132
+        },
+        {
+          "roads": [
+            2090,
+            2091
+          ],
+          "name": "双山路",
+          "segments": 85,
+          "length": 441.54,
+          "minLane": 3.3115,
+          "minGap": 0.333,
+          "overlapBefore": 0.7715
+        },
+        {
+          "roads": [
+            2092,
+            2093
+          ],
+          "name": "石坪桥正街",
+          "segments": 141,
+          "length": 731.68,
+          "minLane": 2.7985,
+          "minGap": 0.3389,
+          "overlapBefore": 4.5924
+        },
+        {
+          "roads": [
+            2104,
+            2105
+          ],
+          "name": "大渡口滨江路",
+          "segments": 107,
+          "length": 555.92,
+          "minLane": 3.2295,
+          "minGap": 0.3442,
+          "overlapBefore": 1.1092
+        },
+        {
+          "roads": [
+            2108,
+            2109
+          ],
+          "name": "建桥大道",
+          "segments": 31,
+          "length": 160.89,
+          "minLane": 3.2407,
+          "minGap": 0.3553,
+          "overlapBefore": 0.7801
+        },
+        {
+          "roads": [
+            2179,
+            2180
+          ],
+          "name": "龙泉路",
+          "segments": 8,
+          "length": 41.55,
+          "minLane": 3.168,
+          "minGap": 0.3736,
+          "overlapBefore": 1.3568
+        },
+        {
+          "roads": [
+            2193,
+            2194
+          ],
+          "name": "清澜路",
+          "segments": 8,
+          "length": 41.58,
+          "minLane": 3.42,
+          "minGap": 0.3566,
+          "overlapBefore": 0.199
+        },
+        {
+          "roads": [
+            2195,
+            2196
+          ],
+          "name": "钢城大道",
+          "segments": 29,
+          "length": 150.56,
+          "minLane": 3.266,
+          "minGap": 0.35,
+          "overlapBefore": 0.8293
+        },
+        {
+          "roads": [
+            2261,
+            2262
+          ],
+          "name": "巴县大道",
+          "segments": 25,
+          "length": 129.77,
+          "minLane": 3.05,
+          "minGap": 0.3577,
+          "overlapBefore": 1.9361
+        },
+        {
+          "roads": [
+            2302,
+            2303
+          ],
+          "name": "互安路",
+          "segments": 6,
+          "length": 31.03,
+          "minLane": 3.3125,
+          "minGap": 0.3599,
+          "overlapBefore": 0.6216
+        },
+        {
+          "roads": [
+            2340,
+            2341
+          ],
+          "name": "翠柏路",
+          "segments": 5,
+          "length": 25.94,
+          "minLane": 3.4445,
+          "minGap": 0.3633,
+          "overlapBefore": 0.0962
+        },
+        {
+          "roads": [
+            2359,
+            2360
+          ],
+          "name": "杨九路杨家坪正街",
+          "segments": 13,
+          "length": 67.35,
+          "minLane": 3.4585,
+          "minGap": 0.3402,
+          "overlapBefore": 0.1447
+        },
+        {
+          "roads": [
+            2361,
+            2362
+          ],
+          "name": "解放东路",
+          "segments": 143,
+          "length": 742.77,
+          "minLane": 2.8965,
+          "minGap": 0.3432,
+          "overlapBefore": 2.2881
+        },
+        {
+          "roads": [
+            2430,
+            2431
+          ],
+          "name": "云锦路",
+          "segments": 112,
+          "length": 580.4,
+          "minLane": 3.0615,
+          "minGap": 0.3127,
+          "overlapBefore": 1.4462
+        },
+        {
+          "roads": [
+            2462,
+            2463
+          ],
+          "name": "明港路",
+          "segments": 67,
+          "length": 347.9,
+          "minLane": 2.67,
+          "minGap": 0.313,
+          "overlapBefore": 3.3942
+        },
+        {
+          "roads": [
+            2519,
+            2533
+          ],
+          "name": "九康路",
+          "segments": 21,
+          "length": 108.74,
+          "minLane": 2.9527,
+          "minGap": 0.3399,
+          "overlapBefore": 2.3689
+        }
+      ]
+    },
+    {
+      "line": "cq3",
+      "checked": 2669,
+      "pairs": 48,
+      "separated": 2555,
+      "length": 13247.63,
+      "merged": 114,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            10,
+            1501
+          ],
+          "name": "建新南路",
+          "segments": 96,
+          "length": 498.26,
+          "minLane": 3.0795,
+          "minGap": 0.357,
+          "overlapBefore": 2.1244
+        },
+        {
+          "roads": [
+            716,
+            2935
+          ],
+          "name": "江南大道",
+          "segments": 16,
+          "length": 82.87,
+          "minLane": 2.9802,
+          "minGap": 0.3813,
+          "overlapBefore": 2.8145
+        },
+        {
+          "roads": [
+            717,
+            2936
+          ],
+          "name": "江南大道",
+          "segments": 22,
+          "length": 114.18,
+          "minLane": 3.0566,
+          "minGap": 0.3673,
+          "overlapBefore": 2.0793
+        },
+        {
+          "roads": [
+            1499,
+            1500
+          ],
+          "name": "建新北路",
+          "segments": 105,
+          "length": 543.01,
+          "minLane": 2.778,
+          "minGap": 0.2367,
+          "overlapBefore": 4.6975
+        },
+        {
+          "roads": [
+            1502,
+            1503
+          ],
+          "name": "长江一路",
+          "segments": 23,
+          "length": 119.37,
+          "minLane": 3.0137,
+          "minGap": 0.3523,
+          "overlapBefore": 2.403
+        },
+        {
+          "roads": [
+            1502,
+            1504
+          ],
+          "name": "长江一路",
+          "segments": 7,
+          "length": 36.31,
+          "minLane": 3.3877,
+          "minGap": 0.3472,
+          "overlapBefore": 0.1727
+        },
+        {
+          "roads": [
+            2284,
+            2285
+          ],
+          "name": "红光大道",
+          "segments": 6,
+          "length": 31.08,
+          "minLane": 3.145,
+          "minGap": 0.3607,
+          "overlapBefore": 1.3417
+        },
+        {
+          "roads": [
+            2288,
+            2289
+          ],
+          "name": "兰花路",
+          "segments": 58,
+          "length": 301.36,
+          "minLane": 3.3105,
+          "minGap": 0.3615,
+          "overlapBefore": 0.7703
+        },
+        {
+          "roads": [
+            2302,
+            2303
+          ],
+          "name": "洋河北路",
+          "segments": 21,
+          "length": 108.26,
+          "minLane": 3.356,
+          "minGap": 0.3489,
+          "overlapBefore": 0.4332
+        },
+        {
+          "roads": [
+            2523,
+            2524
+          ],
+          "name": "渝都大道",
+          "segments": 373,
+          "length": 1938.22,
+          "minLane": 2.6925,
+          "minGap": 0.3578,
+          "overlapBefore": 4.9757
+        },
+        {
+          "roads": [
+            2525,
+            2893
+          ],
+          "name": "渝都大道",
+          "segments": 6,
+          "length": 31.15,
+          "minLane": 3.2417,
+          "minGap": 0.3627,
+          "overlapBefore": 0.6013
+        },
+        {
+          "roads": [
+            2562,
+            2563
+          ],
+          "name": "建新东路",
+          "segments": 27,
+          "length": 140.28,
+          "minLane": 3.287,
+          "minGap": 0.3482,
+          "overlapBefore": 0.8345
+        },
+        {
+          "roads": [
+            2565,
+            2566
+          ],
+          "name": "红石路",
+          "segments": 8,
+          "length": 41.45,
+          "minLane": 3.1593,
+          "minGap": 0.3888,
+          "overlapBefore": 1.1243
+        },
+        {
+          "roads": [
+            2605,
+            2690
+          ],
+          "name": "松牌路",
+          "segments": 10,
+          "length": 51.77,
+          "minLane": 3.2,
+          "minGap": 0.3553,
+          "overlapBefore": 0.7493
+        },
+        {
+          "roads": [
+            2606,
+            2607
+          ],
+          "name": "新溉大道",
+          "segments": 6,
+          "length": 31.16,
+          "minLane": 3.136,
+          "minGap": 0.364,
+          "overlapBefore": 1.5766
+        },
+        {
+          "roads": [
+            2642,
+            2643
+          ],
+          "name": "渝航路",
+          "segments": 58,
+          "length": 299.92,
+          "minLane": 2.67,
+          "minGap": 0.0342,
+          "overlapBefore": 3.4253
+        },
+        {
+          "roads": [
+            2688,
+            2689
+          ],
+          "name": "松牌路",
+          "segments": 19,
+          "length": 98.42,
+          "minLane": 3.0367,
+          "minGap": 0.361,
+          "overlapBefore": 1.8726
+        },
+        {
+          "roads": [
+            2758,
+            2759
+          ],
+          "name": "中山二路",
+          "segments": 20,
+          "length": 102.98,
+          "minLane": 3.04,
+          "minGap": 0.3148,
+          "overlapBefore": 1.5354
+        },
+        {
+          "roads": [
+            2777,
+            2778
+          ],
+          "name": "金源路",
+          "segments": 24,
+          "length": 123.53,
+          "minLane": 3.296,
+          "minGap": 0.3478,
+          "overlapBefore": 0.4292
+        },
+        {
+          "roads": [
+            2794,
+            2795
+          ],
+          "name": "菜袁路",
+          "segments": 14,
+          "length": 72.59,
+          "minLane": 3.2377,
+          "minGap": 0.3574,
+          "overlapBefore": 1.0861
+        },
+        {
+          "roads": [
+            2872,
+            2873
+          ],
+          "name": "人民路",
+          "segments": 29,
+          "length": 149.82,
+          "minLane": 3.212,
+          "minGap": 0.3603,
+          "overlapBefore": 1.0106
+        },
+        {
+          "roads": [
+            2877,
+            2879
+          ],
+          "name": "花园路",
+          "segments": 9,
+          "length": 46.36,
+          "minLane": 3.4665,
+          "minGap": 0.3611,
+          "overlapBefore": 0.0981
+        },
+        {
+          "roads": [
+            2886,
+            2887
+          ],
+          "name": "黄观路",
+          "segments": 121,
+          "length": 628.73,
+          "minLane": 2.808,
+          "minGap": 0.342,
+          "overlapBefore": 2.5325
+        },
+        {
+          "roads": [
+            2894,
+            2895
+          ],
+          "name": "渝都大道",
+          "segments": 21,
+          "length": 108.09,
+          "minLane": 3.1485,
+          "minGap": 0.3666,
+          "overlapBefore": 1.1699
+        },
+        {
+          "roads": [
+            2896,
+            2897
+          ],
+          "name": "红锦大道",
+          "segments": 10,
+          "length": 51.95,
+          "minLane": 3.329,
+          "minGap": 0.3606,
+          "overlapBefore": 0.5069
+        },
+        {
+          "roads": [
+            3011,
+            3012
+          ],
+          "name": "机场西路",
+          "segments": 17,
+          "length": 87.94,
+          "minLane": 2.95,
+          "minGap": 0.3313,
+          "overlapBefore": 2.5158
+        },
+        {
+          "roads": [
+            3039,
+            3040
+          ],
+          "name": "巴县大道",
+          "segments": 98,
+          "length": 508.77,
+          "minLane": 3.0413,
+          "minGap": 0.3575,
+          "overlapBefore": 1.9874
+        },
+        {
+          "roads": [
+            3041,
+            3042
+          ],
+          "name": "巴县大道",
+          "segments": 233,
+          "length": 1209.49,
+          "minLane": 2.67,
+          "minGap": 0.3283,
+          "overlapBefore": 4.2325
+        },
+        {
+          "roads": [
+            3080,
+            3081
+          ],
+          "name": "御龙路",
+          "segments": 19,
+          "length": 98.37,
+          "minLane": 3.1315,
+          "minGap": 0.3816,
+          "overlapBefore": 1.2614
+        },
+        {
+          "roads": [
+            3085,
+            3086
+          ],
+          "name": "南坪东路",
+          "segments": 20,
+          "length": 103.53,
+          "minLane": 3.3225,
+          "minGap": 0.2529,
+          "overlapBefore": 0.7431
+        },
+        {
+          "roads": [
+            3141,
+            3142
+          ],
+          "name": "泰山大道西段",
+          "segments": 73,
+          "length": 378.37,
+          "minLane": 3.1467,
+          "minGap": 0.3569,
+          "overlapBefore": 1.6013
+        },
+        {
+          "roads": [
+            3181,
+            3182
+          ],
+          "name": "紫荆路",
+          "segments": 4,
+          "length": 20.76,
+          "minLane": 3.3757,
+          "minGap": 0.3664,
+          "overlapBefore": 0.1838
+        },
+        {
+          "roads": [
+            3206,
+            3207
+          ],
+          "name": "尚文大道",
+          "segments": 89,
+          "length": 462.72,
+          "minLane": 3.045,
+          "minGap": 0.3603,
+          "overlapBefore": 2.2278
+        },
+        {
+          "roads": [
+            3212,
+            3213
+          ],
+          "name": "巴滨路",
+          "segments": 4,
+          "length": 20.76,
+          "minLane": 3.418,
+          "minGap": 0.37,
+          "overlapBefore": 0.1283
+        },
+        {
+          "roads": [
+            3218,
+            3219
+          ],
+          "name": "瑞龙路",
+          "segments": 109,
+          "length": 563.59,
+          "minLane": 2.9407,
+          "minGap": 0.3379,
+          "overlapBefore": 2.6536
+        },
+        {
+          "roads": [
+            3222,
+            3223
+          ],
+          "name": "龙德路",
+          "segments": 151,
+          "length": 784.01,
+          "minLane": 3.1125,
+          "minGap": 0.3598,
+          "overlapBefore": 1.4292
+        },
+        {
+          "roads": [
+            3227,
+            3228
+          ],
+          "name": "观鸿大道",
+          "segments": 63,
+          "length": 324.93,
+          "minLane": 3.0857,
+          "minGap": 0.3568,
+          "overlapBefore": 1.7207
+        },
+        {
+          "roads": [
+            3236,
+            3237
+          ],
+          "name": "辅仁路",
+          "segments": 34,
+          "length": 176.28,
+          "minLane": 3.287,
+          "minGap": 0.3359,
+          "overlapBefore": 0.7187
+        },
+        {
+          "roads": [
+            3283,
+            3284
+          ],
+          "name": "龙德二支路",
+          "segments": 35,
+          "length": 181.92,
+          "minLane": 3.4425,
+          "minGap": 0.3347,
+          "overlapBefore": 0.1113
+        },
+        {
+          "roads": [
+            3346,
+            3347
+          ],
+          "name": "梧桐路",
+          "segments": 69,
+          "length": 357.65,
+          "minLane": 3.4085,
+          "minGap": 0.3542,
+          "overlapBefore": 0.2684
+        },
+        {
+          "roads": [
+            3412,
+            3413
+          ],
+          "name": "南湖路",
+          "segments": 121,
+          "length": 628.96,
+          "minLane": 3.1555,
+          "minGap": 0.3219,
+          "overlapBefore": 1.2443
+        },
+        {
+          "roads": [
+            3447,
+            3448
+          ],
+          "name": "金果大道",
+          "segments": 36,
+          "length": 186.98,
+          "minLane": 3.2655,
+          "minGap": 0.3481,
+          "overlapBefore": 0.9476
+        },
+        {
+          "roads": [
+            3456,
+            3457
+          ],
+          "name": "龙游路",
+          "segments": 20,
+          "length": 103.68,
+          "minLane": 3.1963,
+          "minGap": 0.357,
+          "overlapBefore": 1.0362
+        },
+        {
+          "roads": [
+            3537,
+            3538
+          ],
+          "name": "湖云街",
+          "segments": 75,
+          "length": 387.08,
+          "minLane": 3.263,
+          "minGap": 0.3282,
+          "overlapBefore": 0.9692
+        },
+        {
+          "roads": [
+            3552,
+            3553
+          ],
+          "name": "龙海大道",
+          "segments": 6,
+          "length": 31.13,
+          "minLane": 3.2385,
+          "minGap": 0.3538,
+          "overlapBefore": 0.6684
+        },
+        {
+          "roads": [
+            3582,
+            3583
+          ],
+          "name": "云锦路",
+          "segments": 98,
+          "length": 507.88,
+          "minLane": 3.0615,
+          "minGap": 0.3163,
+          "overlapBefore": 1.4462
+        },
+        {
+          "roads": [
+            3598,
+            3599
+          ],
+          "name": "云紫路",
+          "segments": 13,
+          "length": 65.71,
+          "minLane": 2.9367,
+          "minGap": 0.3596,
+          "overlapBefore": 2.8563
+        },
+        {
+          "roads": [
+            3759,
+            3760
+          ],
+          "name": "智云大道",
+          "segments": 59,
+          "length": 306.0,
+          "minLane": 3.2835,
+          "minGap": 0.3563,
+          "overlapBefore": 0.7463
+        }
+      ]
+    },
+    {
+      "line": "cq3b",
+      "checked": 202,
+      "pairs": 7,
+      "separated": 200,
+      "length": 1033.52,
+      "merged": 2,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            198,
+            199
+          ],
+          "name": "渝航路",
+          "segments": 44,
+          "length": 227.59,
+          "minLane": 2.67,
+          "minGap": 0.0358,
+          "overlapBefore": 3.4253
+        },
+        {
+          "roads": [
+            215,
+            217
+          ],
+          "name": "渝都大道",
+          "segments": 7,
+          "length": 36.37,
+          "minLane": 3.2067,
+          "minGap": 0.3602,
+          "overlapBefore": 0.5804
+        },
+        {
+          "roads": [
+            216,
+            218
+          ],
+          "name": "渝都大道",
+          "segments": 21,
+          "length": 108.09,
+          "minLane": 3.1485,
+          "minGap": 0.3666,
+          "overlapBefore": 1.1699
+        },
+        {
+          "roads": [
+            313,
+            314
+          ],
+          "name": "机场西路",
+          "segments": 7,
+          "length": 36.21,
+          "minLane": 3.1517,
+          "minGap": 0.3601,
+          "overlapBefore": 1.2444
+        },
+        {
+          "roads": [
+            607,
+            608
+          ],
+          "name": "盛林路",
+          "segments": 46,
+          "length": 237.31,
+          "minLane": 3.331,
+          "minGap": 0.3528,
+          "overlapBefore": 0.5094
+        },
+        {
+          "roads": [
+            609,
+            610
+          ],
+          "name": "盛林路",
+          "segments": 28,
+          "length": 145.33,
+          "minLane": 3.3805,
+          "minGap": 0.3588,
+          "overlapBefore": 0.3559
+        },
+        {
+          "roads": [
+            648,
+            649
+          ],
+          "name": "双凤路",
+          "segments": 47,
+          "length": 242.63,
+          "minLane": 2.8417,
+          "minGap": 0.3357,
+          "overlapBefore": 3.179
+        }
+      ]
+    },
+    {
+      "line": "cq4",
+      "checked": 426,
+      "pairs": 12,
+      "separated": 414,
+      "length": 2147.72,
+      "merged": 12,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            3,
+            4
+          ],
+          "name": "沪渝高速",
+          "segments": 6,
+          "length": 31.15,
+          "minLane": 3.721,
+          "minGap": 0.3512,
+          "overlapBefore": 1.3584
+        },
+        {
+          "roads": [
+            709,
+            710
+          ],
+          "name": "两江大道",
+          "segments": 12,
+          "length": 62.28,
+          "minLane": 3.256,
+          "minGap": 0.3556,
+          "overlapBefore": 0.9115
+        },
+        {
+          "roads": [
+            711,
+            712
+          ],
+          "name": "两江大道",
+          "segments": 68,
+          "length": 352.85,
+          "minLane": 3.1357,
+          "minGap": 0.3526,
+          "overlapBefore": 1.8989
+        },
+        {
+          "roads": [
+            713,
+            715
+          ],
+          "name": "两江大道",
+          "segments": 7,
+          "length": 36.37,
+          "minLane": 2.9832,
+          "minGap": 0.3575,
+          "overlapBefore": 3.0749
+        },
+        {
+          "roads": [
+            714,
+            716
+          ],
+          "name": "两江大道",
+          "segments": 32,
+          "length": 165.47,
+          "minLane": 3.2695,
+          "minGap": 0.3594,
+          "overlapBefore": 0.8233
+        },
+        {
+          "roads": [
+            722,
+            723
+          ],
+          "name": "渝长复线",
+          "segments": 9,
+          "length": 46.55,
+          "minLane": 3.785,
+          "minGap": 0.3488,
+          "overlapBefore": 1.4105
+        },
+        {
+          "roads": [
+            746,
+            747
+          ],
+          "name": "沪渝高速",
+          "segments": 30,
+          "length": 155.69,
+          "minLane": 3.671,
+          "minGap": 0.3945,
+          "overlapBefore": 1.6501
+        },
+        {
+          "roads": [
+            785,
+            786
+          ],
+          "name": "海尔路",
+          "segments": 36,
+          "length": 186.96,
+          "minLane": 2.7317,
+          "minGap": 0.3568,
+          "overlapBefore": 4.1419
+        },
+        {
+          "roads": [
+            813,
+            814
+          ],
+          "name": "两江大道",
+          "segments": 73,
+          "length": 379.55,
+          "minLane": 2.67,
+          "minGap": 0.2957,
+          "overlapBefore": 4.4982
+        },
+        {
+          "roads": [
+            823,
+            824
+          ],
+          "name": "长安大道",
+          "segments": 9,
+          "length": 46.64,
+          "minLane": 3.124,
+          "minGap": 0.3679,
+          "overlapBefore": 1.7405
+        },
+        {
+          "roads": [
+            1135,
+            1136
+          ],
+          "name": "福宏大道",
+          "segments": 4,
+          "length": 20.75,
+          "minLane": 3.397,
+          "minGap": 0.3736,
+          "overlapBefore": 0.3654
+        },
+        {
+          "roads": [
+            1402,
+            1403
+          ],
+          "name": "白桥路",
+          "segments": 128,
+          "length": 663.46,
+          "minLane": 2.8673,
+          "minGap": 0.3438,
+          "overlapBefore": 2.9999
+        }
+      ]
+    },
+    {
+      "line": "cq5",
+      "checked": 1572,
+      "pairs": 28,
+      "separated": 1422,
+      "length": 7372.92,
+      "merged": 150,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            1273,
+            1275
+          ],
+          "name": "兰海高速",
+          "segments": 10,
+          "length": 51.49,
+          "minLane": 3.784,
+          "minGap": 0.3955,
+          "overlapBefore": 0.9857
+        },
+        {
+          "roads": [
+            1274,
+            1276
+          ],
+          "name": "兰海高速",
+          "segments": 11,
+          "length": 56.93,
+          "minLane": 3.8387,
+          "minGap": 0.351,
+          "overlapBefore": 0.738
+        },
+        {
+          "roads": [
+            1555,
+            1556
+          ],
+          "name": "松石大道",
+          "segments": 24,
+          "length": 124.68,
+          "minLane": 3.22,
+          "minGap": 0.0765,
+          "overlapBefore": 0.7142
+        },
+        {
+          "roads": [
+            1557,
+            1558
+          ],
+          "name": "红石路",
+          "segments": 48,
+          "length": 249.46,
+          "minLane": 3.249,
+          "minGap": 0.3467,
+          "overlapBefore": 0.9866
+        },
+        {
+          "roads": [
+            2394,
+            2395
+          ],
+          "name": "洪湖东路",
+          "segments": 111,
+          "length": 577.18,
+          "minLane": 3.1767,
+          "minGap": 0.3573,
+          "overlapBefore": 1.1772
+        },
+        {
+          "roads": [
+            2477,
+            2478
+          ],
+          "name": "新南路",
+          "segments": 60,
+          "length": 309.93,
+          "minLane": 3.3325,
+          "minGap": 0.3592,
+          "overlapBefore": 0.705
+        },
+        {
+          "roads": [
+            2521,
+            2522
+          ],
+          "name": "兰海高速",
+          "segments": 226,
+          "length": 1171.46,
+          "minLane": 3.1586,
+          "minGap": 0.3554,
+          "overlapBefore": 6.4484
+        },
+        {
+          "roads": [
+            2521,
+            2524
+          ],
+          "name": "兰海高速",
+          "segments": 38,
+          "length": 196.97,
+          "minLane": 3.1436,
+          "minGap": 0.3626,
+          "overlapBefore": 6.5971
+        },
+        {
+          "roads": [
+            2523,
+            2524
+          ],
+          "name": "兰海高速",
+          "segments": 35,
+          "length": 181.89,
+          "minLane": 3.6736,
+          "minGap": 0.3651,
+          "overlapBefore": 1.2934
+        },
+        {
+          "roads": [
+            2552,
+            2553
+          ],
+          "name": "科园四路",
+          "segments": 23,
+          "length": 119.52,
+          "minLane": 3.2025,
+          "minGap": 0.3528,
+          "overlapBefore": 1.0599
+        },
+        {
+          "roads": [
+            2568,
+            2569
+          ],
+          "name": "经纬大道",
+          "segments": 42,
+          "length": 217.64,
+          "minLane": 3.0933,
+          "minGap": 0.3576,
+          "overlapBefore": 1.5675
+        },
+        {
+          "roads": [
+            2584,
+            2585
+          ],
+          "name": "虎歇路",
+          "segments": 6,
+          "length": 31.14,
+          "minLane": 3.4505,
+          "minGap": 0.3595,
+          "overlapBefore": 0.0695
+        },
+        {
+          "roads": [
+            2688,
+            2689
+          ],
+          "name": "万年路",
+          "segments": 80,
+          "length": 415.58,
+          "minLane": 3.224,
+          "minGap": 0.3574,
+          "overlapBefore": 0.9744
+        },
+        {
+          "roads": [
+            2770,
+            2772
+          ],
+          "name": "公园西路",
+          "segments": 56,
+          "length": 289.66,
+          "minLane": 3.194,
+          "minGap": 0.3556,
+          "overlapBefore": 1.0726
+        },
+        {
+          "roads": [
+            2773,
+            2774
+          ],
+          "name": "腾芳大道",
+          "segments": 8,
+          "length": 41.51,
+          "minLane": 3.3187,
+          "minGap": 0.3586,
+          "overlapBefore": 0.3372
+        },
+        {
+          "roads": [
+            2891,
+            2892
+          ],
+          "name": "华庆路",
+          "segments": 28,
+          "length": 145.32,
+          "minLane": 3.3755,
+          "minGap": 0.3557,
+          "overlapBefore": 0.3586
+        },
+        {
+          "roads": [
+            2977,
+            3203
+          ],
+          "name": "龙门阵大道",
+          "segments": 269,
+          "length": 1397.39,
+          "minLane": 3.154,
+          "minGap": 0.3305,
+          "overlapBefore": 1.3473
+        },
+        {
+          "roads": [
+            3000,
+            3001
+          ],
+          "name": "黄山大道东段",
+          "segments": 67,
+          "length": 346.9,
+          "minLane": 3.1087,
+          "minGap": 0.3576,
+          "overlapBefore": 1.5183
+        },
+        {
+          "roads": [
+            3004,
+            3005
+          ],
+          "name": "西湖路",
+          "segments": 14,
+          "length": 72.34,
+          "minLane": 3.2055,
+          "minGap": 0.3569,
+          "overlapBefore": 1.0186
+        },
+        {
+          "roads": [
+            3014,
+            3015
+          ],
+          "name": "洪湖西路",
+          "segments": 18,
+          "length": 93.18,
+          "minLane": 3.2023,
+          "minGap": 0.3617,
+          "overlapBefore": 0.9792
+        },
+        {
+          "roads": [
+            3016,
+            3017
+          ],
+          "name": "华园路",
+          "segments": 31,
+          "length": 160.52,
+          "minLane": 2.67,
+          "minGap": 0.3118,
+          "overlapBefore": 4.2407
+        },
+        {
+          "roads": [
+            3041,
+            3042
+          ],
+          "name": "科园三街",
+          "segments": 11,
+          "length": 56.87,
+          "minLane": 2.977,
+          "minGap": 0.3601,
+          "overlapBefore": 1.9043
+        },
+        {
+          "roads": [
+            3043,
+            3044
+          ],
+          "name": "朝阳路",
+          "segments": 34,
+          "length": 176.67,
+          "minLane": 3.2495,
+          "minGap": 0.3566,
+          "overlapBefore": 0.8734
+        },
+        {
+          "roads": [
+            3387,
+            3388
+          ],
+          "name": "香榭街",
+          "segments": 6,
+          "length": 30.94,
+          "minLane": 3.4005,
+          "minGap": 0.3489,
+          "overlapBefore": 0.2706
+        },
+        {
+          "roads": [
+            3415,
+            3416
+          ],
+          "name": "怡和路",
+          "segments": 16,
+          "length": 82.75,
+          "minLane": 3.2695,
+          "minGap": 0.3514,
+          "overlapBefore": 0.7575
+        },
+        {
+          "roads": [
+            3424,
+            3425
+          ],
+          "name": "金桥路",
+          "segments": 102,
+          "length": 527.45,
+          "minLane": 2.67,
+          "minGap": 0.0603,
+          "overlapBefore": 4.3123
+        },
+        {
+          "roads": [
+            3442,
+            3443
+          ],
+          "name": "博翠大道",
+          "segments": 34,
+          "length": 175.74,
+          "minLane": 3.2915,
+          "minGap": 0.3564,
+          "overlapBefore": 0.6287
+        },
+        {
+          "roads": [
+            3591,
+            3592
+          ],
+          "name": "仁汇路",
+          "segments": 14,
+          "length": 71.77,
+          "minLane": 3.425,
+          "minGap": 0.3581,
+          "overlapBefore": 0.1669
+        }
+      ]
+    },
+    {
+      "line": "cq6",
+      "checked": 2225,
+      "pairs": 39,
+      "separated": 2103,
+      "length": 10896.44,
+      "merged": 122,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            802,
+            803
+          ],
+          "name": "建新北路",
+          "segments": 77,
+          "length": 398.21,
+          "minLane": 2.965,
+          "minGap": 0.2373,
+          "overlapBefore": 3.2634
+        },
+        {
+          "roads": [
+            811,
+            813
+          ],
+          "name": "包茂高速",
+          "segments": 9,
+          "length": 46.44,
+          "minLane": 3.7137,
+          "minGap": 0.4118,
+          "overlapBefore": 1.3975
+        },
+        {
+          "roads": [
+            815,
+            816
+          ],
+          "name": "涂山路",
+          "segments": 241,
+          "length": 1251.78,
+          "minLane": 2.67,
+          "minGap": 0.3272,
+          "overlapBefore": 3.3583
+        },
+        {
+          "roads": [
+            1824,
+            1825
+          ],
+          "name": "洋河北路",
+          "segments": 21,
+          "length": 108.89,
+          "minLane": 3.347,
+          "minGap": 0.338,
+          "overlapBefore": 0.4673
+        },
+        {
+          "roads": [
+            1940,
+            1941
+          ],
+          "name": "松石大道",
+          "segments": 24,
+          "length": 124.78,
+          "minLane": 3.2177,
+          "minGap": 0.0705,
+          "overlapBefore": 0.7215
+        },
+        {
+          "roads": [
+            1944,
+            1945
+          ],
+          "name": "红石路",
+          "segments": 7,
+          "length": 36.36,
+          "minLane": 3.1693,
+          "minGap": 0.3887,
+          "overlapBefore": 1.0634
+        },
+        {
+          "roads": [
+            2044,
+            2045
+          ],
+          "name": "嵩山中路",
+          "segments": 280,
+          "length": 1453.24,
+          "minLane": 2.781,
+          "minGap": 0.332,
+          "overlapBefore": 3.5336
+        },
+        {
+          "roads": [
+            2052,
+            2053
+          ],
+          "name": "金渝大道",
+          "segments": 117,
+          "length": 606.63,
+          "minLane": 3.1127,
+          "minGap": 0.022,
+          "overlapBefore": 1.5985
+        },
+        {
+          "roads": [
+            2115,
+            2116
+          ],
+          "name": "建新东路",
+          "segments": 97,
+          "length": 503.78,
+          "minLane": 3.19,
+          "minGap": 0.3402,
+          "overlapBefore": 1.2753
+        },
+        {
+          "roads": [
+            2209,
+            2210
+          ],
+          "name": "红黄路",
+          "segments": 4,
+          "length": 20.77,
+          "minLane": 2.67,
+          "minGap": 0.2961,
+          "overlapBefore": 1.7577
+        },
+        {
+          "roads": [
+            2218,
+            2253
+          ],
+          "name": "松牌路",
+          "segments": 5,
+          "length": 25.82,
+          "minLane": 3.2,
+          "minGap": 0.3277,
+          "overlapBefore": 0.753
+        },
+        {
+          "roads": [
+            2221,
+            2222
+          ],
+          "name": "新南路",
+          "segments": 60,
+          "length": 309.93,
+          "minLane": 3.3325,
+          "minGap": 0.3593,
+          "overlapBefore": 0.705
+        },
+        {
+          "roads": [
+            2251,
+            2252
+          ],
+          "name": "松牌路",
+          "segments": 18,
+          "length": 93.58,
+          "minLane": 3.0367,
+          "minGap": 0.3585,
+          "overlapBefore": 1.8691
+        },
+        {
+          "roads": [
+            2312,
+            2313
+          ],
+          "name": "新华路",
+          "segments": 85,
+          "length": 440.33,
+          "minLane": 2.937,
+          "minGap": 0.3244,
+          "overlapBefore": 2.0196
+        },
+        {
+          "roads": [
+            2462,
+            2463
+          ],
+          "name": "江北城西大街",
+          "segments": 58,
+          "length": 300.28,
+          "minLane": 3.131,
+          "minGap": 0.3616,
+          "overlapBefore": 1.7142
+        },
+        {
+          "roads": [
+            2469,
+            2470
+          ],
+          "name": "金沙门路",
+          "segments": 88,
+          "length": 455.7,
+          "minLane": 3.119,
+          "minGap": 0.3494,
+          "overlapBefore": 1.3951
+        },
+        {
+          "roads": [
+            2497,
+            2498
+          ],
+          "name": "金华路",
+          "segments": 34,
+          "length": 176.79,
+          "minLane": 3.1325,
+          "minGap": 0.3538,
+          "overlapBefore": 1.3351
+        },
+        {
+          "roads": [
+            2541,
+            2542
+          ],
+          "name": "宝香路",
+          "segments": 11,
+          "length": 56.95,
+          "minLane": 3.3155,
+          "minGap": 0.3563,
+          "overlapBefore": 0.5917
+        },
+        {
+          "roads": [
+            2556,
+            2557
+          ],
+          "name": "水云路",
+          "segments": 15,
+          "length": 77.74,
+          "minLane": 3.447,
+          "minGap": 0.3562,
+          "overlapBefore": 0.0856
+        },
+        {
+          "roads": [
+            2600,
+            2601
+          ],
+          "name": "五福路",
+          "segments": 36,
+          "length": 185.33,
+          "minLane": 2.992,
+          "minGap": 0.3341,
+          "overlapBefore": 1.9421
+        },
+        {
+          "roads": [
+            2624,
+            2625
+          ],
+          "name": "江北城南大街",
+          "segments": 50,
+          "length": 259.76,
+          "minLane": 2.7607,
+          "minGap": 0.3599,
+          "overlapBefore": 3.8895
+        },
+        {
+          "roads": [
+            2674,
+            3309
+          ],
+          "name": "龙黄公路",
+          "segments": 47,
+          "length": 241.75,
+          "minLane": 2.67,
+          "minGap": 0.0886,
+          "overlapBefore": 4.0143
+        },
+        {
+          "roads": [
+            2692,
+            2693
+          ],
+          "name": "天澜大道",
+          "segments": 69,
+          "length": 357.85,
+          "minLane": 3.134,
+          "minGap": 0.3359,
+          "overlapBefore": 1.3841
+        },
+        {
+          "roads": [
+            2704,
+            2705
+          ],
+          "name": "紫荆路",
+          "segments": 4,
+          "length": 20.76,
+          "minLane": 3.3773,
+          "minGap": 0.3667,
+          "overlapBefore": 0.1828
+        },
+        {
+          "roads": [
+            2757,
+            2759
+          ],
+          "name": "缙华路",
+          "segments": 8,
+          "length": 41.56,
+          "minLane": 3.361,
+          "minGap": 0.3567,
+          "overlapBefore": 0.411
+        },
+        {
+          "roads": [
+            2758,
+            2760
+          ],
+          "name": "缙华路",
+          "segments": 47,
+          "length": 243.47,
+          "minLane": 3.2865,
+          "minGap": 0.3567,
+          "overlapBefore": 0.7313
+        },
+        {
+          "roads": [
+            2790,
+            2791
+          ],
+          "name": "礼博路",
+          "segments": 19,
+          "length": 98.54,
+          "minLane": 3.257,
+          "minGap": 0.3274,
+          "overlapBefore": 0.7232
+        },
+        {
+          "roads": [
+            2804,
+            2805
+          ],
+          "name": "西湖路",
+          "segments": 14,
+          "length": 72.34,
+          "minLane": 3.2055,
+          "minGap": 0.3583,
+          "overlapBefore": 1.0186
+        },
+        {
+          "roads": [
+            2813,
+            2814
+          ],
+          "name": "洪湖西路",
+          "segments": 18,
+          "length": 93.18,
+          "minLane": 3.202,
+          "minGap": 0.3578,
+          "overlapBefore": 1.0015
+        },
+        {
+          "roads": [
+            2903,
+            2904
+          ],
+          "name": "长生路",
+          "segments": 47,
+          "length": 243.28,
+          "minLane": 3.226,
+          "minGap": 0.3447,
+          "overlapBefore": 0.9531
+        },
+        {
+          "roads": [
+            2964,
+            2965
+          ],
+          "name": "广福大道",
+          "segments": 16,
+          "length": 83.09,
+          "minLane": 3.2157,
+          "minGap": 0.3622,
+          "overlapBefore": 0.9111
+        },
+        {
+          "roads": [
+            2964,
+            3361
+          ],
+          "name": "广福大道",
+          "segments": 6,
+          "length": 31.16,
+          "minLane": 3.1255,
+          "minGap": 0.3658,
+          "overlapBefore": 1.4018
+        },
+        {
+          "roads": [
+            3050,
+            3051
+          ],
+          "name": "解放东路",
+          "segments": 144,
+          "length": 747.97,
+          "minLane": 2.8965,
+          "minGap": 0.3432,
+          "overlapBefore": 2.2881
+        },
+        {
+          "roads": [
+            3104,
+            3105
+          ],
+          "name": "礼仁街",
+          "segments": 88,
+          "length": 454.57,
+          "minLane": 2.9972,
+          "minGap": 0.3592,
+          "overlapBefore": 2.8899
+        },
+        {
+          "roads": [
+            3166,
+            3167
+          ],
+          "name": "南慧路",
+          "segments": 112,
+          "length": 581.26,
+          "minLane": 3.315,
+          "minGap": 0.34,
+          "overlapBefore": 0.6004
+        },
+        {
+          "roads": [
+            3292,
+            3293
+          ],
+          "name": "通汇路",
+          "segments": 38,
+          "length": 196.34,
+          "minLane": 3.322,
+          "minGap": 0.3399,
+          "overlapBefore": 0.4409
+        },
+        {
+          "roads": [
+            3311,
+            3312
+          ],
+          "name": "上浩新街",
+          "segments": 33,
+          "length": 166.85,
+          "minLane": 3.1735,
+          "minGap": 0.358,
+          "overlapBefore": 1.3042
+        },
+        {
+          "roads": [
+            3356,
+            3357
+          ],
+          "name": "云昌路",
+          "segments": 50,
+          "length": 258.37,
+          "minLane": 3.264,
+          "minGap": 0.3268,
+          "overlapBefore": 0.6644
+        },
+        {
+          "roads": [
+            3404,
+            3405
+          ],
+          "name": "崇文路",
+          "segments": 6,
+          "length": 31.01,
+          "minLane": 3.2825,
+          "minGap": 0.3615,
+          "overlapBefore": 0.5301
+        }
+      ]
+    },
+    {
+      "line": "cq6b",
+      "checked": 292,
+      "pairs": 7,
+      "separated": 284,
+      "length": 1468.95,
+      "merged": 8,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            21,
+            22
+          ],
+          "name": "宝香路",
+          "segments": 11,
+          "length": 56.95,
+          "minLane": 3.3155,
+          "minGap": 0.3568,
+          "overlapBefore": 0.5917
+        },
+        {
+          "roads": [
+            91,
+            92
+          ],
+          "name": "水云路",
+          "segments": 15,
+          "length": 77.74,
+          "minLane": 3.447,
+          "minGap": 0.3581,
+          "overlapBefore": 0.0856
+        },
+        {
+          "roads": [
+            301,
+            302
+          ],
+          "name": "长生路",
+          "segments": 47,
+          "length": 243.28,
+          "minLane": 3.226,
+          "minGap": 0.3447,
+          "overlapBefore": 0.9531
+        },
+        {
+          "roads": [
+            315,
+            316
+          ],
+          "name": "广福大道",
+          "segments": 7,
+          "length": 36.36,
+          "minLane": 3.2157,
+          "minGap": 0.3664,
+          "overlapBefore": 0.932
+        },
+        {
+          "roads": [
+            391,
+            392
+          ],
+          "name": "南慧路",
+          "segments": 112,
+          "length": 581.26,
+          "minLane": 3.315,
+          "minGap": 0.3397,
+          "overlapBefore": 0.6004
+        },
+        {
+          "roads": [
+            430,
+            431
+          ],
+          "name": "通汇路",
+          "segments": 38,
+          "length": 196.34,
+          "minLane": 3.322,
+          "minGap": 0.3389,
+          "overlapBefore": 0.4409
+        },
+        {
+          "roads": [
+            481,
+            482
+          ],
+          "name": "山水大道",
+          "segments": 54,
+          "length": 277.02,
+          "minLane": 2.9017,
+          "minGap": 0.3469,
+          "overlapBefore": 3.7218
+        }
+      ]
+    },
+    {
+      "line": "cq9",
+      "checked": 1569,
+      "pairs": 29,
+      "separated": 1540,
+      "length": 7985.57,
+      "merged": 29,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            1009,
+            1014
+          ],
+          "name": "建新南路",
+          "segments": 95,
+          "length": 493.06,
+          "minLane": 3.0795,
+          "minGap": 0.357,
+          "overlapBefore": 2.1244
+        },
+        {
+          "roads": [
+            1012,
+            1013
+          ],
+          "name": "建新北路",
+          "segments": 94,
+          "length": 487.67,
+          "minLane": 2.7785,
+          "minGap": 0.3597,
+          "overlapBefore": 4.6998
+        },
+        {
+          "roads": [
+            1023,
+            2063
+          ],
+          "name": "长江二路",
+          "segments": 9,
+          "length": 46.6,
+          "minLane": 2.9537,
+          "minGap": 0.3614,
+          "overlapBefore": 3.1281
+        },
+        {
+          "roads": [
+            1024,
+            1025
+          ],
+          "name": "建新西路",
+          "segments": 19,
+          "length": 98.61,
+          "minLane": 3.1455,
+          "minGap": 0.3596,
+          "overlapBefore": 1.4294
+        },
+        {
+          "roads": [
+            1085,
+            1086
+          ],
+          "name": "小龙坎正街",
+          "segments": 134,
+          "length": 695.66,
+          "minLane": 2.9165,
+          "minGap": 0.3409,
+          "overlapBefore": 2.3654
+        },
+        {
+          "roads": [
+            1087,
+            1088
+          ],
+          "name": "龙泉路",
+          "segments": 11,
+          "length": 56.9,
+          "minLane": 3.42,
+          "minGap": 0.3489,
+          "overlapBefore": 0.3132
+        },
+        {
+          "roads": [
+            1089,
+            1090
+          ],
+          "name": "龙泉路",
+          "segments": 6,
+          "length": 30.66,
+          "minLane": 2.916,
+          "minGap": 0.3657,
+          "overlapBefore": 2.1935
+        },
+        {
+          "roads": [
+            1168,
+            1169
+          ],
+          "name": "建新东路",
+          "segments": 149,
+          "length": 773.8,
+          "minLane": 3.19,
+          "minGap": 0.3388,
+          "overlapBefore": 1.2772
+        },
+        {
+          "roads": [
+            1302,
+            1303
+          ],
+          "name": "石小路",
+          "segments": 65,
+          "length": 337.6,
+          "minLane": 3.0603,
+          "minGap": 0.3373,
+          "overlapBefore": 2.1297
+        },
+        {
+          "roads": [
+            1304,
+            1305
+          ],
+          "name": "经纬大道",
+          "segments": 6,
+          "length": 31.07,
+          "minLane": 3.145,
+          "minGap": 0.3681,
+          "overlapBefore": 1.5236
+        },
+        {
+          "roads": [
+            1306,
+            1307
+          ],
+          "name": "经纬大道",
+          "segments": 66,
+          "length": 342.1,
+          "minLane": 3.0927,
+          "minGap": 0.3509,
+          "overlapBefore": 1.569
+        },
+        {
+          "roads": [
+            1317,
+            1318
+          ],
+          "name": "虎歇路",
+          "segments": 6,
+          "length": 31.14,
+          "minLane": 3.45,
+          "minGap": 0.3577,
+          "overlapBefore": 0.0729
+        },
+        {
+          "roads": [
+            1325,
+            1326
+          ],
+          "name": "经纬大道",
+          "segments": 111,
+          "length": 575.53,
+          "minLane": 2.6867,
+          "minGap": 0.3354,
+          "overlapBefore": 4.1297
+        },
+        {
+          "roads": [
+            2017,
+            2018
+          ],
+          "name": "沙中路",
+          "segments": 18,
+          "length": 92.77,
+          "minLane": 3.3075,
+          "minGap": 0.3655,
+          "overlapBefore": 0.7707
+        },
+        {
+          "roads": [
+            2028,
+            2029
+          ],
+          "name": "金源路",
+          "segments": 24,
+          "length": 124.07,
+          "minLane": 3.296,
+          "minGap": 0.3458,
+          "overlapBefore": 0.4151
+        },
+        {
+          "roads": [
+            2064,
+            2065
+          ],
+          "name": "渝碚路",
+          "segments": 40,
+          "length": 207.39,
+          "minLane": 3.0827,
+          "minGap": 0.3577,
+          "overlapBefore": 1.7271
+        },
+        {
+          "roads": [
+            2081,
+            2082
+          ],
+          "name": "江北城西大街",
+          "segments": 58,
+          "length": 300.28,
+          "minLane": 3.131,
+          "minGap": 0.3594,
+          "overlapBefore": 1.7142
+        },
+        {
+          "roads": [
+            2089,
+            2090
+          ],
+          "name": "金沙门路",
+          "segments": 97,
+          "length": 502.28,
+          "minLane": 3.119,
+          "minGap": 0.3413,
+          "overlapBefore": 1.3951
+        },
+        {
+          "roads": [
+            2111,
+            2112
+          ],
+          "name": "黄观路",
+          "segments": 173,
+          "length": 899.01,
+          "minLane": 2.808,
+          "minGap": 0.3434,
+          "overlapBefore": 2.5325
+        },
+        {
+          "roads": [
+            2170,
+            2171
+          ],
+          "name": "御龙路",
+          "segments": 18,
+          "length": 93.19,
+          "minLane": 3.1315,
+          "minGap": 0.3781,
+          "overlapBefore": 1.2614
+        },
+        {
+          "roads": [
+            2184,
+            2185
+          ],
+          "name": "五福路",
+          "segments": 36,
+          "length": 185.33,
+          "minLane": 2.988,
+          "minGap": 0.3237,
+          "overlapBefore": 1.9485
+        },
+        {
+          "roads": [
+            2194,
+            2195
+          ],
+          "name": "江北城南大街",
+          "segments": 66,
+          "length": 342.87,
+          "minLane": 2.7607,
+          "minGap": 0.3593,
+          "overlapBefore": 3.8895
+        },
+        {
+          "roads": [
+            2198,
+            2201
+          ],
+          "name": "北滨一路",
+          "segments": 49,
+          "length": 254.66,
+          "minLane": 3.382,
+          "minGap": 0.3527,
+          "overlapBefore": 0.5021
+        },
+        {
+          "roads": [
+            2250,
+            2251
+          ],
+          "name": "天澜大道",
+          "segments": 69,
+          "length": 357.85,
+          "minLane": 3.134,
+          "minGap": 0.3359,
+          "overlapBefore": 1.3841
+        },
+        {
+          "roads": [
+            2265,
+            2266
+          ],
+          "name": "汉渝路",
+          "segments": 15,
+          "length": 77.78,
+          "minLane": 3.237,
+          "minGap": 0.3741,
+          "overlapBefore": 0.8544
+        },
+        {
+          "roads": [
+            2462,
+            2463
+          ],
+          "name": "天星桥正街",
+          "segments": 6,
+          "length": 31.16,
+          "minLane": 3.4535,
+          "minGap": 0.3547,
+          "overlapBefore": 0.1323
+        },
+        {
+          "roads": [
+            2470,
+            2471
+          ],
+          "name": "观鸿大道",
+          "segments": 63,
+          "length": 324.93,
+          "minLane": 3.0857,
+          "minGap": 0.3562,
+          "overlapBefore": 1.7207
+        },
+        {
+          "roads": [
+            2493,
+            2494
+          ],
+          "name": "天陈路",
+          "segments": 5,
+          "length": 25.79,
+          "minLane": 3.3715,
+          "minGap": 0.3589,
+          "overlapBefore": 0.3589
+        },
+        {
+          "roads": [
+            2752,
+            2753
+          ],
+          "name": "桐岩路",
+          "segments": 32,
+          "length": 165.8,
+          "minLane": 3.1565,
+          "minGap": 0.3582,
+          "overlapBefore": 1.2447
+        }
+      ]
+    },
+    {
+      "line": "cqbt",
+      "checked": 367,
+      "pairs": 7,
+      "separated": 339,
+      "length": 1758.42,
+      "merged": 28,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            144,
+            145
+          ],
+          "name": "渝蓉高速",
+          "segments": 9,
+          "length": 46.74,
+          "minLane": 3.674,
+          "minGap": 0.3499,
+          "overlapBefore": 1.6663
+        },
+        {
+          "roads": [
+            154,
+            156
+          ],
+          "name": "龙门街",
+          "segments": 18,
+          "length": 93.44,
+          "minLane": 3.1427,
+          "minGap": 0.3578,
+          "overlapBefore": 1.3481
+        },
+        {
+          "roads": [
+            160,
+            427
+          ],
+          "name": "迎宾路",
+          "segments": 59,
+          "length": 304.36,
+          "minLane": 3.0202,
+          "minGap": 0.358,
+          "overlapBefore": 2.4876
+        },
+        {
+          "roads": [
+            164,
+            165
+          ],
+          "name": "金川大道",
+          "segments": 71,
+          "length": 369.09,
+          "minLane": 3.3537,
+          "minGap": 0.3594,
+          "overlapBefore": 0.17
+        },
+        {
+          "roads": [
+            174,
+            175
+          ],
+          "name": "中兴东路",
+          "segments": 135,
+          "length": 701.12,
+          "minLane": 2.67,
+          "minGap": 0.3223,
+          "overlapBefore": 5.2638
+        },
+        {
+          "roads": [
+            177,
+            178
+          ],
+          "name": "龙安大道",
+          "segments": 33,
+          "length": 171.06,
+          "minLane": 3.2723,
+          "minGap": 0.3552,
+          "overlapBefore": 0.4007
+        },
+        {
+          "roads": [
+            430,
+            431
+          ],
+          "name": "迎宾东路",
+          "segments": 14,
+          "length": 72.61,
+          "minLane": 3.091,
+          "minGap": 0.3428,
+          "overlapBefore": 1.9576
+        }
+      ]
+    },
+    {
+      "line": "cqgb",
+      "checked": 568,
+      "pairs": 7,
+      "separated": 566,
+      "length": 2832.2,
+      "merged": 2,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            658,
+            689
+          ],
+          "name": "悦来大道",
+          "segments": 5,
+          "length": 25.41,
+          "minLane": 3.246,
+          "minGap": 0.3603,
+          "overlapBefore": 0.8649
+        },
+        {
+          "roads": [
+            659,
+            660
+          ],
+          "name": "悦来大道",
+          "segments": 103,
+          "length": 534.75,
+          "minLane": 3.0185,
+          "minGap": 0.3572,
+          "overlapBefore": 2.7708
+        },
+        {
+          "roads": [
+            661,
+            662
+          ],
+          "name": "悦清大道",
+          "segments": 42,
+          "length": 217.44,
+          "minLane": 3.1003,
+          "minGap": 0.3563,
+          "overlapBefore": 1.9262
+        },
+        {
+          "roads": [
+            663,
+            664
+          ],
+          "name": "悦清大道",
+          "segments": 17,
+          "length": 88.28,
+          "minLane": 3.2093,
+          "minGap": 0.358,
+          "overlapBefore": 1.2273
+        },
+        {
+          "roads": [
+            799,
+            801
+          ],
+          "name": "数据谷中路",
+          "segments": 248,
+          "length": 1183.13,
+          "minLane": 2.6947,
+          "minGap": 0.3502,
+          "overlapBefore": 3.9449
+        },
+        {
+          "roads": [
+            799,
+            802
+          ],
+          "name": "数据谷中路",
+          "segments": 95,
+          "length": 492.44,
+          "minLane": 2.7873,
+          "minGap": 0.2945,
+          "overlapBefore": 3.5085
+        },
+        {
+          "roads": [
+            800,
+            801
+          ],
+          "name": "数据谷中路",
+          "segments": 56,
+          "length": 290.74,
+          "minLane": 2.816,
+          "minGap": 0.3103,
+          "overlapBefore": 3.3464
+        }
+      ]
+    },
+    {
+      "line": "cqjt",
+      "checked": 23,
+      "pairs": 1,
+      "separated": 23,
+      "length": 119.49,
+      "merged": 0,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            746,
+            747
+          ],
+          "name": "七星路",
+          "segments": 23,
+          "length": 119.49,
+          "minLane": 3.3465,
+          "minGap": 0.3565,
+          "overlapBefore": 0.4667
+        }
+      ]
+    },
+    {
+      "line": "cqloop",
+      "checked": 2682,
+      "pairs": 42,
+      "separated": 2524,
+      "length": 13079.27,
+      "merged": 158,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            1449,
+            1450
+          ],
+          "name": "沙坪坝北街",
+          "segments": 158,
+          "length": 819.3,
+          "minLane": 2.828,
+          "minGap": 0.2543,
+          "overlapBefore": 2.5277
+        },
+        {
+          "roads": [
+            1957,
+            1959
+          ],
+          "name": "包茂高速",
+          "segments": 9,
+          "length": 46.44,
+          "minLane": 3.7137,
+          "minGap": 0.4091,
+          "overlapBefore": 1.3975
+        },
+        {
+          "roads": [
+            2109,
+            2110
+          ],
+          "name": "涂山路",
+          "segments": 506,
+          "length": 2628.09,
+          "minLane": 2.67,
+          "minGap": 0.3244,
+          "overlapBefore": 3.3659
+        },
+        {
+          "roads": [
+            2127,
+            2128
+          ],
+          "name": "烟雨路",
+          "segments": 5,
+          "length": 25.93,
+          "minLane": 3.429,
+          "minGap": 0.3517,
+          "overlapBefore": 0.1302
+        },
+        {
+          "roads": [
+            2304,
+            2305
+          ],
+          "name": "松石大道",
+          "segments": 31,
+          "length": 160.89,
+          "minLane": 3.2235,
+          "minGap": 0.354,
+          "overlapBefore": 0.7194
+        },
+        {
+          "roads": [
+            2328,
+            2329
+          ],
+          "name": "沙杨路",
+          "segments": 5,
+          "length": 25.91,
+          "minLane": 3.397,
+          "minGap": 0.3502,
+          "overlapBefore": 0.3508
+        },
+        {
+          "roads": [
+            2342,
+            2343
+          ],
+          "name": "洪湖东路",
+          "segments": 149,
+          "length": 772.0,
+          "minLane": 3.1783,
+          "minGap": 0.3564,
+          "overlapBefore": 1.17
+        },
+        {
+          "roads": [
+            2350,
+            2351
+          ],
+          "name": "渝都大道",
+          "segments": 93,
+          "length": 483.03,
+          "minLane": 3.154,
+          "minGap": 0.1228,
+          "overlapBefore": 1.2398
+        },
+        {
+          "roads": [
+            2372,
+            2373
+          ],
+          "name": "建新东路",
+          "segments": 33,
+          "length": 171.29,
+          "minLane": 3.29,
+          "minGap": 0.3414,
+          "overlapBefore": 0.8699
+        },
+        {
+          "roads": [
+            2387,
+            2388
+          ],
+          "name": "峡江路",
+          "segments": 19,
+          "length": 98.62,
+          "minLane": 3.27,
+          "minGap": 0.3579,
+          "overlapBefore": 0.504
+        },
+        {
+          "roads": [
+            2398,
+            2399
+          ],
+          "name": "新溉大道",
+          "segments": 6,
+          "length": 31.16,
+          "minLane": 3.136,
+          "minGap": 0.364,
+          "overlapBefore": 1.5766
+        },
+        {
+          "roads": [
+            2408,
+            2409
+          ],
+          "name": "新南路",
+          "segments": 60,
+          "length": 309.93,
+          "minLane": 3.3325,
+          "minGap": 0.3593,
+          "overlapBefore": 0.705
+        },
+        {
+          "roads": [
+            2425,
+            2426
+          ],
+          "name": "奥体路",
+          "segments": 17,
+          "length": 88.14,
+          "minLane": 3.4505,
+          "minGap": 0.3561,
+          "overlapBefore": 0.0806
+        },
+        {
+          "roads": [
+            2516,
+            2517
+          ],
+          "name": "沙中路",
+          "segments": 18,
+          "length": 92.77,
+          "minLane": 3.3075,
+          "minGap": 0.3651,
+          "overlapBefore": 0.7707
+        },
+        {
+          "roads": [
+            2542,
+            2543
+          ],
+          "name": "宏滨路",
+          "segments": 5,
+          "length": 25.85,
+          "minLane": 3.3515,
+          "minGap": 0.3328,
+          "overlapBefore": 0.2587
+        },
+        {
+          "roads": [
+            2568,
+            2569
+          ],
+          "name": "龙山路",
+          "segments": 34,
+          "length": 176.79,
+          "minLane": 3.0573,
+          "minGap": 0.3583,
+          "overlapBefore": 2.1554
+        },
+        {
+          "roads": [
+            2605,
+            2606
+          ],
+          "name": "红锦大道",
+          "segments": 1,
+          "length": 5.2,
+          "minLane": 3.3793,
+          "minGap": 0.4149,
+          "overlapBefore": 0.0819
+        },
+        {
+          "roads": [
+            2613,
+            2614
+          ],
+          "name": "弹子石新街",
+          "segments": 91,
+          "length": 471.01,
+          "minLane": 3.0995,
+          "minGap": 0.3435,
+          "overlapBefore": 1.5946
+        },
+        {
+          "roads": [
+            2615,
+            2634
+          ],
+          "name": "江南大道",
+          "segments": 11,
+          "length": 57.14,
+          "minLane": 3.0566,
+          "minGap": 0.3822,
+          "overlapBefore": 2.1185
+        },
+        {
+          "roads": [
+            2643,
+            2644
+          ],
+          "name": "南坪东路",
+          "segments": 39,
+          "length": 202.22,
+          "minLane": 3.269,
+          "minGap": 0.3513,
+          "overlapBefore": 0.9391
+        },
+        {
+          "roads": [
+            2810,
+            2811
+          ],
+          "name": "五福路",
+          "segments": 36,
+          "length": 185.33,
+          "minLane": 2.992,
+          "minGap": 0.3341,
+          "overlapBefore": 1.9421
+        },
+        {
+          "roads": [
+            2825,
+            2826
+          ],
+          "name": "泰山大道西段",
+          "segments": 84,
+          "length": 435.4,
+          "minLane": 3.1467,
+          "minGap": 0.3573,
+          "overlapBefore": 1.6013
+        },
+        {
+          "roads": [
+            2836,
+            2837
+          ],
+          "name": "石坪桥正街",
+          "segments": 170,
+          "length": 880.69,
+          "minLane": 2.798,
+          "minGap": 0.3484,
+          "overlapBefore": 4.6043
+        },
+        {
+          "roads": [
+            2849,
+            3288
+          ],
+          "name": "龙黄公路",
+          "segments": 47,
+          "length": 241.75,
+          "minLane": 2.67,
+          "minGap": 0.0886,
+          "overlapBefore": 4.0143
+        },
+        {
+          "roads": [
+            2860,
+            2861
+          ],
+          "name": "天澜大道",
+          "segments": 69,
+          "length": 357.85,
+          "minLane": 3.134,
+          "minGap": 0.3359,
+          "overlapBefore": 1.3841
+        },
+        {
+          "roads": [
+            2886,
+            2887
+          ],
+          "name": "南滨路",
+          "segments": 11,
+          "length": 57.09,
+          "minLane": 3.2043,
+          "minGap": 0.3588,
+          "overlapBefore": 1.2574
+        },
+        {
+          "roads": [
+            2888,
+            2889
+          ],
+          "name": "南滨路",
+          "segments": 150,
+          "length": 779.73,
+          "minLane": 3.0117,
+          "minGap": 0.3499,
+          "overlapBefore": 2.3911
+        },
+        {
+          "roads": [
+            2919,
+            2920
+          ],
+          "name": "民安大道",
+          "segments": 16,
+          "length": 82.91,
+          "minLane": 3.2823,
+          "minGap": 0.3571,
+          "overlapBefore": 0.8037
+        },
+        {
+          "roads": [
+            2946,
+            2947
+          ],
+          "name": "西湖路",
+          "segments": 14,
+          "length": 72.34,
+          "minLane": 3.2055,
+          "minGap": 0.3569,
+          "overlapBefore": 1.0186
+        },
+        {
+          "roads": [
+            2960,
+            2961
+          ],
+          "name": "洪湖西路",
+          "segments": 18,
+          "length": 93.18,
+          "minLane": 3.202,
+          "minGap": 0.3581,
+          "overlapBefore": 1.0015
+        },
+        {
+          "roads": [
+            2970,
+            2971
+          ],
+          "name": "辅仁路",
+          "segments": 61,
+          "length": 316.54,
+          "minLane": 3.2875,
+          "minGap": 0.3269,
+          "overlapBefore": 0.7176
+        },
+        {
+          "roads": [
+            2975,
+            2976
+          ],
+          "name": "南坪东路",
+          "segments": 54,
+          "length": 279.09,
+          "minLane": 3.078,
+          "minGap": 0.3355,
+          "overlapBefore": 1.4772
+        },
+        {
+          "roads": [
+            2989,
+            2990
+          ],
+          "name": "沙坪坝正街",
+          "segments": 83,
+          "length": 427.42,
+          "minLane": 3.029,
+          "minGap": 0.3392,
+          "overlapBefore": 1.7471
+        },
+        {
+          "roads": [
+            2996,
+            2997
+          ],
+          "name": "九滨路",
+          "segments": 30,
+          "length": 155.62,
+          "minLane": 3.294,
+          "minGap": 0.3549,
+          "overlapBefore": 0.6889
+        },
+        {
+          "roads": [
+            3052,
+            3053
+          ],
+          "name": "梧桐路",
+          "segments": 69,
+          "length": 357.65,
+          "minLane": 3.4085,
+          "minGap": 0.3542,
+          "overlapBefore": 0.2684
+        },
+        {
+          "roads": [
+            3090,
+            3091
+          ],
+          "name": "玉渔路",
+          "segments": 32,
+          "length": 164.84,
+          "minLane": 3.1205,
+          "minGap": 0.3344,
+          "overlapBefore": 1.2461
+        },
+        {
+          "roads": [
+            3141,
+            3142
+          ],
+          "name": "南湖路",
+          "segments": 119,
+          "length": 617.81,
+          "minLane": 3.158,
+          "minGap": 0.3192,
+          "overlapBefore": 1.282
+        },
+        {
+          "roads": [
+            3234,
+            3235
+          ],
+          "name": "溪景路",
+          "segments": 13,
+          "length": 67.49,
+          "minLane": 3.159,
+          "minGap": 0.3591,
+          "overlapBefore": 1.2494
+        },
+        {
+          "roads": [
+            3244,
+            3245
+          ],
+          "name": "辅仁大道",
+          "segments": 54,
+          "length": 279.6,
+          "minLane": 3.1365,
+          "minGap": 0.3293,
+          "overlapBefore": 1.5485
+        },
+        {
+          "roads": [
+            3290,
+            3291
+          ],
+          "name": "上浩新街",
+          "segments": 33,
+          "length": 166.85,
+          "minLane": 3.1735,
+          "minGap": 0.3579,
+          "overlapBefore": 1.3042
+        },
+        {
+          "roads": [
+            3337,
+            3338
+          ],
+          "name": "腾黄路",
+          "segments": 46,
+          "length": 238.84,
+          "minLane": 3.378,
+          "minGap": 0.36,
+          "overlapBefore": 0.3599
+        },
+        {
+          "roads": [
+            3348,
+            3349
+          ],
+          "name": "滨山大道",
+          "segments": 25,
+          "length": 129.53,
+          "minLane": 3.2695,
+          "minGap": 0.354,
+          "overlapBefore": 0.7307
+        }
+      ]
+    },
+    {
+      "line": "dl12",
+      "checked": 2652,
+      "pairs": 10,
+      "separated": 2559,
+      "length": 8819.74,
+      "merged": 93,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            273,
+            615
+          ],
+          "name": "新城大街",
+          "segments": 1,
+          "length": 3.47,
+          "minLane": 3.051,
+          "minGap": 0.6909,
+          "overlapBefore": 0.595
+        },
+        {
+          "roads": [
+            460,
+            463
+          ],
+          "name": "旅顺南路",
+          "segments": 6,
+          "length": 20.69,
+          "minLane": 3.4005,
+          "minGap": 0.3654,
+          "overlapBefore": 0.1324
+        },
+        {
+          "roads": [
+            464,
+            465
+          ],
+          "name": "旅顺南路",
+          "segments": 12,
+          "length": 41.39,
+          "minLane": 3.387,
+          "minGap": 0.3597,
+          "overlapBefore": 0.2092
+        },
+        {
+          "roads": [
+            468,
+            531
+          ],
+          "name": "旅顺南路",
+          "segments": 1,
+          "length": 3.47,
+          "minLane": 2.9627,
+          "minGap": 0.5933,
+          "overlapBefore": 0.7724
+        },
+        {
+          "roads": [
+            476,
+            477
+          ],
+          "name": "新城大街",
+          "segments": 332,
+          "length": 1143.28,
+          "minLane": 3.1605,
+          "minGap": 0.344,
+          "overlapBefore": 1.2365
+        },
+        {
+          "roads": [
+            531,
+            532
+          ],
+          "name": "旅顺南路",
+          "segments": 919,
+          "length": 3169.61,
+          "minLane": 2.9603,
+          "minGap": 0.3494,
+          "overlapBefore": 2.2823
+        },
+        {
+          "roads": [
+            555,
+            556
+          ],
+          "name": "黄浦路",
+          "segments": 158,
+          "length": 545.06,
+          "minLane": 3.255,
+          "minGap": 0.3523,
+          "overlapBefore": 0.6008
+        },
+        {
+          "roads": [
+            577,
+            578
+          ],
+          "name": "顺达路",
+          "segments": 496,
+          "length": 1708.68,
+          "minLane": 3.2275,
+          "minGap": 0.356,
+          "overlapBefore": 1.1262
+        },
+        {
+          "roads": [
+            615,
+            616
+          ],
+          "name": "新城大街",
+          "segments": 427,
+          "length": 1471.83,
+          "minLane": 3.026,
+          "minGap": 0.3555,
+          "overlapBefore": 2.3623
+        },
+        {
+          "roads": [
+            653,
+            654
+          ],
+          "name": "大兴路",
+          "segments": 207,
+          "length": 712.26,
+          "minLane": 2.67,
+          "minGap": 0.3464,
+          "overlapBefore": 4.5106
+        }
+      ]
+    },
+    {
+      "line": "dl13",
+      "checked": 0,
+      "pairs": 0,
+      "separated": 0,
+      "length": 0.0,
+      "merged": 0,
+      "conflicts": 0,
+      "details": []
+    },
+    {
+      "line": "dl201",
+      "checked": 812,
+      "pairs": 10,
+      "separated": 791,
+      "length": 4102.21,
+      "merged": 21,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            245,
+            1115
+          ],
+          "name": "人民路",
+          "segments": 226,
+          "length": 1174.71,
+          "minLane": 2.67,
+          "minGap": 0.2076,
+          "overlapBefore": 5.6909
+        },
+        {
+          "roads": [
+            904,
+            905
+          ],
+          "name": "疏港路",
+          "segments": 16,
+          "length": 79.69,
+          "minLane": 3.01,
+          "minGap": 0.3586,
+          "overlapBefore": 1.7107
+        },
+        {
+          "roads": [
+            1073,
+            1216
+          ],
+          "name": "鞍山路",
+          "segments": 100,
+          "length": 519.64,
+          "minLane": 3.0637,
+          "minGap": 0.3594,
+          "overlapBefore": 1.8422
+        },
+        {
+          "roads": [
+            1084,
+            1110
+          ],
+          "name": "中山路",
+          "segments": 74,
+          "length": 383.74,
+          "minLane": 3.2268,
+          "minGap": 0.3589,
+          "overlapBefore": 1.0306
+        },
+        {
+          "roads": [
+            1109,
+            1110
+          ],
+          "name": "中山路",
+          "segments": 193,
+          "length": 1000.54,
+          "minLane": 2.772,
+          "minGap": 0.3577,
+          "overlapBefore": 4.8004
+        },
+        {
+          "roads": [
+            1125,
+            1148
+          ],
+          "name": "联合路",
+          "segments": 18,
+          "length": 93.14,
+          "minLane": 3.0993,
+          "minGap": 0.3577,
+          "overlapBefore": 0.3152
+        },
+        {
+          "roads": [
+            1148,
+            1150
+          ],
+          "name": "联合路",
+          "segments": 52,
+          "length": 269.34,
+          "minLane": 2.8785,
+          "minGap": 0.325,
+          "overlapBefore": 3.5613
+        },
+        {
+          "roads": [
+            1173,
+            1333
+          ],
+          "name": "港浦路",
+          "segments": 56,
+          "length": 290.85,
+          "minLane": 2.8637,
+          "minGap": 0.3566,
+          "overlapBefore": 3.9094
+        },
+        {
+          "roads": [
+            1329,
+            1330
+          ],
+          "name": "长江东路",
+          "segments": 10,
+          "length": 51.87,
+          "minLane": 3.2635,
+          "minGap": 0.3536,
+          "overlapBefore": 0.7006
+        },
+        {
+          "roads": [
+            1344,
+            1345
+          ],
+          "name": "港汇街",
+          "segments": 46,
+          "length": 238.68,
+          "minLane": 3.2025,
+          "minGap": 0.3387,
+          "overlapBefore": 1.0448
+        }
+      ]
+    },
+    {
+      "line": "dl202",
+      "checked": 2014,
+      "pairs": 18,
+      "separated": 1953,
+      "length": 10138.32,
+      "merged": 61,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            3,
+            4
+          ],
+          "name": "数码路",
+          "segments": 23,
+          "length": 119.32,
+          "minLane": 3.3985,
+          "minGap": 0.3572,
+          "overlapBefore": 0.2828
+        },
+        {
+          "roads": [
+            5,
+            6
+          ],
+          "name": "黄浦路",
+          "segments": 593,
+          "length": 3083.27,
+          "minLane": 3.147,
+          "minGap": 0.3501,
+          "overlapBefore": 1.2574
+        },
+        {
+          "roads": [
+            7,
+            8
+          ],
+          "name": "黄浦路",
+          "segments": 221,
+          "length": 1147.03,
+          "minLane": 3.1583,
+          "minGap": 0.3555,
+          "overlapBefore": 1.1869
+        },
+        {
+          "roads": [
+            1420,
+            1421
+          ],
+          "name": "中山路",
+          "segments": 92,
+          "length": 477.5,
+          "minLane": 3.2713,
+          "minGap": 0.3561,
+          "overlapBefore": 0.5084
+        },
+        {
+          "roads": [
+            1536,
+            1537
+          ],
+          "name": "成仁街",
+          "segments": 4,
+          "length": 20.75,
+          "minLane": 3.4525,
+          "minGap": 0.3589,
+          "overlapBefore": 0.0573
+        },
+        {
+          "roads": [
+            1581,
+            1582
+          ],
+          "name": "学子街",
+          "segments": 71,
+          "length": 367.06,
+          "minLane": 3.213,
+          "minGap": 0.3536,
+          "overlapBefore": 1.0048
+        },
+        {
+          "roads": [
+            1591,
+            1855
+          ],
+          "name": "会展路",
+          "segments": 3,
+          "length": 15.51,
+          "minLane": 3.3125,
+          "minGap": 0.3589,
+          "overlapBefore": 0.0154
+        },
+        {
+          "roads": [
+            1598,
+            1599
+          ],
+          "name": "广贤路",
+          "segments": 192,
+          "length": 997.92,
+          "minLane": 3.2545,
+          "minGap": 0.3297,
+          "overlapBefore": 0.857
+        },
+        {
+          "roads": [
+            1686,
+            1688
+          ],
+          "name": "中山路",
+          "segments": 79,
+          "length": 409.25,
+          "minLane": 2.7772,
+          "minGap": 0.355,
+          "overlapBefore": 4.2471
+        },
+        {
+          "roads": [
+            1687,
+            1688
+          ],
+          "name": "中山路",
+          "segments": 260,
+          "length": 1349.3,
+          "minLane": 2.7975,
+          "minGap": 0.3512,
+          "overlapBefore": 4.1226
+        },
+        {
+          "roads": [
+            1688,
+            1692
+          ],
+          "name": "中山路",
+          "segments": 116,
+          "length": 602.46,
+          "minLane": 2.852,
+          "minGap": 0.3376,
+          "overlapBefore": 2.0641
+        },
+        {
+          "roads": [
+            1690,
+            1691
+          ],
+          "name": "中山路",
+          "segments": 56,
+          "length": 290.4,
+          "minLane": 3.148,
+          "minGap": 0.3536,
+          "overlapBefore": 1.2387
+        },
+        {
+          "roads": [
+            1697,
+            1711
+          ],
+          "name": "联合路",
+          "segments": 18,
+          "length": 93.14,
+          "minLane": 3.0993,
+          "minGap": 0.3581,
+          "overlapBefore": 0.3152
+        },
+        {
+          "roads": [
+            1711,
+            1713
+          ],
+          "name": "联合路",
+          "segments": 40,
+          "length": 207.17,
+          "minLane": 2.8785,
+          "minGap": 0.3287,
+          "overlapBefore": 3.5613
+        },
+        {
+          "roads": [
+            1755,
+            1757
+          ],
+          "name": "汇贤路",
+          "segments": 40,
+          "length": 205.74,
+          "minLane": 3.1535,
+          "minGap": 0.3575,
+          "overlapBefore": 1.2712
+        },
+        {
+          "roads": [
+            1848,
+            1849
+          ],
+          "name": "连山街",
+          "segments": 47,
+          "length": 243.54,
+          "minLane": 3.077,
+          "minGap": 0.3207,
+          "overlapBefore": 1.5281
+        },
+        {
+          "roads": [
+            1857,
+            1858
+          ],
+          "name": "中山路",
+          "segments": 77,
+          "length": 399.87,
+          "minLane": 3.189,
+          "minGap": 0.3576,
+          "overlapBefore": 1.0041
+        },
+        {
+          "roads": [
+            1877,
+            1878
+          ],
+          "name": "星海广场",
+          "segments": 21,
+          "length": 109.1,
+          "minLane": 2.9057,
+          "minGap": 0.358,
+          "overlapBefore": 2.675
+        }
+      ]
+    },
+    {
+      "line": "dl3",
+      "checked": 2289,
+      "pairs": 29,
+      "separated": 2247,
+      "length": 11629.23,
+      "merged": 42,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            31,
+            33
+          ],
+          "name": "东北快速路",
+          "segments": 45,
+          "length": 229.81,
+          "minLane": 3.2537,
+          "minGap": 0.3579,
+          "overlapBefore": 0.487
+        },
+        {
+          "roads": [
+            32,
+            35
+          ],
+          "name": "东北快速路",
+          "segments": 114,
+          "length": 589.08,
+          "minLane": 3.1162,
+          "minGap": 0.3594,
+          "overlapBefore": 1.584
+        },
+        {
+          "roads": [
+            34,
+            38
+          ],
+          "name": "东北快速路",
+          "segments": 12,
+          "length": 59.87,
+          "minLane": 3.2295,
+          "minGap": 0.358,
+          "overlapBefore": 0.5798
+        },
+        {
+          "roads": [
+            35,
+            36
+          ],
+          "name": "东北快速路",
+          "segments": 52,
+          "length": 268.91,
+          "minLane": 3.2407,
+          "minGap": 0.3592,
+          "overlapBefore": 0.5
+        },
+        {
+          "roads": [
+            389,
+            2573
+          ],
+          "name": "华北路",
+          "segments": 52,
+          "length": 268.79,
+          "minLane": 2.8641,
+          "minGap": 0.3643,
+          "overlapBefore": 4.8435
+        },
+        {
+          "roads": [
+            573,
+            574
+          ],
+          "name": "东方路",
+          "segments": 34,
+          "length": 175.02,
+          "minLane": 2.67,
+          "minGap": 0.2228,
+          "overlapBefore": 5.2815
+        },
+        {
+          "roads": [
+            586,
+            2573
+          ],
+          "name": "华北路",
+          "segments": 24,
+          "length": 123.95,
+          "minLane": 2.957,
+          "minGap": 0.3572,
+          "overlapBefore": 2.546
+        },
+        {
+          "roads": [
+            1547,
+            1548
+          ],
+          "name": "振连路",
+          "segments": 37,
+          "length": 190.04,
+          "minLane": 2.8217,
+          "minGap": 0.3416,
+          "overlapBefore": 3.485
+        },
+        {
+          "roads": [
+            1588,
+            1589
+          ],
+          "name": "大地街",
+          "segments": 191,
+          "length": 981.95,
+          "minLane": 2.99,
+          "minGap": 0.3554,
+          "overlapBefore": 2.2992
+        },
+        {
+          "roads": [
+            1589,
+            3006
+          ],
+          "name": "大地街",
+          "segments": 1,
+          "length": 5.23,
+          "minLane": 2.975,
+          "minGap": 0.3864,
+          "overlapBefore": 2.2663
+        },
+        {
+          "roads": [
+            1594,
+            1595
+          ],
+          "name": "黄海中路",
+          "segments": 163,
+          "length": 845.91,
+          "minLane": 2.8297,
+          "minGap": 0.3542,
+          "overlapBefore": 3.1525
+        },
+        {
+          "roads": [
+            2351,
+            2352
+          ],
+          "name": "辽河东路",
+          "segments": 22,
+          "length": 114.35,
+          "minLane": 3.3157,
+          "minGap": 0.3599,
+          "overlapBefore": 0.2295
+        },
+        {
+          "roads": [
+            2429,
+            2430
+          ],
+          "name": "赫山西路",
+          "segments": 70,
+          "length": 362.61,
+          "minLane": 3.204,
+          "minGap": 0.3483,
+          "overlapBefore": 1.1707
+        },
+        {
+          "roads": [
+            2528,
+            2529
+          ],
+          "name": "辽宁街",
+          "segments": 11,
+          "length": 57.14,
+          "minLane": 3.3153,
+          "minGap": 0.3595,
+          "overlapBefore": 0.329
+        },
+        {
+          "roads": [
+            2534,
+            2535
+          ],
+          "name": "辽河东路",
+          "segments": 52,
+          "length": 270.13,
+          "minLane": 3.375,
+          "minGap": 0.3501,
+          "overlapBefore": 0.2365
+        },
+        {
+          "roads": [
+            2548,
+            2549
+          ],
+          "name": "黄海东路",
+          "segments": 74,
+          "length": 373.97,
+          "minLane": 2.874,
+          "minGap": 0.3576,
+          "overlapBefore": 2.8923
+        },
+        {
+          "roads": [
+            2656,
+            2657
+          ],
+          "name": "西南路",
+          "segments": 14,
+          "length": 72.8,
+          "minLane": 3.0935,
+          "minGap": 0.3569,
+          "overlapBefore": 1.3697
+        },
+        {
+          "roads": [
+            2688,
+            2689
+          ],
+          "name": "振连路",
+          "segments": 18,
+          "length": 93.58,
+          "minLane": 3.2392,
+          "minGap": 0.3579,
+          "overlapBefore": 0.6013
+        },
+        {
+          "roads": [
+            2782,
+            2783
+          ],
+          "name": "香一街",
+          "segments": 81,
+          "length": 418.79,
+          "minLane": 3.091,
+          "minGap": 0.3322,
+          "overlapBefore": 1.5071
+        },
+        {
+          "roads": [
+            2790,
+            2791
+          ],
+          "name": "鞍山路",
+          "segments": 259,
+          "length": 1344.04,
+          "minLane": 2.7677,
+          "minGap": 0.3469,
+          "overlapBefore": 3.7942
+        },
+        {
+          "roads": [
+            2790,
+            2910
+          ],
+          "name": "鞍山路",
+          "segments": 100,
+          "length": 519.04,
+          "minLane": 3.0647,
+          "minGap": 0.3579,
+          "overlapBefore": 1.8382
+        },
+        {
+          "roads": [
+            2881,
+            2882
+          ],
+          "name": "芳辉街",
+          "segments": 102,
+          "length": 529.37,
+          "minLane": 3.0765,
+          "minGap": 0.3496,
+          "overlapBefore": 1.5408
+        },
+        {
+          "roads": [
+            2896,
+            2897
+          ],
+          "name": "黄海西路",
+          "segments": 3,
+          "length": 15.59,
+          "minLane": 3.505,
+          "minGap": 0.3609,
+          "overlapBefore": 0.0171
+        },
+        {
+          "roads": [
+            2986,
+            2987
+          ],
+          "name": "姚东路",
+          "segments": 23,
+          "length": 119.2,
+          "minLane": 2.8397,
+          "minGap": 0.3527,
+          "overlapBefore": 3.7774
+        },
+        {
+          "roads": [
+            3005,
+            3006
+          ],
+          "name": "大地街",
+          "segments": 175,
+          "length": 909.52,
+          "minLane": 2.8343,
+          "minGap": 0.359,
+          "overlapBefore": 2.8494
+        },
+        {
+          "roads": [
+            3044,
+            3045
+          ],
+          "name": "本溪街",
+          "segments": 62,
+          "length": 321.76,
+          "minLane": 2.9837,
+          "minGap": 0.3579,
+          "overlapBefore": 2.3274
+        },
+        {
+          "roads": [
+            3084,
+            3085
+          ],
+          "name": "华东路",
+          "segments": 301,
+          "length": 1563.72,
+          "minLane": 2.993,
+          "minGap": 0.3459,
+          "overlapBefore": 1.7715
+        },
+        {
+          "roads": [
+            3092,
+            3093
+          ],
+          "name": "香周路",
+          "segments": 30,
+          "length": 155.81,
+          "minLane": 2.8027,
+          "minGap": 0.3455,
+          "overlapBefore": 4.012
+        },
+        {
+          "roads": [
+            3095,
+            3096
+          ],
+          "name": "香周路",
+          "segments": 125,
+          "length": 649.25,
+          "minLane": 2.792,
+          "minGap": 0.3434,
+          "overlapBefore": 3.3845
+        }
+      ]
+    },
+    {
+      "line": "dl3b",
+      "checked": 679,
+      "pairs": 5,
+      "separated": 636,
+      "length": 3301.02,
+      "merged": 43,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            465,
+            466
+          ],
+          "name": "永安大街",
+          "segments": 12,
+          "length": 62.19,
+          "minLane": 3.256,
+          "minGap": 0.359,
+          "overlapBefore": 0.6739
+        },
+        {
+          "roads": [
+            468,
+            469
+          ],
+          "name": "铁山西路",
+          "segments": 402,
+          "length": 2089.23,
+          "minLane": 3.273,
+          "minGap": 0.3474,
+          "overlapBefore": 0.768
+        },
+        {
+          "roads": [
+            494,
+            495
+          ],
+          "name": "夏金线",
+          "segments": 44,
+          "length": 225.34,
+          "minLane": 3.0523,
+          "minGap": 0.3488,
+          "overlapBefore": 1.8523
+        },
+        {
+          "roads": [
+            565,
+            566
+          ],
+          "name": "八一路",
+          "segments": 120,
+          "length": 623.26,
+          "minLane": 3.281,
+          "minGap": 0.3448,
+          "overlapBefore": 0.5399
+        },
+        {
+          "roads": [
+            590,
+            591
+          ],
+          "name": "本溪街",
+          "segments": 58,
+          "length": 300.99,
+          "minLane": 3.004,
+          "minGap": 0.3565,
+          "overlapBefore": 2.2009
+        }
+      ]
+    },
+    {
+      "line": "qd11",
+      "checked": 189,
+      "pairs": 7,
+      "separated": 182,
+      "length": 945.35,
+      "merged": 7,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            8,
+            9
+          ],
+          "name": "滨海公路",
+          "segments": 10,
+          "length": 51.9,
+          "minLane": 3.133,
+          "minGap": 0.3968,
+          "overlapBefore": 1.2108
+        },
+        {
+          "roads": [
+            35,
+            36
+          ],
+          "name": "九水东路",
+          "segments": 12,
+          "length": 62.32,
+          "minLane": 3.2285,
+          "minGap": 0.3497,
+          "overlapBefore": 1.1067
+        },
+        {
+          "roads": [
+            37,
+            38
+          ],
+          "name": "九水东路",
+          "segments": 21,
+          "length": 108.98,
+          "minLane": 2.67,
+          "minGap": 0.1211,
+          "overlapBefore": 3.3976
+        },
+        {
+          "roads": [
+            45,
+            46
+          ],
+          "name": "株洲路",
+          "segments": 26,
+          "length": 134.98,
+          "minLane": 3.0733,
+          "minGap": 0.3519,
+          "overlapBefore": 1.9243
+        },
+        {
+          "roads": [
+            303,
+            304
+          ],
+          "name": "科大支路",
+          "segments": 17,
+          "length": 88.37,
+          "minLane": 3.4695,
+          "minGap": 0.3532,
+          "overlapBefore": 0.1494
+        },
+        {
+          "roads": [
+            1023,
+            1024
+          ],
+          "name": "滨海公路",
+          "segments": 32,
+          "length": 166.31,
+          "minLane": 3.2757,
+          "minGap": 0.3563,
+          "overlapBefore": 0.4734
+        },
+        {
+          "roads": [
+            1210,
+            1211
+          ],
+          "name": "合肥路",
+          "segments": 64,
+          "length": 332.5,
+          "minLane": 3.0235,
+          "minGap": 0.0989,
+          "overlapBefore": 2.3978
+        }
+      ]
+    },
+    {
+      "line": "qd13",
+      "checked": 1377,
+      "pairs": 10,
+      "separated": 1261,
+      "length": 6530.96,
+      "merged": 116,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            10,
+            11
+          ],
+          "name": "G204",
+          "segments": 30,
+          "length": 155.78,
+          "minLane": 3.062,
+          "minGap": 0.3594,
+          "overlapBefore": 1.5127
+        },
+        {
+          "roads": [
+            381,
+            383
+          ],
+          "name": "灵山湾路",
+          "segments": 48,
+          "length": 232.41,
+          "minLane": 3.15,
+          "minGap": 0.3484,
+          "overlapBefore": 1.4292
+        },
+        {
+          "roads": [
+            381,
+            384
+          ],
+          "name": "灵山湾路",
+          "segments": 248,
+          "length": 1284.92,
+          "minLane": 3.2295,
+          "minGap": 0.3392,
+          "overlapBefore": 1.1187
+        },
+        {
+          "roads": [
+            382,
+            383
+          ],
+          "name": "灵山湾路",
+          "segments": 215,
+          "length": 1117.18,
+          "minLane": 3.241,
+          "minGap": 0.3221,
+          "overlapBefore": 1.0402
+        },
+        {
+          "roads": [
+            402,
+            403
+          ],
+          "name": "滨海大道",
+          "segments": 33,
+          "length": 171.53,
+          "minLane": 3.033,
+          "minGap": 0.3622,
+          "overlapBefore": 1.6163
+        },
+        {
+          "roads": [
+            420,
+            421
+          ],
+          "name": "集旺路",
+          "segments": 390,
+          "length": 2026.23,
+          "minLane": 3.0227,
+          "minGap": 0.3574,
+          "overlapBefore": 1.9957
+        },
+        {
+          "roads": [
+            422,
+            423
+          ],
+          "name": "滨海大道",
+          "segments": 101,
+          "length": 525.16,
+          "minLane": 3.124,
+          "minGap": 0.3568,
+          "overlapBefore": 1.3549
+        },
+        {
+          "roads": [
+            431,
+            432
+          ],
+          "name": "大珠山南路",
+          "segments": 21,
+          "length": 109.04,
+          "minLane": 3.305,
+          "minGap": 0.3595,
+          "overlapBefore": 0.5276
+        },
+        {
+          "roads": [
+            451,
+            452
+          ],
+          "name": "两河路",
+          "segments": 163,
+          "length": 846.39,
+          "minLane": 3.451,
+          "minGap": 0.3568,
+          "overlapBefore": 0.2338
+        },
+        {
+          "roads": [
+            486,
+            487
+          ],
+          "name": "灵山湾路",
+          "segments": 12,
+          "length": 62.31,
+          "minLane": 3.163,
+          "minGap": 0.365,
+          "overlapBefore": 1.1909
+        }
+      ]
+    },
+    {
+      "line": "qd8",
+      "checked": 284,
+      "pairs": 1,
+      "separated": 284,
+      "length": 1476.05,
+      "merged": 0,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            145,
+            146
+          ],
+          "name": "G204",
+          "segments": 284,
+          "length": 1476.05,
+          "minLane": 3.036,
+          "minGap": 0.3521,
+          "overlapBefore": 1.8601
+        }
+      ]
+    },
+    {
+      "line": "sy3",
+      "checked": 103,
+      "pairs": 2,
+      "separated": 103,
+      "length": 535.47,
+      "merged": 0,
+      "conflicts": 0,
+      "details": [
+        {
+          "roads": [
+            123,
+            125
+          ],
+          "name": "沈阳绕城高速",
+          "segments": 53,
+          "length": 275.53,
+          "minLane": 3.5048,
+          "minGap": 0.3723,
+          "overlapBefore": 2.8401
+        },
+        {
+          "roads": [
+            320,
+            321
+          ],
+          "name": "中德大街",
+          "segments": 50,
+          "length": 259.94,
+          "minLane": 3.1573,
+          "minGap": 0.36,
+          "overlapBefore": 1.2638
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1472 @@
+{
+  "cq1-front.webp": {
+    "sourceSize": [
+      347,
+      366
+    ],
+    "method": "edit",
+    "outputSize": [
+      970,
+      1024
+    ],
+    "bytes": 191136,
+    "quality": 94,
+    "affine": [
+      [
+        1.0005,
+        0.00229,
+        23.8998
+      ],
+      [
+        -2e-05,
+        1.00432,
+        -5.14626
+      ]
+    ],
+    "corr": 0.807,
+    "smoothCorr": 0.9229,
+    "reverseCorr": 0.0199,
+    "edgeStrength": [
+      3.27,
+      21.19
+    ],
+    "features": {
+      "left1": {
+        "bounds": [
+          75,
+          738,
+          187,
+          839
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.914,
+        "edgeStrength": [
+          3.51,
+          34.67
+        ]
+      },
+      "right1": {
+        "bounds": [
+          783,
+          738,
+          895,
+          839
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.956,
+        "edgeStrength": [
+          2.2,
+          30.37
+        ]
+      },
+      "screen": {
+        "bounds": [
+          92,
+          121,
+          375,
+          200
+        ],
+        "shift": [
+          -1,
+          1
+        ],
+        "corr": 0.923,
+        "edgeStrength": [
+          1.55,
+          2.18
+        ]
+      },
+      "badge": {
+        "bounds": [
+          368,
+          794,
+          605,
+          850
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.999,
+        "edgeStrength": [
+          7.67,
+          12.36
+        ]
+      }
+    }
+  },
+  "cq2-front.webp": {
+    "sourceSize": [
+      305,
+      322
+    ],
+    "method": "edit",
+    "outputSize": [
+      970,
+      1024
+    ],
+    "bytes": 194186,
+    "quality": 96,
+    "affine": [
+      [
+        1.00249,
+        0.00014,
+        24.97632
+      ],
+      [
+        0.00036,
+        1.00326,
+        -2.60418
+      ]
+    ],
+    "corr": 0.9615,
+    "smoothCorr": 0.9809,
+    "reverseCorr": 0.5094,
+    "edgeStrength": [
+      6.65,
+      16.26
+    ],
+    "features": {
+      "left1": {
+        "bounds": [
+          98,
+          571,
+          210,
+          672
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.991,
+        "edgeStrength": [
+          6.03,
+          24.47
+        ]
+      },
+      "right1": {
+        "bounds": [
+          760,
+          571,
+          872,
+          672
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.995,
+        "edgeStrength": [
+          9.33,
+          29.76
+        ]
+      },
+      "screen": {
+        "bounds": [
+          179,
+          135,
+          390,
+          183
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.998,
+        "edgeStrength": [
+          5.24,
+          8.41
+        ]
+      },
+      "badge": {
+        "bounds": [
+          520,
+          609,
+          695,
+          667
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.998,
+        "edgeStrength": [
+          5.66,
+          9.82
+        ]
+      },
+      "number": {
+        "bounds": [
+          527,
+          679,
+          695,
+          720
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.998,
+        "edgeStrength": [
+          5.74,
+          9.64
+        ]
+      }
+    }
+  },
+  "cq3-front.webp": {
+    "sourceSize": [
+      296,
+      313
+    ],
+    "method": "edit",
+    "outputSize": [
+      970,
+      1024
+    ],
+    "bytes": 196794,
+    "quality": 99,
+    "affine": [
+      [
+        1.00077,
+        0.00086,
+        24.4812
+      ],
+      [
+        -0.00114,
+        1.00709,
+        -5.24184
+      ]
+    ],
+    "corr": 0.9092,
+    "smoothCorr": 0.9168,
+    "reverseCorr": 0.6354,
+    "edgeStrength": [
+      5.24,
+      12.96
+    ],
+    "features": {
+      "left1": {
+        "bounds": [
+          109,
+          728,
+          221,
+          828
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.99,
+        "edgeStrength": [
+          3.95,
+          17.07
+        ]
+      },
+      "right1": {
+        "bounds": [
+          749,
+          728,
+          861,
+          828
+        ],
+        "shift": [
+          -1,
+          0
+        ],
+        "corr": 0.995,
+        "edgeStrength": [
+          4.37,
+          17.72
+        ]
+      },
+      "left2": {
+        "bounds": [
+          50,
+          718,
+          163,
+          818
+        ],
+        "shift": [
+          -1,
+          0
+        ],
+        "corr": 0.991,
+        "edgeStrength": [
+          3.45,
+          20.5
+        ]
+      },
+      "right2": {
+        "bounds": [
+          807,
+          718,
+          920,
+          818
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.997,
+        "edgeStrength": [
+          7.02,
+          22.55
+        ]
+      },
+      "screen": {
+        "bounds": [
+          154,
+          144,
+          388,
+          201
+        ],
+        "shift": [
+          0,
+          1
+        ],
+        "corr": 0.983,
+        "edgeStrength": [
+          2.84,
+          4.25
+        ]
+      },
+      "badge": {
+        "bounds": [
+          516,
+          735,
+          694,
+          807
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.999,
+        "edgeStrength": [
+          6.24,
+          10.69
+        ]
+      },
+      "number": {
+        "bounds": [
+          523,
+          827,
+          687,
+          886
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.999,
+        "edgeStrength": [
+          5.51,
+          9.29
+        ]
+      }
+    }
+  },
+  "cq4-front.webp": {
+    "sourceSize": [
+      308,
+      325
+    ],
+    "method": "edit",
+    "outputSize": [
+      970,
+      1024
+    ],
+    "bytes": 189116,
+    "quality": 95,
+    "affine": [
+      [
+        1.00228,
+        -0.00057,
+        24.3434
+      ],
+      [
+        0.00057,
+        0.99948,
+        -1.05038
+      ]
+    ],
+    "corr": 0.9531,
+    "smoothCorr": 0.9899,
+    "reverseCorr": 0.648,
+    "edgeStrength": [
+      6.09,
+      16.96
+    ],
+    "features": {
+      "left1": {
+        "bounds": [
+          72,
+          601,
+          184,
+          701
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.983,
+        "edgeStrength": [
+          5.06,
+          18.29
+        ]
+      },
+      "right1": {
+        "bounds": [
+          786,
+          601,
+          898,
+          701
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.991,
+        "edgeStrength": [
+          7.87,
+          17.05
+        ]
+      },
+      "left2": {
+        "bounds": [
+          135,
+          892,
+          247,
+          992
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.981,
+        "edgeStrength": [
+          3.79,
+          14.6
+        ]
+      },
+      "right2": {
+        "bounds": [
+          723,
+          892,
+          835,
+          992
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.985,
+        "edgeStrength": [
+          5.81,
+          17.01
+        ]
+      },
+      "screen": {
+        "bounds": [
+          364,
+          155,
+          606,
+          196
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.996,
+        "edgeStrength": [
+          2.42,
+          3.84
+        ]
+      },
+      "badge": {
+        "bounds": [
+          420,
+          739,
+          547,
+          838
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.982,
+        "edgeStrength": [
+          4.15,
+          6.43
+        ]
+      },
+      "number": {
+        "bounds": [
+          383,
+          623,
+          577,
+          671
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.996,
+        "edgeStrength": [
+          7.16,
+          11.99
+        ]
+      }
+    }
+  },
+  "cq5-front.webp": {
+    "sourceSize": [
+      330,
+      349
+    ],
+    "method": "edit",
+    "outputSize": [
+      970,
+      1024
+    ],
+    "bytes": 185724,
+    "quality": 94,
+    "affine": [
+      [
+        0.9978,
+        0.00032,
+        26.06404
+      ],
+      [
+        0.00041,
+        0.99893,
+        -0.6877
+      ]
+    ],
+    "corr": 0.9562,
+    "smoothCorr": 0.9751,
+    "reverseCorr": 0.5831,
+    "edgeStrength": [
+      6.64,
+      13.44
+    ],
+    "features": {
+      "left1": {
+        "bounds": [
+          89,
+          610,
+          202,
+          711
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.994,
+        "edgeStrength": [
+          8.51,
+          17.27
+        ]
+      },
+      "right1": {
+        "bounds": [
+          768,
+          610,
+          881,
+          711
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.996,
+        "edgeStrength": [
+          7.89,
+          13.81
+        ]
+      },
+      "left2": {
+        "bounds": [
+          148,
+          902,
+          261,
+          1002
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.974,
+        "edgeStrength": [
+          4.13,
+          9.52
+        ]
+      },
+      "right2": {
+        "bounds": [
+          709,
+          902,
+          822,
+          1002
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.979,
+        "edgeStrength": [
+          4.32,
+          11.92
+        ]
+      },
+      "screen": {
+        "bounds": [
+          369,
+          159,
+          613,
+          191
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.972,
+        "edgeStrength": [
+          6.91,
+          11.59
+        ]
+      },
+      "badge": {
+        "bounds": [
+          392,
+          774,
+          575,
+          826
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.999,
+        "edgeStrength": [
+          7.99,
+          14.46
+        ]
+      },
+      "number": {
+        "bounds": [
+          383,
+          635,
+          581,
+          684
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.998,
+        "edgeStrength": [
+          10.73,
+          18.21
+        ]
+      }
+    }
+  },
+  "cq6-front.webp": {
+    "sourceSize": [
+      355,
+      375
+    ],
+    "method": "edit",
+    "outputSize": [
+      970,
+      1024
+    ],
+    "bytes": 184194,
+    "quality": 97,
+    "affine": [
+      [
+        1.00048,
+        -0.00056,
+        26.77915
+      ],
+      [
+        0.00035,
+        1.00062,
+        -0.47678
+      ]
+    ],
+    "corr": 0.9158,
+    "smoothCorr": 0.9526,
+    "reverseCorr": 0.4897,
+    "edgeStrength": [
+      5.26,
+      15.42
+    ],
+    "features": {
+      "left1": {
+        "bounds": [
+          70,
+          667,
+          182,
+          767
+        ],
+        "shift": [
+          -1,
+          0
+        ],
+        "corr": 0.914,
+        "edgeStrength": [
+          2.55,
+          14.67
+        ]
+      },
+      "right1": {
+        "bounds": [
+          788,
+          667,
+          900,
+          767
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.894,
+        "edgeStrength": [
+          1.86,
+          16.4
+        ]
+      },
+      "screen": {
+        "bounds": [
+          107,
+          123,
+          558,
+          194
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.993,
+        "edgeStrength": [
+          4.15,
+          7.1
+        ]
+      },
+      "badge": {
+        "bounds": [
+          372,
+          688,
+          601,
+          745
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.997,
+        "edgeStrength": [
+          4.54,
+          7.27
+        ]
+      },
+      "number": {
+        "bounds": [
+          372,
+          745,
+          596,
+          799
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.994,
+        "edgeStrength": [
+          4.36,
+          6.78
+        ]
+      }
+    }
+  },
+  "cq10-front.webp": {
+    "sourceSize": [
+      970,
+      1024
+    ],
+    "method": "photo",
+    "outputSize": [
+      970,
+      1024
+    ],
+    "bytes": 167222,
+    "corr": 1.0,
+    "smoothCorr": 1.0,
+    "reverseCorr": 0.621,
+    "edgeStrength": [
+      13.81,
+      13.81
+    ],
+    "features": {
+      "left1": {
+        "bounds": [
+          38,
+          622,
+          248,
+          683
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 1.0,
+        "edgeStrength": [
+          16.17,
+          16.17
+        ]
+      },
+      "right1": {
+        "bounds": [
+          722,
+          622,
+          932,
+          683
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 1.0,
+        "edgeStrength": [
+          15.8,
+          15.8
+        ]
+      },
+      "left2": {
+        "bounds": [
+          177,
+          921,
+          230,
+          966
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 1.0,
+        "edgeStrength": [
+          26.1,
+          26.1
+        ]
+      },
+      "right2": {
+        "bounds": [
+          740,
+          921,
+          793,
+          966
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 1.0,
+        "edgeStrength": [
+          19.78,
+          19.78
+        ]
+      },
+      "screen": {
+        "bounds": [
+          367,
+          156,
+          602,
+          201
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 1.0,
+        "edgeStrength": [
+          10.21,
+          10.21
+        ]
+      },
+      "badge": {
+        "bounds": [
+          390,
+          759,
+          582,
+          814
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 1.0,
+        "edgeStrength": [
+          24.49,
+          24.49
+        ]
+      },
+      "number": {
+        "bounds": [
+          391,
+          565,
+          592,
+          692
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 1.0,
+        "edgeStrength": [
+          23.64,
+          23.64
+        ]
+      }
+    }
+  },
+  "cq15-front.webp": {
+    "sourceSize": [
+      565,
+      597
+    ],
+    "method": "edit",
+    "outputSize": [
+      970,
+      1024
+    ],
+    "bytes": 192332,
+    "quality": 95,
+    "affine": [
+      [
+        1.00025,
+        3e-05,
+        26.73169
+      ],
+      [
+        -3e-05,
+        1.00114,
+        -0.46193
+      ]
+    ],
+    "corr": 0.9647,
+    "smoothCorr": 0.9793,
+    "reverseCorr": 0.1771,
+    "edgeStrength": [
+      7.71,
+      15.04
+    ],
+    "features": {
+      "left1": {
+        "bounds": [
+          186,
+          555,
+          378,
+          636
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.976,
+        "edgeStrength": [
+          8.09,
+          16.99
+        ]
+      },
+      "right1": {
+        "bounds": [
+          592,
+          555,
+          784,
+          636
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.993,
+        "edgeStrength": [
+          11.17,
+          18.92
+        ]
+      },
+      "redLight": {
+        "bounds": [
+          258,
+          636,
+          717,
+          649
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.982,
+        "edgeStrength": [
+          7.24,
+          12.52
+        ]
+      },
+      "screen": {
+        "bounds": [
+          275,
+          40,
+          698,
+          103
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.994,
+        "edgeStrength": [
+          8.33,
+          13.7
+        ]
+      },
+      "badge": {
+        "bounds": [
+          420,
+          529,
+          550,
+          616
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.996,
+        "edgeStrength": [
+          10.31,
+          18.47
+        ]
+      },
+      "number": {
+        "bounds": [
+          384,
+          657,
+          588,
+          701
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.998,
+        "edgeStrength": [
+          11.64,
+          22.0
+        ]
+      }
+    }
+  },
+  "cq18-front.webp": {
+    "sourceSize": [
+      412,
+      435
+    ],
+    "method": "edit",
+    "outputSize": [
+      970,
+      1024
+    ],
+    "bytes": 190028,
+    "quality": 93,
+    "affine": [
+      [
+        1.00112,
+        0.001,
+        25.34967
+      ],
+      [
+        0.00148,
+        1.00075,
+        -1.54933
+      ]
+    ],
+    "corr": 0.9624,
+    "smoothCorr": 0.9796,
+    "reverseCorr": 0.6808,
+    "edgeStrength": [
+      8.43,
+      14.82
+    ],
+    "features": {
+      "left1": {
+        "bounds": [
+          296,
+          633,
+          391,
+          664
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.994,
+        "edgeStrength": [
+          9.43,
+          19.18
+        ]
+      },
+      "right1": {
+        "bounds": [
+          589,
+          630,
+          684,
+          660
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.993,
+        "edgeStrength": [
+          9.36,
+          20.01
+        ]
+      },
+      "screen": {
+        "bounds": [
+          386,
+          143,
+          598,
+          186
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.991,
+        "edgeStrength": [
+          4.04,
+          7.14
+        ]
+      },
+      "badge": {
+        "bounds": [
+          415,
+          710,
+          562,
+          801
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.999,
+        "edgeStrength": [
+          8.17,
+          14.79
+        ]
+      },
+      "number": {
+        "bounds": [
+          417,
+          674,
+          555,
+          712
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.996,
+        "edgeStrength": [
+          11.59,
+          18.9
+        ]
+      }
+    }
+  },
+  "cqloop-front.webp": {
+    "sourceSize": [
+      970,
+      1024
+    ],
+    "method": "photo",
+    "outputSize": [
+      970,
+      1024
+    ],
+    "bytes": 169326,
+    "corr": 1.0,
+    "smoothCorr": 1.0,
+    "reverseCorr": 0.6457,
+    "edgeStrength": [
+      12.44,
+      12.44
+    ],
+    "features": {
+      "left1": {
+        "bounds": [
+          31,
+          618,
+          231,
+          683
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 1.0,
+        "edgeStrength": [
+          16.05,
+          16.05
+        ]
+      },
+      "right1": {
+        "bounds": [
+          739,
+          618,
+          939,
+          683
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 1.0,
+        "edgeStrength": [
+          19.05,
+          19.05
+        ]
+      },
+      "left2": {
+        "bounds": [
+          175,
+          923,
+          226,
+          968
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 1.0,
+        "edgeStrength": [
+          9.17,
+          9.17
+        ]
+      },
+      "right2": {
+        "bounds": [
+          744,
+          923,
+          795,
+          968
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 1.0,
+        "edgeStrength": [
+          12.24,
+          12.24
+        ]
+      },
+      "screen": {
+        "bounds": [
+          364,
+          147,
+          607,
+          194
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 1.0,
+        "edgeStrength": [
+          13.7,
+          13.7
+        ]
+      },
+      "badge": {
+        "bounds": [
+          389,
+          764,
+          581,
+          818
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 1.0,
+        "edgeStrength": [
+          25.38,
+          25.38
+        ]
+      },
+      "number": {
+        "bounds": [
+          390,
+          622,
+          580,
+          672
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 1.0,
+        "edgeStrength": [
+          26.09,
+          26.09
+        ]
+      }
+    }
+  },
+  "cqjt-front.webp": {
+    "sourceSize": [
+      417,
+      440
+    ],
+    "method": "edit",
+    "outputSize": [
+      970,
+      1024
+    ],
+    "bytes": 198972,
+    "quality": 95,
+    "affine": [
+      [
+        1.00055,
+        -0.00036,
+        26.13519
+      ],
+      [
+        3e-05,
+        0.99868,
+        0.78958
+      ]
+    ],
+    "corr": 0.9603,
+    "smoothCorr": 0.9809,
+    "reverseCorr": 0.5335,
+    "edgeStrength": [
+      8.39,
+      16.3
+    ],
+    "features": {
+      "left1": {
+        "bounds": [
+          251,
+          798,
+          366,
+          863
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.941,
+        "edgeStrength": [
+          11.73,
+          26.12
+        ]
+      },
+      "right1": {
+        "bounds": [
+          612,
+          798,
+          743,
+          865
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.964,
+        "edgeStrength": [
+          9.75,
+          25.42
+        ]
+      },
+      "redLight": {
+        "bounds": [
+          376,
+          845,
+          583,
+          863
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.974,
+        "edgeStrength": [
+          3.6,
+          10.79
+        ]
+      },
+      "screen": {
+        "bounds": [
+          223,
+          108,
+          737,
+          205
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.996,
+        "edgeStrength": [
+          7.89,
+          11.89
+        ]
+      },
+      "badge": {
+        "bounds": [
+          459,
+          707,
+          518,
+          767
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.996,
+        "edgeStrength": [
+          11.57,
+          19.25
+        ]
+      },
+      "number": {
+        "bounds": [
+          373,
+          876,
+          598,
+          935
+        ],
+        "shift": [
+          0,
+          0
+        ],
+        "corr": 0.999,
+        "edgeStrength": [
+          8.69,
+          16.26
+        ]
+      }
+    }
+  }
+}

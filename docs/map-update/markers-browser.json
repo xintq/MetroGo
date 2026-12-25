@@ -1,0 +1,423 @@
+{
+  "build": "/assets/index-Dz5fdt6v.js",
+  "rows": [
+    {
+      "id": "dl3",
+      "meter": 11987.1,
+      "samples": [
+        {
+          "from": 11,
+          "to": 0,
+          "skips": 0,
+          "position": 36674.5,
+          "structure": "elevated",
+          "frames": 8
+        },
+        {
+          "from": 7,
+          "to": 3,
+          "skips": 3,
+          "position": 15474.5,
+          "structure": "elevated",
+          "frames": 8
+        }
+      ]
+    },
+    {
+      "id": "dl3",
+      "meter": 5417.1,
+      "samples": [
+        {
+          "from": 11,
+          "to": 0,
+          "skips": 0,
+          "position": 43244.5,
+          "structure": "ground",
+          "frames": 8
+        },
+        {
+          "from": 5,
+          "to": 1,
+          "skips": 3,
+          "position": 15664.5,
+          "structure": "ground",
+          "frames": 8
+        }
+      ]
+    },
+    {
+      "id": "dl3",
+      "meter": 5659.1,
+      "samples": [
+        {
+          "from": 11,
+          "to": 0,
+          "skips": 0,
+          "position": 43002.5,
+          "structure": "elevated",
+          "frames": 7
+        },
+        {
+          "from": 5,
+          "to": 1,
+          "skips": 3,
+          "position": 15422.5,
+          "structure": "elevated",
+          "frames": 8
+        }
+      ]
+    },
+    {
+      "id": "dl3",
+      "meter": 3484.1,
+      "samples": [
+        {
+          "from": 11,
+          "to": 0,
+          "skips": 0,
+          "position": 45177.5,
+          "structure": "elevated",
+          "frames": 8
+        },
+        {
+          "from": 5,
+          "to": 1,
+          "skips": 3,
+          "position": 17597.5,
+          "structure": "elevated",
+          "frames": 6
+        }
+      ]
+    },
+    {
+      "id": "dl13",
+      "meter": 10714.1,
+      "samples": [
+        {
+          "from": 11,
+          "to": 0,
+          "skips": 0,
+          "position": 32427.5,
+          "structure": "elevated",
+          "frames": 22
+        },
+        {
+          "from": 7,
+          "to": 4,
+          "skips": 2,
+          "position": 10057.5,
+          "structure": "elevated",
+          "frames": 17
+        }
+      ]
+    },
+    {
+      "id": "dl13",
+      "meter": 12099.6,
+      "samples": [
+        {
+          "from": 11,
+          "to": 0,
+          "skips": 0,
+          "position": 31042,
+          "structure": "elevated",
+          "frames": 8
+        },
+        {
+          "from": 7,
+          "to": 4,
+          "skips": 2,
+          "position": 8672,
+          "structure": "elevated",
+          "frames": 8
+        }
+      ]
+    },
+    {
+      "id": "qd11",
+      "meter": 4828.6,
+      "samples": [
+        {
+          "from": 20,
+          "to": 0,
+          "skips": 0,
+          "position": 49504,
+          "structure": "ground",
+          "frames": 6
+        },
+        {
+          "from": 9,
+          "to": 3,
+          "skips": 5,
+          "position": 13543,
+          "structure": "ground",
+          "frames": 11
+        }
+      ]
+    },
+    {
+      "id": "cq18",
+      "meter": 3580.4,
+      "samples": [
+        {
+          "from": 18,
+          "to": 0,
+          "skips": 0,
+          "position": 24487,
+          "structure": "elevated",
+          "frames": 8
+        },
+        {
+          "from": 12,
+          "to": 1,
+          "skips": 10,
+          "position": 15805,
+          "structure": "elevated",
+          "frames": 10
+        }
+      ]
+    },
+    {
+      "id": "cqgb",
+      "meter": 2951.9,
+      "samples": [
+        {
+          "from": 12,
+          "to": 0,
+          "skips": 0,
+          "position": 22789.5,
+          "structure": "elevated",
+          "frames": 10
+        },
+        {
+          "from": 9,
+          "to": 2,
+          "skips": 6,
+          "position": 14230.5,
+          "structure": "elevated",
+          "frames": 15
+        }
+      ]
+    },
+    {
+      "id": "cqjt",
+      "meter": 2143.9,
+      "samples": [
+        {
+          "from": 6,
+          "to": 0,
+          "skips": 0,
+          "position": 24131.5,
+          "structure": "tunnel",
+          "frames": 9
+        },
+        {
+          "from": 4,
+          "to": 1,
+          "skips": 2,
+          "position": 15771.5,
+          "structure": "tunnel",
+          "frames": 9
+        }
+      ]
+    },
+    {
+      "id": "cqbt",
+      "meter": 14369.1,
+      "samples": [
+        {
+          "from": 7,
+          "to": 0,
+          "skips": 0,
+          "position": 22205.5,
+          "structure": "ground",
+          "frames": 10
+        },
+        {
+          "from": 5,
+          "to": 3,
+          "skips": 1,
+          "position": 15036.5,
+          "structure": "ground",
+          "frames": 7
+        }
+      ]
+    },
+    {
+      "id": "cqbt",
+      "meter": 15381.6,
+      "samples": [
+        {
+          "from": 7,
+          "to": 0,
+          "skips": 0,
+          "position": 21193,
+          "structure": "ground",
+          "frames": 8
+        },
+        {
+          "from": 5,
+          "to": 3,
+          "skips": 1,
+          "position": 14024,
+          "structure": "ground",
+          "frames": 11
+        }
+      ]
+    },
+    {
+      "id": "cqbt",
+      "meter": 15457.1,
+      "samples": [
+        {
+          "from": 7,
+          "to": 0,
+          "skips": 0,
+          "position": 21117.5,
+          "structure": "elevated",
+          "frames": 7
+        },
+        {
+          "from": 5,
+          "to": 3,
+          "skips": 1,
+          "position": 13948.5,
+          "structure": "elevated",
+          "frames": 8
+        }
+      ]
+    },
+    {
+      "id": "cqbt",
+      "meter": 10906.1,
+      "samples": [
+        {
+          "from": 7,
+          "to": 0,
+          "skips": 0,
+          "position": 25668.5,
+          "structure": "elevated",
+          "frames": 9
+        },
+        {
+          "from": 4,
+          "to": 2,
+          "skips": 1,
+          "position": 13063.5,
+          "structure": "elevated",
+          "frames": 8
+        }
+      ]
+    },
+    {
+      "id": "cqbt",
+      "meter": 11080.1,
+      "samples": [
+        {
+          "from": 7,
+          "to": 0,
+          "skips": 0,
+          "position": 25494.5,
+          "structure": "ground",
+          "frames": 14
+        },
+        {
+          "from": 4,
+          "to": 2,
+          "skips": 1,
+          "position": 12889.5,
+          "structure": "ground",
+          "frames": 7
+        }
+      ]
+    },
+    {
+      "id": "cqbt",
+      "meter": 12055.1,
+      "samples": [
+        {
+          "from": 7,
+          "to": 0,
+          "skips": 0,
+          "position": 24519.5,
+          "structure": "ground",
+          "frames": 9
+        },
+        {
+          "from": 4,
+          "to": 2,
+          "skips": 1,
+          "position": 11914.5,
+          "structure": "ground",
+          "frames": 8
+        }
+      ]
+    },
+    {
+      "id": "cqbt",
+      "meter": 2294.1,
+      "samples": [
+        {
+          "from": 7,
+          "to": 0,
+          "skips": 0,
+          "position": 34280.5,
+          "structure": "tunnel",
+          "frames": 14
+        },
+        {
+          "from": 3,
+          "to": 1,
+          "skips": 1,
+          "position": 11011.5,
+          "structure": "tunnel",
+          "frames": 13
+        }
+      ]
+    },
+    {
+      "id": "cqbt",
+      "meter": 4895.1,
+      "samples": [
+        {
+          "from": 7,
+          "to": 0,
+          "skips": 0,
+          "position": 31679.5,
+          "structure": "ground",
+          "frames": 8
+        },
+        {
+          "from": 3,
+          "to": 1,
+          "skips": 1,
+          "position": 8410.5,
+          "structure": "ground",
+          "frames": 12
+        }
+      ]
+    },
+    {
+      "id": "cqbt",
+      "meter": 5141.6,
+      "samples": [
+        {
+          "from": 7,
+          "to": 0,
+          "skips": 0,
+          "position": 31433,
+          "structure": "ground",
+          "frames": 17
+        },
+        {
+          "from": 3,
+          "to": 1,
+          "skips": 1,
+          "position": 8164,
+          "structure": "ground",
+          "frames": 16
+        }
+      ]
+    }
+  ]
+}

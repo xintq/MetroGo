@@ -1,0 +1,1665 @@
+{
+  "build": "/assets/index-sIh6K8eZ.js",
+  "date": "2026-12-21",
+  "url": "http://127.0.0.1:5188/",
+  "release": [
+    "游戏和录音室引用 18 个构建文件， 82 条音轨和 15 段视频的分段读取通过",
+    "通过网页地址逐个核对 1087 个行车、站区及绿化图层",
+    "已核对 8568 个资源， 6092891542 字节， SHA-256 全部一致"
+  ],
+  "tests": {
+    "bun": 195,
+    "offline": 114
+  },
+  "coverage": "26 幅驾驶地图，226 个露天站区。重庆 3、10 号线调整桥墩、低侧台地和植被避让后另做两档及远景复验。下列四个方向为最后发布的网页实际试驾。",
+  "runs": [
+    {
+      "service": "cq3/18/19/front/high",
+      "frames": 615,
+      "walls": 0,
+      "footings": 2534,
+      "terrain": 2900,
+      "streets": 4492,
+      "outdoorFrames": 615,
+      "nearChecks": 2404,
+      "buildingBlocks": 12,
+      "footingChecks": 14445,
+      "footingErrors": 0,
+      "bridgeChecks": 7698,
+      "incompleteBridges": 0,
+      "duplicates": 0,
+      "distantBlocks": 2,
+      "distantFootings": 2369,
+      "backdropErrors": 0,
+      "slopeFaces": 119835,
+      "slopeErrors": 0,
+      "missing": 0,
+      "webgl": 0
+    },
+    {
+      "service": "cq10/5/6/front/high",
+      "frames": 594,
+      "walls": 0,
+      "footings": 1460,
+      "terrain": 1666,
+      "streets": 3320,
+      "outdoorFrames": 366,
+      "nearChecks": 1221,
+      "buildingBlocks": 9,
+      "footingChecks": 15920,
+      "footingErrors": 0,
+      "bridgeChecks": 2194,
+      "incompleteBridges": 0,
+      "duplicates": 0,
+      "distantBlocks": 1,
+      "distantFootings": 4183,
+      "backdropErrors": 0,
+      "slopeFaces": 128723,
+      "slopeErrors": 0,
+      "missing": 0,
+      "webgl": 0
+    },
+    {
+      "service": "cq10/6/5/outside/low",
+      "frames": 620,
+      "walls": 0,
+      "footings": 648,
+      "terrain": 648,
+      "streets": 1301,
+      "outdoorFrames": 163,
+      "nearChecks": 356,
+      "buildingBlocks": 6,
+      "footingChecks": 11432,
+      "footingErrors": 0,
+      "bridgeChecks": 652,
+      "incompleteBridges": 0,
+      "duplicates": 0,
+      "distantBlocks": 0,
+      "distantFootings": 0,
+      "backdropErrors": 0,
+      "slopeFaces": 85619,
+      "slopeErrors": 0,
+      "missing": 0,
+      "webgl": 0
+    },
+    {
+      "service": "cq3/19/18/outside/low",
+      "frames": 617,
+      "walls": 0,
+      "footings": 2170,
+      "terrain": 2450,
+      "streets": 4213,
+      "outdoorFrames": 617,
+      "nearChecks": 1960,
+      "buildingBlocks": 6,
+      "footingChecks": 10498,
+      "footingErrors": 0,
+      "bridgeChecks": 6694,
+      "incompleteBridges": 0,
+      "duplicates": 0,
+      "distantBlocks": 2,
+      "distantFootings": 2369,
+      "backdropErrors": 0,
+      "slopeFaces": 94872,
+      "slopeErrors": 0,
+      "missing": 0,
+      "webgl": 0
+    }
+  ],
+  "previousBuild": {
+    "build": "/assets/index-WyOGMcv1.js",
+    "note": "发布前的抽查和回放。全站浏览器重跑按要求提前结束。",
+    "segments": [
+      "dl3 22 个站间方向 24 段露天轨道 78 次抽查，累计 78",
+      "dl3b 12 个站间方向 12 段露天轨道 24 次抽查，累计 102",
+      "dl12 14 个站间方向 22 段露天轨道 60 次抽查，累计 162",
+      "dl13 22 个站间方向 24 段露天轨道 70 次抽查，累计 232",
+      "dl201 32 个站间方向 32 段露天轨道 32 次抽查，累计 264",
+      "dl202 36 个站间方向 36 段露天轨道 38 次抽查，累计 302",
+      "sy3 18 个站间方向 18 段露天轨道 32 次抽查，累计 334",
+      "qd8 4 个站间方向 4 段露天轨道 12 次抽查，累计 346",
+      "qd11 34 个站间方向 40 段露天轨道 80 次抽查，累计 426"
+    ],
+    "directions": [
+      {
+        "service": "dl3/9/10/front/high",
+        "frames": 1132,
+        "walls": 0,
+        "footings": 5615,
+        "terrain": 7589,
+        "streets": 9032,
+        "outdoorFrames": 1132,
+        "nearChecks": 3912,
+        "buildingBlocks": 20,
+        "footingChecks": 1931,
+        "footingErrors": 0,
+        "bridgeChecks": 11312,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 7,
+        "distantFootings": 790,
+        "backdropErrors": 0,
+        "slopeFaces": 2816,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "dl3/10/9/outside/low",
+        "frames": 1140,
+        "walls": 0,
+        "footings": 4591,
+        "terrain": 5918,
+        "streets": 7358,
+        "outdoorFrames": 1140,
+        "nearChecks": 3524,
+        "buildingBlocks": 14,
+        "footingChecks": 1786,
+        "footingErrors": 0,
+        "bridgeChecks": 8139,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 7,
+        "distantFootings": 786,
+        "backdropErrors": 0,
+        "slopeFaces": 2136,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "dl3b/2/3/front/high",
+        "frames": 940,
+        "walls": 0,
+        "footings": 4564,
+        "terrain": 4920,
+        "streets": 7128,
+        "outdoorFrames": 940,
+        "nearChecks": 3079,
+        "buildingBlocks": 17,
+        "footingChecks": 7841,
+        "footingErrors": 0,
+        "bridgeChecks": 1540,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 1,
+        "distantFootings": 1164,
+        "backdropErrors": 0,
+        "slopeFaces": 4736,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "dl3b/3/2/outside/low",
+        "frames": 943,
+        "walls": 0,
+        "footings": 4525,
+        "terrain": 4130,
+        "streets": 6339,
+        "outdoorFrames": 943,
+        "nearChecks": 3242,
+        "buildingBlocks": 13,
+        "footingChecks": 6928,
+        "footingErrors": 0,
+        "bridgeChecks": 1116,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 1,
+        "distantFootings": 1164,
+        "backdropErrors": 0,
+        "slopeFaces": 4432,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "dl12/4/5/front/high",
+        "frames": 2709,
+        "walls": 0,
+        "footings": 12303,
+        "terrain": 14790,
+        "streets": 17785,
+        "outdoorFrames": 2709,
+        "nearChecks": 8805,
+        "buildingBlocks": 35,
+        "footingChecks": 6306,
+        "footingErrors": 0,
+        "bridgeChecks": 3203,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 3,
+        "distantFootings": 531,
+        "backdropErrors": 0,
+        "slopeFaces": 11280,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "dl12/5/4/outside/low",
+        "frames": 2724,
+        "walls": 0,
+        "footings": 10877,
+        "terrain": 12594,
+        "streets": 14575,
+        "outdoorFrames": 2724,
+        "nearChecks": 8858,
+        "buildingBlocks": 33,
+        "footingChecks": 6296,
+        "footingErrors": 0,
+        "bridgeChecks": 2402,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 3,
+        "distantFootings": 531,
+        "backdropErrors": 0,
+        "slopeFaces": 10848,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "dl13/10/11/front/high",
+        "frames": 1130,
+        "walls": 0,
+        "footings": 4568,
+        "terrain": 6026,
+        "streets": 7260,
+        "outdoorFrames": 1110,
+        "nearChecks": 3914,
+        "buildingBlocks": 18,
+        "footingChecks": 1834,
+        "footingErrors": 0,
+        "bridgeChecks": 7714,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 4,
+        "distantFootings": 381,
+        "backdropErrors": 0,
+        "slopeFaces": 4712,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "dl13/11/10/outside/low",
+        "frames": 1149,
+        "walls": 0,
+        "footings": 4873,
+        "terrain": 6019,
+        "streets": 5744,
+        "outdoorFrames": 1130,
+        "nearChecks": 3998,
+        "buildingBlocks": 14,
+        "footingChecks": 1834,
+        "footingErrors": 0,
+        "bridgeChecks": 5627,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 5,
+        "distantFootings": 478,
+        "backdropErrors": 0,
+        "slopeFaces": 8464,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "dl201/2/3/front/high",
+        "frames": 537,
+        "walls": 0,
+        "footings": 2485,
+        "terrain": 3056,
+        "streets": 14295,
+        "outdoorFrames": 537,
+        "nearChecks": 1809,
+        "buildingBlocks": 12,
+        "footingChecks": 10250,
+        "footingErrors": 0,
+        "bridgeChecks": 5370,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 0,
+        "distantFootings": 0,
+        "backdropErrors": 0,
+        "slopeFaces": 21280,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "dl201/3/2/outside/low",
+        "frames": 531,
+        "walls": 0,
+        "footings": 2064,
+        "terrain": 2130,
+        "streets": 8939,
+        "outdoorFrames": 531,
+        "nearChecks": 2067,
+        "buildingBlocks": 6,
+        "footingChecks": 8440,
+        "footingErrors": 0,
+        "bridgeChecks": 4248,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 1,
+        "distantFootings": 0,
+        "backdropErrors": 0,
+        "slopeFaces": 18336,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "dl202/11/12/front/high",
+        "frames": 960,
+        "walls": 506,
+        "footings": 4567,
+        "terrain": 5262,
+        "streets": 19071,
+        "outdoorFrames": 960,
+        "nearChecks": 3316,
+        "buildingBlocks": 15,
+        "footingChecks": 8369,
+        "footingErrors": 0,
+        "bridgeChecks": 1920,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 0,
+        "distantFootings": 0,
+        "backdropErrors": 0,
+        "slopeFaces": 72550,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "dl202/12/11/outside/low",
+        "frames": 955,
+        "walls": 798,
+        "footings": 3909,
+        "terrain": 3954,
+        "streets": 12402,
+        "outdoorFrames": 955,
+        "nearChecks": 3303,
+        "buildingBlocks": 8,
+        "footingChecks": 7227,
+        "footingErrors": 0,
+        "bridgeChecks": 1910,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 0,
+        "distantFootings": 0,
+        "backdropErrors": 0,
+        "slopeFaces": 60527,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "sy3/6/7/front/high",
+        "frames": 834,
+        "walls": 0,
+        "footings": 3972,
+        "terrain": 4883,
+        "streets": 7240,
+        "outdoorFrames": 834,
+        "nearChecks": 2842,
+        "buildingBlocks": 16,
+        "footingChecks": 4018,
+        "footingErrors": 0,
+        "bridgeChecks": 2484,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 3,
+        "distantFootings": 1753,
+        "backdropErrors": 0,
+        "slopeFaces": 6580,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "sy3/7/6/outside/low",
+        "frames": 834,
+        "walls": 0,
+        "footings": 3512,
+        "terrain": 3688,
+        "streets": 5754,
+        "outdoorFrames": 834,
+        "nearChecks": 2824,
+        "buildingBlocks": 10,
+        "footingChecks": 2067,
+        "footingErrors": 0,
+        "bridgeChecks": 1696,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 2,
+        "distantFootings": 841,
+        "backdropErrors": 0,
+        "slopeFaces": 336,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "qd8/2/3/front/high",
+        "frames": 2462,
+        "walls": 0,
+        "footings": 6668,
+        "terrain": 9651,
+        "streets": 10261,
+        "outdoorFrames": 1554,
+        "nearChecks": 5147,
+        "buildingBlocks": 26,
+        "footingChecks": 3333,
+        "footingErrors": 0,
+        "bridgeChecks": 39452,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 17,
+        "distantFootings": 3243,
+        "backdropErrors": 0,
+        "slopeFaces": 17065,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "qd8/3/2/outside/low",
+        "frames": 2473,
+        "walls": 0,
+        "footings": 7466,
+        "terrain": 9790,
+        "streets": 9735,
+        "outdoorFrames": 1740,
+        "nearChecks": 5913,
+        "buildingBlocks": 22,
+        "footingChecks": 3201,
+        "footingErrors": 0,
+        "bridgeChecks": 35323,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 19,
+        "distantFootings": 3249,
+        "backdropErrors": 0,
+        "slopeFaces": 17065,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "qd11/8/9/front/high",
+        "frames": 1224,
+        "walls": 0,
+        "footings": 4784,
+        "terrain": 6546,
+        "streets": 6919,
+        "outdoorFrames": 1109,
+        "nearChecks": 3930,
+        "buildingBlocks": 22,
+        "footingChecks": 4710,
+        "footingErrors": 0,
+        "bridgeChecks": 1305,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 1,
+        "distantFootings": 729,
+        "backdropErrors": 0,
+        "slopeFaces": 28952,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "qd11/9/8/outside/low",
+        "frames": 1233,
+        "walls": 0,
+        "footings": 4102,
+        "terrain": 4724,
+        "streets": 5423,
+        "outdoorFrames": 1115,
+        "nearChecks": 3489,
+        "buildingBlocks": 17,
+        "footingChecks": 3747,
+        "footingErrors": 0,
+        "bridgeChecks": 934,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 1,
+        "distantFootings": 729,
+        "backdropErrors": 0,
+        "slopeFaces": 28080,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "qd13/20/21/front/high",
+        "frames": 1105,
+        "walls": 0,
+        "footings": 4920,
+        "terrain": 6087,
+        "streets": 7920,
+        "outdoorFrames": 1105,
+        "nearChecks": 3821,
+        "buildingBlocks": 16,
+        "footingChecks": 2460,
+        "footingErrors": 0,
+        "bridgeChecks": 166,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 1,
+        "distantFootings": 133,
+        "backdropErrors": 0,
+        "slopeFaces": 368,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "qd13/21/20/outside/low",
+        "frames": 1116,
+        "walls": 0,
+        "footings": 3768,
+        "terrain": 4746,
+        "streets": 5803,
+        "outdoorFrames": 1116,
+        "nearChecks": 3853,
+        "buildingBlocks": 14,
+        "footingChecks": 1635,
+        "footingErrors": 0,
+        "bridgeChecks": 0,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 0,
+        "distantFootings": 0,
+        "backdropErrors": 0,
+        "slopeFaces": 0,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "cq1/19/20/front/high",
+        "frames": 937,
+        "walls": 0,
+        "footings": 3469,
+        "terrain": 4257,
+        "streets": 6738,
+        "outdoorFrames": 937,
+        "nearChecks": 3335,
+        "buildingBlocks": 12,
+        "footingChecks": 4914,
+        "footingErrors": 0,
+        "bridgeChecks": 0,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 0,
+        "distantFootings": 0,
+        "backdropErrors": 0,
+        "slopeFaces": 10952,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "cq1/20/19/outside/low",
+        "frames": 925,
+        "walls": 0,
+        "footings": 3580,
+        "terrain": 3610,
+        "streets": 7216,
+        "outdoorFrames": 925,
+        "nearChecks": 3347,
+        "buildingBlocks": 8,
+        "footingChecks": 4914,
+        "footingErrors": 0,
+        "bridgeChecks": 0,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 0,
+        "distantFootings": 0,
+        "backdropErrors": 0,
+        "slopeFaces": 10952,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "cq2/5/6/front/high",
+        "frames": 625,
+        "walls": 0,
+        "footings": 3218,
+        "terrain": 3481,
+        "streets": 5212,
+        "outdoorFrames": 625,
+        "nearChecks": 2088,
+        "buildingBlocks": 10,
+        "footingChecks": 14246,
+        "footingErrors": 0,
+        "bridgeChecks": 12961,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 2,
+        "distantFootings": 2963,
+        "backdropErrors": 0,
+        "slopeFaces": 140951,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "cq2/6/5/outside/low",
+        "frames": 654,
+        "walls": 0,
+        "footings": 3195,
+        "terrain": 3261,
+        "streets": 4164,
+        "outdoorFrames": 654,
+        "nearChecks": 1776,
+        "buildingBlocks": 8,
+        "footingChecks": 12162,
+        "footingErrors": 0,
+        "bridgeChecks": 9852,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 5,
+        "distantFootings": 6802,
+        "backdropErrors": 0,
+        "slopeFaces": 152897,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "cq3/18/19/front/high",
+        "frames": 624,
+        "walls": 0,
+        "footings": 2529,
+        "terrain": 2897,
+        "streets": 4490,
+        "outdoorFrames": 624,
+        "nearChecks": 2438,
+        "buildingBlocks": 12,
+        "footingChecks": 14445,
+        "footingErrors": 0,
+        "bridgeChecks": 7809,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 2,
+        "distantFootings": 2369,
+        "backdropErrors": 0,
+        "slopeFaces": 119835,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "cq3/19/18/outside/low",
+        "frames": 595,
+        "walls": 0,
+        "footings": 2101,
+        "terrain": 2375,
+        "streets": 4079,
+        "outdoorFrames": 595,
+        "nearChecks": 1887,
+        "buildingBlocks": 6,
+        "footingChecks": 10498,
+        "footingErrors": 0,
+        "bridgeChecks": 6452,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 2,
+        "distantFootings": 2369,
+        "backdropErrors": 0,
+        "slopeFaces": 94872,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "cq3b/0/1/front/high",
+        "frames": 1059,
+        "walls": 0,
+        "footings": 5304,
+        "terrain": 5633,
+        "streets": 7923,
+        "outdoorFrames": 1059,
+        "nearChecks": 2798,
+        "buildingBlocks": 14,
+        "footingChecks": 9939,
+        "footingErrors": 0,
+        "bridgeChecks": 6676,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 2,
+        "distantFootings": 1361,
+        "backdropErrors": 0,
+        "slopeFaces": 38926,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      },
+      {
+        "service": "cq3b/1/0/outside/low",
+        "frames": 1060,
+        "walls": 0,
+        "footings": 4558,
+        "terrain": 4550,
+        "streets": 6978,
+        "outdoorFrames": 1060,
+        "nearChecks": 2774,
+        "buildingBlocks": 11,
+        "footingChecks": 9807,
+        "footingErrors": 0,
+        "bridgeChecks": 6492,
+        "incompleteBridges": 0,
+        "duplicates": 0,
+        "distantBlocks": 2,
+        "distantFootings": 1361,
+        "backdropErrors": 0,
+        "slopeFaces": 38030,
+        "slopeErrors": 0,
+        "missing": 0,
+        "webgl": 0
+      }
+    ],
+    "queue": [
+      {
+        "lines": 26,
+        "step": 14,
+        "starts": 15182,
+        "walking": 227202,
+        "switches": 3763,
+        "staged": 1435,
+        "retainedFrames": 2868,
+        "maxStart": 12,
+        "initialFrames": 110662,
+        "initialPairs": 44608,
+        "movingPairs": 696165,
+        "farEnds": 213727,
+        "nearChecks": 790806,
+        "missing": 0,
+        "broken": 0,
+        "duplicated": 0,
+        "nearJoins": 24532655,
+        "outerJoins": 3469642,
+        "cutJoins": 0
+      },
+      {
+        "lines": 26,
+        "step": 24,
+        "starts": 14754,
+        "walking": 132546,
+        "switches": 3757,
+        "staged": 1430,
+        "retainedFrames": 2856,
+        "maxStart": 12,
+        "initialFrames": 107502,
+        "initialPairs": 43321,
+        "movingPairs": 402880,
+        "farEnds": 129625,
+        "nearChecks": 491306,
+        "missing": 0,
+        "broken": 0,
+        "duplicated": 0,
+        "nearJoins": 14771286,
+        "outerJoins": 2101444,
+        "cutJoins": 0
+      },
+      {
+        "lines": 26,
+        "step": 33,
+        "starts": 16024,
+        "walking": 96417,
+        "switches": 3751,
+        "staged": 1437,
+        "retainedFrames": 2867,
+        "maxStart": 12,
+        "initialFrames": 116775,
+        "initialPairs": 47135,
+        "movingPairs": 291321,
+        "farEnds": 98776,
+        "nearChecks": 384296,
+        "missing": 0,
+        "broken": 0,
+        "duplicated": 0,
+        "nearJoins": 11191535,
+        "outerJoins": 1600274,
+        "cutJoins": 0
+      }
+    ],
+    "overhead": [
+      "cq2 1 2 黄花园大桥 1610 桥面 198/198/198/198/198 帧",
+      "cq2 2 1 黄花园大桥 1637 桥面 215/215/215/215/215 帧",
+      "cq2 4 5 曾家岩大桥 3271 桥面 218/218 帧",
+      "cq2 5 4 曾家岩大桥 3284 桥面 185/185 帧",
+      "cq2 4 5 嘉陵江滨江路 4012 桥面 221/221 帧",
+      "cq2 5 4 嘉陵江滨江路 4113 桥面 347/347 帧",
+      "cq2 4 5 嘉陵江大桥 4216 桥面 161 帧",
+      "cq2 5 4 嘉陵江大桥 4216 桥面 156 帧",
+      "cq2 5 6 渝澳大桥 4438 桥面 192 帧",
+      "cq2 6 5 渝澳大桥 4438 桥面 152 帧",
+      "cq3 15 16 菜园坝长江大桥 23261 桥面 135 帧",
+      "cq3 16 15 菜园坝长江大桥 23261 桥面 178 帧",
+      "cq3 18 19 公路立交 26806 桥面 178/178 帧",
+      "cq3 19 18 公路立交 26833 桥面 236/236 帧",
+      "cq3 23 24 公路立交 32498 桥面 172/172 帧",
+      "cq3 24 23 公路立交 32506 桥面 158/158 帧",
+      "浏览器双向上跨公路和人行桥 16 个入口，核对 32 幅次"
+    ],
+    "dividers": {
+      "build": "/assets/index-WyOGMcv1.js",
+      "directions": 42,
+      "marks": 136,
+      "distant": 8,
+      "samples": 9360
+    }
+  },
+  "shortGradeReview": {
+    "note": "将原 60 米筛查范围临时放宽到 35 米发现的待核位置。约 30 米的高程格网不能区分短平台、挖填方和实际纵坡，未据此直接改动道路。",
+    "driving": {
+      "runs": 2627,
+      "joined": 7,
+      "windows": 3284,
+      "probes": 68964,
+      "unavailable": 0,
+      "flagged": 8,
+      "locations": {
+        "cq1": {
+          "runs": 61,
+          "joined": 0,
+          "windows": 65,
+          "probes": 1365,
+          "suspect": [
+            {
+              "row": [
+                744,
+                444,
+                451
+              ],
+              "first": [
+                -25029.52,
+                -4416.89
+              ],
+              "last": [
+                -24993.16,
+                -4417.26
+              ],
+              "trend": -2.913,
+              "height": [
+                [
+                  286.18,
+                  285.99,
+                  285.36,
+                  284.73,
+                  284.1,
+                  283.48,
+                  283.27
+                ],
+                [
+                  286.75,
+                  286.54,
+                  285.82,
+                  285.1,
+                  284.39,
+                  283.67,
+                  283.45
+                ],
+                [
+                  285.37,
+                  285.21,
+                  284.71,
+                  284.22,
+                  283.72,
+                  283.22,
+                  283.05
+                ]
+              ]
+            }
+          ],
+          "unavailable": 0
+        },
+        "cq15": {
+          "runs": 42,
+          "joined": 0,
+          "windows": 46,
+          "probes": 966,
+          "suspect": [
+            {
+              "row": [
+                1739,
+                235,
+                243
+              ],
+              "first": [
+                -31168.15,
+                4168.64
+              ],
+              "last": [
+                -31209.56,
+                4171.73
+              ],
+              "trend": 2.898,
+              "height": [
+                [
+                  292.81,
+                  292.99,
+                  293.18,
+                  293.38,
+                  293.85,
+                  294.76,
+                  295.71
+                ],
+                [
+                  291.91,
+                  292.18,
+                  292.46,
+                  292.76,
+                  293.33,
+                  294.52,
+                  295.74
+                ],
+                [
+                  293.7,
+                  293.79,
+                  293.89,
+                  294,
+                  294.34,
+                  294.97,
+                  295.64
+                ]
+              ]
+            }
+          ],
+          "unavailable": 0
+        },
+        "cq6": {
+          "runs": 37,
+          "joined": 0,
+          "windows": 41,
+          "probes": 861,
+          "suspect": [
+            {
+              "row": [
+                2562,
+                33,
+                41
+              ],
+              "first": [
+                -4594.66,
+                -7546.22
+              ],
+              "last": [
+                -4555.46,
+                -7534.86
+              ],
+              "trend": 2.737,
+              "height": [
+                [
+                  229.09,
+                  229.37,
+                  229.58,
+                  229.88,
+                  230.35,
+                  230.98,
+                  231.83
+                ],
+                [
+                  228.89,
+                  229.32,
+                  229.47,
+                  229.52,
+                  229.73,
+                  230.11,
+                  231.22
+                ],
+                [
+                  229.37,
+                  229.52,
+                  229.58,
+                  230.07,
+                  230.79,
+                  231.67,
+                  232.72
+                ]
+              ]
+            }
+          ],
+          "unavailable": 0
+        },
+        "cq9": {
+          "runs": 27,
+          "joined": 0,
+          "windows": 35,
+          "probes": 735,
+          "suspect": [
+            {
+              "row": [
+                248,
+                0,
+                6
+              ],
+              "first": [
+                11424.87,
+                -3541.11
+              ],
+              "last": [
+                11461.08,
+                -3530.74
+              ],
+              "trend": -2.502,
+              "height": [
+                [
+                  188.49,
+                  188.18,
+                  187.76,
+                  187.22,
+                  186.57,
+                  186.16,
+                  185.98
+                ],
+                [
+                  189.03,
+                  188.91,
+                  188.68,
+                  188.33,
+                  187.87,
+                  187.53,
+                  187.27
+                ],
+                [
+                  188.03,
+                  187.6,
+                  186.99,
+                  186.26,
+                  185.4,
+                  184.72,
+                  184.78
+                ]
+              ]
+            }
+          ],
+          "unavailable": 0
+        },
+        "cqgb": {
+          "runs": 24,
+          "joined": 0,
+          "windows": 27,
+          "probes": 567,
+          "suspect": [
+            {
+              "row": [
+                656,
+                324,
+                331
+              ],
+              "first": [
+                246.07,
+                11612.26
+              ],
+              "last": [
+                220.92,
+                11636.63
+              ],
+              "trend": -4.185,
+              "height": [
+                [
+                  299.26,
+                  298.42,
+                  297.9,
+                  297.54,
+                  297.34,
+                  296.54,
+                  295.08
+                ],
+                [
+                  297.38,
+                  296.46,
+                  295.92,
+                  295.57,
+                  295.39,
+                  295.37,
+                  294.69
+                ],
+                [
+                  300.92,
+                  300.14,
+                  299.65,
+                  299.27,
+                  298.21,
+                  296.64,
+                  295.17
+                ]
+              ]
+            }
+          ],
+          "unavailable": 0
+        },
+        "cqloop": {
+          "runs": 32,
+          "joined": 1,
+          "windows": 50,
+          "probes": 1050,
+          "suspect": [
+            {
+              "row": [
+                2127,
+                511,
+                518
+              ],
+              "first": [
+                12496.37,
+                -892.51
+              ],
+              "last": [
+                12506.95,
+                -927.23
+              ],
+              "trend": 4.194,
+              "height": [
+                [
+                  202.28,
+                  202.75,
+                  203.37,
+                  204.24,
+                  205.14,
+                  206.03,
+                  206.48
+                ],
+                [
+                  204.18,
+                  204.41,
+                  204.79,
+                  205.32,
+                  205.99,
+                  206.78,
+                  206.96
+                ],
+                [
+                  201.02,
+                  201.68,
+                  202.59,
+                  203.48,
+                  204.35,
+                  205.21,
+                  205.9
+                ]
+              ]
+            }
+          ],
+          "unavailable": 0
+        },
+        "dl201": {
+          "runs": 59,
+          "joined": 2,
+          "windows": 59,
+          "probes": 1239,
+          "suspect": [
+            {
+              "row": [
+                1012,
+                76,
+                85
+              ],
+              "first": [
+                5623.24,
+                -211.53
+              ],
+              "last": [
+                5605.15,
+                -172.48
+              ],
+              "trend": -2.194,
+              "height": [
+                [
+                  19.66,
+                  19.29,
+                  18.96,
+                  18.47,
+                  18.09,
+                  17.78,
+                  17.47
+                ],
+                [
+                  19.87,
+                  19.61,
+                  19.07,
+                  18.65,
+                  18.31,
+                  17.92,
+                  17.5
+                ],
+                [
+                  19.31,
+                  18.94,
+                  18.58,
+                  18.58,
+                  18.22,
+                  17.73,
+                  17.25
+                ]
+              ]
+            },
+            {
+              "row": [
+                1061,
+                72,
+                79
+              ],
+              "first": [
+                5179.27,
+                -448.05
+              ],
+              "last": [
+                5137.71,
+                -432.39
+              ],
+              "trend": 2.016,
+              "height": [
+                [
+                  5.36,
+                  5.33,
+                  5.61,
+                  5.9,
+                  6.22,
+                  6.72,
+                  7.37
+                ],
+                [
+                  5.65,
+                  5.59,
+                  5.8,
+                  6.11,
+                  6.44,
+                  6.88,
+                  7.57
+                ],
+                [
+                  5.11,
+                  5.15,
+                  5.4,
+                  5.68,
+                  5.98,
+                  6.54,
+                  7.15
+                ]
+              ]
+            }
+          ],
+          "unavailable": 0
+        }
+      }
+    },
+    "stations": {
+      "runs": 2444,
+      "joined": 0,
+      "windows": 3181,
+      "probes": 66801,
+      "unavailable": 0,
+      "flagged": 7,
+      "locations": {
+        "493": {
+          "station": "牛角沱",
+          "runs": 1,
+          "joined": 0,
+          "windows": 1,
+          "probes": 21,
+          "suspect": [
+            {
+              "row": [
+                "14-13040-6782",
+                2443
+              ],
+              "first": [
+                -474.01,
+                -599.51
+              ],
+              "last": [
+                -469.64,
+                -563.12
+              ],
+              "trend": 2.647,
+              "height": [
+                [
+                  211.8,
+                  212.52,
+                  213.27,
+                  214.04,
+                  214.84,
+                  215.14,
+                  214.44
+                ],
+                [
+                  210.26,
+                  211.11,
+                  211.96,
+                  212.76,
+                  213.5,
+                  213.86,
+                  213.13
+                ],
+                [
+                  213.31,
+                  213.9,
+                  214.51,
+                  215.16,
+                  215.82,
+                  215.93,
+                  215.39
+                ]
+              ]
+            }
+          ],
+          "unavailable": 0
+        },
+        "528": {
+          "station": "华新街",
+          "runs": 2,
+          "joined": 0,
+          "windows": 2,
+          "probes": 42,
+          "suspect": [
+            {
+              "row": [
+                "14-13040-6782",
+                747
+              ],
+              "first": [
+                54.02,
+                -226.63
+              ],
+              "last": [
+                58.39,
+                -190.24
+              ],
+              "trend": 2.66,
+              "height": [
+                [
+                  211.79,
+                  212.51,
+                  213.26,
+                  214.03,
+                  214.83,
+                  215.14,
+                  214.45
+                ],
+                [
+                  210.24,
+                  211.1,
+                  211.95,
+                  212.74,
+                  213.49,
+                  213.86,
+                  213.13
+                ],
+                [
+                  213.3,
+                  213.89,
+                  214.5,
+                  215.15,
+                  215.81,
+                  215.93,
+                  215.39
+                ]
+              ]
+            }
+          ],
+          "unavailable": 0
+        },
+        "541": {
+          "station": "园博园",
+          "runs": 5,
+          "joined": 0,
+          "windows": 5,
+          "probes": 105,
+          "suspect": [
+            {
+              "row": [
+                "14-13041-6776",
+                256
+              ],
+              "first": [
+                127.15,
+                506.18
+              ],
+              "last": [
+                146.98,
+                458.97
+              ],
+              "trend": 3.522,
+              "height": [
+                [
+                  407.28,
+                  407.43,
+                  407.66,
+                  408.28,
+                  409.33,
+                  410.32,
+                  410.81
+                ],
+                [
+                  407.39,
+                  407.47,
+                  407.65,
+                  408.1,
+                  408.9,
+                  410.03,
+                  411.3
+                ],
+                [
+                  407.13,
+                  407.34,
+                  407.63,
+                  408.27,
+                  409.2,
+                  409.77,
+                  409.98
+                ]
+              ]
+            }
+          ],
+          "unavailable": 0
+        },
+        "545": {
+          "station": "双龙",
+          "runs": 3,
+          "joined": 0,
+          "windows": 3,
+          "probes": 63,
+          "suspect": [
+            {
+              "row": [
+                "14-13044-6775",
+                27
+              ],
+              "first": [
+                -197.59,
+                404.54
+              ],
+              "last": [
+                -200.42,
+                453.15
+              ],
+              "trend": 2.342,
+              "height": [
+                [
+                  455.18,
+                  455.56,
+                  455.91,
+                  456.25,
+                  456.58,
+                  456.92,
+                  457.26
+                ],
+                [
+                  454.59,
+                  455.07,
+                  455.52,
+                  455.96,
+                  456.32,
+                  456.63,
+                  456.94
+                ],
+                [
+                  455.5,
+                  455.92,
+                  456.37,
+                  456.84,
+                  457.24,
+                  457.54,
+                  457.85
+                ]
+              ]
+            },
+            {
+              "row": [
+                "14-13044-6775",
+                126
+              ],
+              "first": [
+                -189.02,
+                443.05
+              ],
+              "last": [
+                -186.23,
+                404.26
+              ],
+              "trend": -2.215,
+              "height": [
+                [
+                  456.39,
+                  456.14,
+                  455.85,
+                  455.45,
+                  455.04,
+                  454.61,
+                  454.17
+                ],
+                [
+                  456.64,
+                  456.39,
+                  456.11,
+                  455.79,
+                  455.46,
+                  455.12,
+                  454.76
+                ],
+                [
+                  456.14,
+                  455.89,
+                  455.6,
+                  455.12,
+                  454.62,
+                  454.12,
+                  453.6
+                ]
+              ]
+            }
+          ],
+          "unavailable": 0
+        },
+        "569": {
+          "station": "唐家沱",
+          "runs": 5,
+          "joined": 0,
+          "windows": 5,
+          "probes": 105,
+          "suspect": [
+            {
+              "row": [
+                "14-13046-6780",
+                80
+              ],
+              "first": [
+                375.07,
+                -159.96
+              ],
+              "last": [
+                412.63,
+                -195.06
+              ],
+              "trend": -4.705,
+              "height": [
+                [
+                  212.38,
+                  211.5,
+                  210.83,
+                  209.91,
+                  209.02,
+                  208.11,
+                  207.68
+                ],
+                [
+                  215.92,
+                  215.02,
+                  213.95,
+                  213.04,
+                  212.14,
+                  211.23,
+                  210.3
+                ],
+                [
+                  208.95,
+                  208.47,
+                  208.15,
+                  207.21,
+                  205.92,
+                  205.24,
+                  205.77
+                ]
+              ]
+            },
+            {
+              "row": [
+                "14-13046-6780",
+                111
+              ],
+              "first": [
+                294.47,
+                -259.15
+              ],
+              "last": [
+                265.9,
+                -232.8
+              ],
+              "trend": 4.622,
+              "height": [
+                [
+                  248.74,
+                  250.08,
+                  251.22,
+                  252.17,
+                  252.93,
+                  253.11,
+                  253.36
+                ],
+                [
+                  248.92,
+                  250.23,
+                  251.35,
+                  252.28,
+                  253.01,
+                  253.57,
+                  253.89
+                ],
+                [
+                  248.79,
+                  250.15,
+                  251.31,
+                  252.29,
+                  252.53,
+                  252.66,
+                  252.78
+                ]
+              ]
+            }
+          ],
+          "unavailable": 0
+        }
+      }
+    }
+  }
+}

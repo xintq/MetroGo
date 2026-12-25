@@ -1,0 +1,1810 @@
+[
+  {
+    "point": 1,
+    "station": "蔡大岭",
+    "count": 596,
+    "peak": 0.2110122,
+    "over20": 2,
+    "over35": 0
+  },
+  {
+    "point": 2,
+    "station": "黄泥川",
+    "count": 675,
+    "peak": 0.176195,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 3,
+    "station": "龙王塘",
+    "count": 691,
+    "peak": 0.2214414,
+    "over20": 6,
+    "over35": 0
+  },
+  {
+    "point": 4,
+    "station": "塔河湾",
+    "count": 341,
+    "peak": 0.201733,
+    "over20": 4,
+    "over35": 0
+  },
+  {
+    "point": 5,
+    "station": "旅顺",
+    "count": 516,
+    "peak": 0.1347329,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 6,
+    "station": "铁山",
+    "count": 516,
+    "peak": 0.0212854,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 7,
+    "station": "旅顺新港",
+    "count": 356,
+    "peak": 0.1895589,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 8,
+    "station": "开发区",
+    "count": 804,
+    "peak": 0.1064402,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 9,
+    "station": "通世泰",
+    "count": 527,
+    "peak": 0.0627197,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 10,
+    "station": "鸿玮澜山",
+    "count": 609,
+    "peak": 0.0518851,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 11,
+    "station": "东山路",
+    "count": 916,
+    "peak": 0.1633544,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 12,
+    "station": "和平路",
+    "count": 856,
+    "peak": 0.0684317,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 13,
+    "station": "十九局",
+    "count": 445,
+    "peak": 0.07234,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 14,
+    "station": "九里",
+    "count": 259,
+    "peak": 0.1139999,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 15,
+    "station": "金石滩",
+    "count": 460,
+    "peak": 0.0472651,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 16,
+    "station": "小窑湾",
+    "count": 434,
+    "peak": 0.036266,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 17,
+    "station": "双D港",
+    "count": 736,
+    "peak": 0.028048,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 18,
+    "station": "保税区",
+    "count": 685,
+    "peak": 0.0538566,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 19,
+    "station": "金马路",
+    "count": 944,
+    "peak": 0.1256111,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 20,
+    "station": "大连湾",
+    "count": 930,
+    "peak": 0.1659911,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 21,
+    "station": "后盐",
+    "count": 1137,
+    "peak": 0.0688754,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 22,
+    "station": "泉水",
+    "count": 1311,
+    "peak": 0.174898,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 23,
+    "station": "金家街",
+    "count": 1066,
+    "peak": 0.196846,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 25,
+    "station": "香炉礁",
+    "count": 2421,
+    "peak": 0.0666039,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 26,
+    "station": "大连站",
+    "count": 1379,
+    "peak": 0.1193149,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 75,
+    "station": "普兰店振兴街",
+    "count": 261,
+    "peak": 0.0685477,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 76,
+    "station": "普兰店开发区",
+    "count": 335,
+    "peak": 0.0472119,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 77,
+    "station": "海湾高中",
+    "count": 675,
+    "peak": 0.0298992,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 78,
+    "station": "大医三院",
+    "count": 528,
+    "peak": 0.0575976,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 79,
+    "station": "长店堡",
+    "count": 107,
+    "peak": 0.0278477,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 80,
+    "station": "石河北海",
+    "count": 304,
+    "peak": 0.0372453,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 81,
+    "station": "普湾体育场",
+    "count": 312,
+    "peak": 0.0754035,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 82,
+    "station": "石河黄旗",
+    "count": 285,
+    "peak": 0.0913849,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 83,
+    "station": "三十里堡",
+    "count": 441,
+    "peak": 0.0630181,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 84,
+    "station": "二十里堡",
+    "count": 226,
+    "peak": 0.0382442,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 85,
+    "station": "十三里",
+    "count": 207,
+    "peak": 0.0518017,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 161,
+    "station": "余良",
+    "count": 551,
+    "peak": 0.1659156,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 162,
+    "station": "宁官",
+    "count": 420,
+    "peak": 0.0745806,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 163,
+    "station": "工业大学",
+    "count": 458,
+    "peak": 0.0247575,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 164,
+    "station": "翟家",
+    "count": 322,
+    "peak": 0.0380726,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 165,
+    "station": "细河悠谷",
+    "count": 328,
+    "peak": 0.0494612,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 166,
+    "station": "中德大街",
+    "count": 419,
+    "peak": 0.0220723,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 167,
+    "station": "马贝",
+    "count": 329,
+    "peak": 0.0312236,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 168,
+    "station": "铁西汽车工厂",
+    "count": 421,
+    "peak": 0.0369144,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 169,
+    "station": "李达",
+    "count": 162,
+    "peak": 0.0339419,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 244,
+    "station": "董家口火车站",
+    "count": 346,
+    "peak": 0.1877175,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 245,
+    "station": "泊里",
+    "count": 386,
+    "peak": 0.0086653,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 246,
+    "station": "董家口港",
+    "count": 394,
+    "peak": 0.0203753,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 247,
+    "station": "贡口湾",
+    "count": 305,
+    "peak": 0.0193764,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 248,
+    "station": "琅琊",
+    "count": 253,
+    "peak": 0.127987,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 249,
+    "station": "龙湾",
+    "count": 309,
+    "peak": 0.038913,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 250,
+    "station": "古镇口",
+    "count": 60,
+    "peak": 0.0250472,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 251,
+    "station": "张家楼",
+    "count": 201,
+    "peak": 0.0781155,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 252,
+    "station": "大珠山",
+    "count": 330,
+    "peak": 0.0257304,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 253,
+    "station": "盛海路(世博城)",
+    "count": 479,
+    "peak": 0.0186294,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 254,
+    "station": "世纪大道",
+    "count": 621,
+    "peak": 0.0259525,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 255,
+    "station": "双珠路",
+    "count": 684,
+    "peak": 0.0337366,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 256,
+    "station": "凤凰山路",
+    "count": 670,
+    "peak": 0.0596769,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 257,
+    "station": "隐珠",
+    "count": 561,
+    "peak": 0.0351261,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 268,
+    "station": "钱谷山",
+    "count": 331,
+    "peak": 0.020488,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 269,
+    "station": "臧村",
+    "count": 374,
+    "peak": 0.1841866,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 270,
+    "station": "皋虞",
+    "count": 337,
+    "peak": 0.0195617,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 271,
+    "station": "温泉东",
+    "count": 395,
+    "peak": 0.1762039,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 272,
+    "station": "博览中心",
+    "count": 417,
+    "peak": 0.1272037,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 273,
+    "station": "水泊",
+    "count": 408,
+    "peak": 0.0294604,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 274,
+    "station": "蓝色硅谷",
+    "count": 746,
+    "peak": 0.1101613,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 275,
+    "station": "山东大学",
+    "count": 613,
+    "peak": 0.0397825,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 276,
+    "station": "鳌山卫",
+    "count": 549,
+    "peak": 0.0771254,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 277,
+    "station": "浦里",
+    "count": 542,
+    "peak": 0.0713594,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 278,
+    "station": "庙石",
+    "count": 734,
+    "peak": 0.1750927,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 279,
+    "station": "北九水",
+    "count": 471,
+    "peak": 0.2097054,
+    "over20": 4,
+    "over35": 0
+  },
+  {
+    "point": 280,
+    "station": "北宅",
+    "count": 625,
+    "peak": 0.2650841,
+    "over20": 18,
+    "over35": 0
+  },
+  {
+    "point": 281,
+    "station": "世博园",
+    "count": 685,
+    "peak": 0.2156171,
+    "over20": 4,
+    "over35": 0
+  },
+  {
+    "point": 282,
+    "station": "海洋大学",
+    "count": 990,
+    "peak": 0.2070888,
+    "over20": 1,
+    "over35": 0
+  },
+  {
+    "point": 283,
+    "station": "枯桃",
+    "count": 653,
+    "peak": 0.1792655,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 284,
+    "station": "张村",
+    "count": 643,
+    "peak": 0.1724529,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 416,
+    "station": "胶东",
+    "count": 361,
+    "peak": 0.0214933,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 429,
+    "station": "兴工街",
+    "count": 1370,
+    "peak": 0.2032997,
+    "over20": 1,
+    "over35": 0
+  },
+  {
+    "point": 430,
+    "station": "振工街",
+    "count": 1277,
+    "peak": 0.1511301,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 431,
+    "station": "五一广场",
+    "count": 1815,
+    "peak": 0.2365686,
+    "over20": 5,
+    "over35": 0
+  },
+  {
+    "point": 432,
+    "station": "大同街",
+    "count": 1618,
+    "peak": 0.1724291,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 433,
+    "station": "北京街",
+    "count": 1336,
+    "peak": 0.1760573,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 434,
+    "station": "市场街",
+    "count": 1661,
+    "peak": 0.176035,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 435,
+    "station": "东关街",
+    "count": 1694,
+    "peak": 0.1756844,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 436,
+    "station": "大连火车站",
+    "count": 1430,
+    "peak": 0.1881598,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 437,
+    "station": "胜利桥",
+    "count": 1356,
+    "peak": 0.1671495,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 438,
+    "station": "民生街",
+    "count": 1524,
+    "peak": 0.1802813,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 439,
+    "station": "民主广场",
+    "count": 1668,
+    "peak": 0.1785555,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 440,
+    "station": "世纪街",
+    "count": 1577,
+    "peak": 0.203928,
+    "over20": 2,
+    "over35": 0
+  },
+  {
+    "point": 441,
+    "station": "三八广场",
+    "count": 1281,
+    "peak": 0.1905944,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 442,
+    "station": "二七广场",
+    "count": 1233,
+    "peak": 0.1581774,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 443,
+    "station": "寺儿沟",
+    "count": 1192,
+    "peak": 0.2023454,
+    "over20": 1,
+    "over35": 0
+  },
+  {
+    "point": 444,
+    "station": "春海街",
+    "count": 1281,
+    "peak": 0.1647228,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 445,
+    "station": "华乐广场",
+    "count": 1131,
+    "peak": 0.2925191,
+    "over20": 20,
+    "over35": 0
+  },
+  {
+    "point": 446,
+    "station": "锦辉商城",
+    "count": 1583,
+    "peak": 0.2568778,
+    "over20": 1,
+    "over35": 0
+  },
+  {
+    "point": 447,
+    "station": "解放广场",
+    "count": 1689,
+    "peak": 0.067433,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 448,
+    "station": "功成街",
+    "count": 2817,
+    "peak": 0.1387139,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 449,
+    "station": "和平广场",
+    "count": 1902,
+    "peak": 0.3453499,
+    "over20": 37,
+    "over35": 0
+  },
+  {
+    "point": 450,
+    "station": "会展中心",
+    "count": 1429,
+    "peak": 0.3117442,
+    "over20": 42,
+    "over35": 0
+  },
+  {
+    "point": 451,
+    "station": "星海广场",
+    "count": 1493,
+    "peak": 0.1509631,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 452,
+    "station": "化物所",
+    "count": 1311,
+    "peak": 0.2160237,
+    "over20": 2,
+    "over35": 0
+  },
+  {
+    "point": 453,
+    "station": "大医二院",
+    "count": 1094,
+    "peak": 0.1888203,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 454,
+    "station": "星海公园",
+    "count": 1246,
+    "peak": 0.1760879,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 455,
+    "station": "黑石礁",
+    "count": 1468,
+    "peak": 0.2269576,
+    "over20": 11,
+    "over35": 0
+  },
+  {
+    "point": 456,
+    "station": "学苑广场地铁站",
+    "count": 1557,
+    "peak": 0.179361,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 457,
+    "station": "海事大学",
+    "count": 1394,
+    "peak": 0.1691761,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 458,
+    "station": "万达广场",
+    "count": 1322,
+    "peak": 0.1784877,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 459,
+    "station": "七贤岭地铁站",
+    "count": 1161,
+    "peak": 0.1777429,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 460,
+    "station": "中国华录",
+    "count": 1035,
+    "peak": 0.1779665,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 461,
+    "station": "七贤岭",
+    "count": 1036,
+    "peak": 0.179419,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 462,
+    "station": "河口",
+    "count": 1305,
+    "peak": 0.2178339,
+    "over20": 7,
+    "over35": 0
+  },
+  {
+    "point": 463,
+    "station": "小平岛前",
+    "count": 1459,
+    "peak": 0.2178619,
+    "over20": 17,
+    "over35": 0
+  },
+  {
+    "point": 480,
+    "station": "磁器口",
+    "count": 614,
+    "peak": 0.2362468,
+    "over20": 20,
+    "over35": 0
+  },
+  {
+    "point": 481,
+    "station": "石井坡",
+    "count": 794,
+    "peak": 0.3182265,
+    "over20": 204,
+    "over35": 0
+  },
+  {
+    "point": 482,
+    "station": "双碑",
+    "count": 795,
+    "peak": 0.1695825,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 483,
+    "station": "赖家桥",
+    "count": 542,
+    "peak": 0.0461291,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 484,
+    "station": "微电园",
+    "count": 947,
+    "peak": 0.0604547,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 485,
+    "station": "陈家桥",
+    "count": 676,
+    "peak": 0.0858961,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 486,
+    "station": "大学城",
+    "count": 820,
+    "peak": 0.1194708,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 487,
+    "station": "尖顶坡",
+    "count": 818,
+    "peak": 0.1746521,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 488,
+    "station": "璧山",
+    "count": 538,
+    "peak": 0.2001452,
+    "over20": 1,
+    "over35": 0
+  },
+  {
+    "point": 490,
+    "station": "黄花园",
+    "count": 1125,
+    "peak": 0.3343428,
+    "over20": 246,
+    "over35": 0
+  },
+  {
+    "point": 491,
+    "station": "大溪沟",
+    "count": 1104,
+    "peak": 0.4231323,
+    "over20": 218,
+    "over35": 10
+  },
+  {
+    "point": 492,
+    "station": "曾家岩",
+    "count": 662,
+    "peak": 0.4605959,
+    "over20": 392,
+    "over35": 64
+  },
+  {
+    "point": 493,
+    "station": "牛角沱",
+    "count": 1272,
+    "peak": 0.5747164,
+    "over20": 318,
+    "over35": 106
+  },
+  {
+    "point": 494,
+    "station": "李子坝",
+    "count": 891,
+    "peak": 0.5632893,
+    "over20": 327,
+    "over35": 54
+  },
+  {
+    "point": 495,
+    "station": "佛图关",
+    "count": 956,
+    "peak": 0.5353376,
+    "over20": 292,
+    "over35": 12
+  },
+  {
+    "point": 496,
+    "station": "袁家岗",
+    "count": 1017,
+    "peak": 0.1684394,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 497,
+    "station": "谢家湾",
+    "count": 1543,
+    "peak": 0.3764665,
+    "over20": 86,
+    "over35": 4
+  },
+  {
+    "point": 498,
+    "station": "杨家坪",
+    "count": 971,
+    "peak": 0.1068547,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 499,
+    "station": "动物园",
+    "count": 972,
+    "peak": 0.1745495,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 500,
+    "station": "大堰村",
+    "count": 1214,
+    "peak": 0.253298,
+    "over20": 34,
+    "over35": 0
+  },
+  {
+    "point": 501,
+    "station": "马王场",
+    "count": 905,
+    "peak": 0.220964,
+    "over20": 21,
+    "over35": 0
+  },
+  {
+    "point": 502,
+    "station": "平安",
+    "count": 761,
+    "peak": 0.1805742,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 503,
+    "station": "大渡口",
+    "count": 941,
+    "peak": 0.2583787,
+    "over20": 15,
+    "over35": 0
+  },
+  {
+    "point": 504,
+    "station": "新山村",
+    "count": 1292,
+    "peak": 0.2111168,
+    "over20": 4,
+    "over35": 0
+  },
+  {
+    "point": 505,
+    "station": "天堂堡",
+    "count": 1434,
+    "peak": 0.2111239,
+    "over20": 2,
+    "over35": 0
+  },
+  {
+    "point": 506,
+    "station": "建桥",
+    "count": 940,
+    "peak": 0.2312618,
+    "over20": 10,
+    "over35": 0
+  },
+  {
+    "point": 507,
+    "station": "金家湾",
+    "count": 514,
+    "peak": 0.1959463,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 508,
+    "station": "刘家坝",
+    "count": 579,
+    "peak": 0.1871963,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 509,
+    "station": "白居寺",
+    "count": 1163,
+    "peak": 0.3222965,
+    "over20": 37,
+    "over35": 0
+  },
+  {
+    "point": 510,
+    "station": "大江",
+    "count": 762,
+    "peak": 0.120416,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 511,
+    "station": "鱼洞",
+    "count": 1053,
+    "peak": 0.3032111,
+    "over20": 31,
+    "over35": 0
+  },
+  {
+    "point": 512,
+    "station": "金竹",
+    "count": 713,
+    "peak": 0.2470292,
+    "over20": 22,
+    "over35": 0
+  },
+  {
+    "point": 513,
+    "station": "鱼胡路",
+    "count": 1125,
+    "peak": 0.2523268,
+    "over20": 33,
+    "over35": 0
+  },
+  {
+    "point": 514,
+    "station": "学堂湾",
+    "count": 991,
+    "peak": 0.3195118,
+    "over20": 37,
+    "over35": 0
+  },
+  {
+    "point": 515,
+    "station": "大山村",
+    "count": 864,
+    "peak": 0.212899,
+    "over20": 1,
+    "over35": 0
+  },
+  {
+    "point": 516,
+    "station": "花溪",
+    "count": 419,
+    "peak": 0.2609754,
+    "over20": 6,
+    "over35": 0
+  },
+  {
+    "point": 517,
+    "station": "岔路口",
+    "count": 512,
+    "peak": 0.2343834,
+    "over20": 8,
+    "over35": 0
+  },
+  {
+    "point": 518,
+    "station": "九公里",
+    "count": 373,
+    "peak": 0.1169371,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 519,
+    "station": "麒龙",
+    "count": 414,
+    "peak": 0.2336565,
+    "over20": 9,
+    "over35": 0
+  },
+  {
+    "point": 520,
+    "station": "八公里",
+    "count": 404,
+    "peak": 0.2897332,
+    "over20": 26,
+    "over35": 0
+  },
+  {
+    "point": 521,
+    "station": "重庆交通大学",
+    "count": 860,
+    "peak": 0.3195298,
+    "over20": 33,
+    "over35": 0
+  },
+  {
+    "point": 522,
+    "station": "六公里",
+    "count": 778,
+    "peak": 0.18872,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 523,
+    "station": "重庆工商大学",
+    "count": 854,
+    "peak": 0.1905665,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 524,
+    "station": "四公里",
+    "count": 1633,
+    "peak": 0.2983829,
+    "over20": 89,
+    "over35": 0
+  },
+  {
+    "point": 527,
+    "station": "铜元局",
+    "count": 1096,
+    "peak": 0.4496321,
+    "over20": 328,
+    "over35": 4
+  },
+  {
+    "point": 528,
+    "station": "华新街",
+    "count": 1237,
+    "peak": 0.2637568,
+    "over20": 95,
+    "over35": 0
+  },
+  {
+    "point": 533,
+    "station": "唐家院子",
+    "count": 1099,
+    "peak": 0.2468132,
+    "over20": 32,
+    "over35": 0
+  },
+  {
+    "point": 534,
+    "station": "狮子坪",
+    "count": 1475,
+    "peak": 0.1083686,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 537,
+    "station": "童家院子",
+    "count": 662,
+    "peak": 0.1811869,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 538,
+    "station": "金渝",
+    "count": 863,
+    "peak": 0.1082402,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 539,
+    "station": "金童路",
+    "count": 1070,
+    "peak": 0.3074815,
+    "over20": 52,
+    "over35": 0
+  },
+  {
+    "point": 540,
+    "station": "鸳鸯",
+    "count": 448,
+    "peak": 0.0860295,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 541,
+    "station": "园博园",
+    "count": 661,
+    "peak": 0.2790606,
+    "over20": 58,
+    "over35": 0
+  },
+  {
+    "point": 542,
+    "station": "翠云",
+    "count": 796,
+    "peak": 0.2340152,
+    "over20": 56,
+    "over35": 0
+  },
+  {
+    "point": 543,
+    "station": "长福路",
+    "count": 858,
+    "peak": 0.2084733,
+    "over20": 1,
+    "over35": 0
+  },
+  {
+    "point": 544,
+    "station": "回兴",
+    "count": 1080,
+    "peak": 0.32431,
+    "over20": 23,
+    "over35": 0
+  },
+  {
+    "point": 545,
+    "station": "双龙",
+    "count": 1285,
+    "peak": 0.3030142,
+    "over20": 83,
+    "over35": 0
+  },
+  {
+    "point": 546,
+    "station": "碧津",
+    "count": 1376,
+    "peak": 0.1657347,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 548,
+    "station": "双凤桥",
+    "count": 1562,
+    "peak": 0.1973363,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 550,
+    "station": "高堡湖",
+    "count": 766,
+    "peak": 0.1808753,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 551,
+    "station": "观月路",
+    "count": 604,
+    "peak": 0.2777757,
+    "over20": 50,
+    "over35": 0
+  },
+  {
+    "point": 552,
+    "station": "莲花",
+    "count": 631,
+    "peak": 0.318483,
+    "over20": 46,
+    "over35": 0
+  },
+  {
+    "point": 553,
+    "station": "举人坝",
+    "count": 453,
+    "peak": 0.4171844,
+    "over20": 44,
+    "over35": 14
+  },
+  {
+    "point": 554,
+    "station": "黄岭",
+    "count": 340,
+    "peak": 0.2348906,
+    "over20": 35,
+    "over35": 0
+  },
+  {
+    "point": 555,
+    "station": "石船",
+    "count": 462,
+    "peak": 0.3294209,
+    "over20": 44,
+    "over35": 0
+  },
+  {
+    "point": 556,
+    "station": "桐梓林",
+    "count": 992,
+    "peak": 0.2406882,
+    "over20": 7,
+    "over35": 0
+  },
+  {
+    "point": 566,
+    "station": "果园物流枢纽",
+    "count": 641,
+    "peak": 0.359014,
+    "over20": 65,
+    "over35": 4
+  },
+  {
+    "point": 567,
+    "station": "鹿栖",
+    "count": 356,
+    "peak": 0.216503,
+    "over20": 2,
+    "over35": 0
+  },
+  {
+    "point": 569,
+    "station": "唐家沱",
+    "count": 702,
+    "peak": 0.3230984,
+    "over20": 94,
+    "over35": 0
+  },
+  {
+    "point": 570,
+    "station": "太平冲",
+    "count": 315,
+    "peak": 0.2813348,
+    "over20": 16,
+    "over35": 0
+  },
+  {
+    "point": 573,
+    "station": "寸滩",
+    "count": 546,
+    "peak": 0.3461396,
+    "over20": 261,
+    "over35": 0
+  },
+  {
+    "point": 601,
+    "station": "忠恕沱",
+    "count": 1194,
+    "peak": 0.2148182,
+    "over20": 12,
+    "over35": 0
+  },
+  {
+    "point": 610,
+    "station": "中梁山",
+    "count": 922,
+    "peak": 0.210518,
+    "over20": 7,
+    "over35": 0
+  },
+  {
+    "point": 611,
+    "station": "金建路",
+    "count": 839,
+    "peak": 0.2713738,
+    "over20": 17,
+    "over35": 0
+  },
+  {
+    "point": 612,
+    "station": "华岩中心",
+    "count": 1169,
+    "peak": 0.2035058,
+    "over20": 1,
+    "over35": 0
+  },
+  {
+    "point": 613,
+    "station": "跳磴",
+    "count": 1124,
+    "peak": 0.178927,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 617,
+    "station": "刘家坪",
+    "count": 968,
+    "peak": 0.2588747,
+    "over20": 25,
+    "over35": 0
+  },
+  {
+    "point": 619,
+    "station": "大剧院",
+    "count": 1192,
+    "peak": 0.2807136,
+    "over20": 214,
+    "over35": 0
+  },
+  {
+    "point": 625,
+    "station": "大竹林",
+    "count": 1034,
+    "peak": 0.1969048,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 626,
+    "station": "康庄",
+    "count": 688,
+    "peak": 0.28354,
+    "over20": 24,
+    "over35": 0
+  },
+  {
+    "point": 627,
+    "station": "九曲河",
+    "count": 713,
+    "peak": 0.2375244,
+    "over20": 7,
+    "over35": 0
+  },
+  {
+    "point": 633,
+    "station": "龙凤溪",
+    "count": 1078,
+    "peak": 0.2157532,
+    "over20": 11,
+    "over35": 0
+  },
+  {
+    "point": 637,
+    "station": "百乐园",
+    "count": 845,
+    "peak": 0.1967124,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 642,
+    "station": "土湾",
+    "count": 567,
+    "peak": 0.3226864,
+    "over20": 167,
+    "over35": 0
+  },
+  {
+    "point": 644,
+    "station": "化龙桥",
+    "count": 1306,
+    "peak": 0.3240667,
+    "over20": 233,
+    "over35": 0
+  },
+  {
+    "point": 649,
+    "station": "溉澜溪",
+    "count": 939,
+    "peak": 0.2216156,
+    "over20": 43,
+    "over35": 0
+  },
+  {
+    "point": 659,
+    "station": "丛岩寺",
+    "count": 778,
+    "peak": 0.1787846,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 660,
+    "station": "花石沟",
+    "count": 318,
+    "peak": 0.3206822,
+    "over20": 106,
+    "over35": 0
+  },
+  {
+    "point": 670,
+    "station": "长河",
+    "count": 684,
+    "peak": 0.1837509,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 688,
+    "station": "井口",
+    "count": 573,
+    "peak": 0.1791444,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 689,
+    "station": "跳磴南",
+    "count": 177,
+    "peak": 0.1610512,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 690,
+    "station": "金鳌山",
+    "count": 627,
+    "peak": 0.3096847,
+    "over20": 90,
+    "over35": 0
+  },
+  {
+    "point": 691,
+    "station": "伏牛溪",
+    "count": 303,
+    "peak": 0.2007443,
+    "over20": 2,
+    "over35": 0
+  },
+  {
+    "point": 692,
+    "station": "茄子溪",
+    "count": 953,
+    "peak": 0.2314597,
+    "over20": 15,
+    "over35": 0
+  },
+  {
+    "point": 693,
+    "station": "巴滨路湿地公园",
+    "count": 976,
+    "peak": 0.3038148,
+    "over20": 76,
+    "over35": 0
+  },
+  {
+    "point": 696,
+    "station": "李家沱大桥",
+    "count": 822,
+    "peak": 0.2509905,
+    "over20": 56,
+    "over35": 0
+  },
+  {
+    "point": 703,
+    "station": "沙河坝",
+    "count": 359,
+    "peak": 0.1614764,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 704,
+    "station": "红岩坪",
+    "count": 1162,
+    "peak": 0.2741804,
+    "over20": 34,
+    "over35": 0
+  },
+  {
+    "point": 724,
+    "station": "海棠溪",
+    "count": 1485,
+    "peak": 0.3431597,
+    "over20": 196,
+    "over35": 0
+  },
+  {
+    "point": 725,
+    "station": "罗家坝",
+    "count": 632,
+    "peak": 0.3115202,
+    "over20": 119,
+    "over35": 0
+  },
+  {
+    "point": 726,
+    "station": "海峡路",
+    "count": 1383,
+    "peak": 0.17768,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 733,
+    "station": "石林寺",
+    "count": 1016,
+    "peak": 0.17831,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 734,
+    "station": "九龙园",
+    "count": 479,
+    "peak": 0.2274979,
+    "over20": 1,
+    "over35": 0
+  },
+  {
+    "point": 735,
+    "station": "双福",
+    "count": 842,
+    "peak": 0.0453468,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 736,
+    "station": "享堂",
+    "count": 608,
+    "peak": 0.191674,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 737,
+    "station": "江津高铁",
+    "count": 866,
+    "peak": 0.1781807,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 738,
+    "station": "圣泉寺",
+    "count": 567,
+    "peak": 0.314151,
+    "over20": 36,
+    "over35": 0
+  },
+  {
+    "point": 739,
+    "station": "璧城",
+    "count": 148,
+    "peak": 0.0755541,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 740,
+    "station": "河边",
+    "count": 247,
+    "peak": 0.2382334,
+    "over20": 10,
+    "over35": 0
+  },
+  {
+    "point": 741,
+    "station": "大路",
+    "count": 289,
+    "peak": 0.1777847,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 742,
+    "station": "庆隆",
+    "count": 107,
+    "peak": 0.1925066,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 743,
+    "station": "科创新城",
+    "count": 404,
+    "peak": 0.2001676,
+    "over20": 1,
+    "over35": 0
+  },
+  {
+    "point": 744,
+    "station": "铜梁龙城天街",
+    "count": 628,
+    "peak": 0.0884754,
+    "over20": 0,
+    "over35": 0
+  },
+  {
+    "point": 745,
+    "station": "铜梁西",
+    "count": 493,
+    "peak": 0.233781,
+    "over20": 8,
+    "over35": 0
+  }
+]

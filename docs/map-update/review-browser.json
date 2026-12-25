@@ -1,0 +1,496 @@
+[
+  {
+    "href": "/?practice=section&line=dl3&from=5&to=6&inspect=21712",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "start": 417.1,
+    "target": 554.1,
+    "exit": 976.1,
+    "last": 1004.2832989786571,
+    "firstFrame": 417.1,
+    "firstPacket": 417.1,
+    "lastPacket": 1009.2377080197956,
+    "frames": 149,
+    "snapshots": 199,
+    "states": [
+      "elevated",
+      "ground",
+      "elevated"
+    ],
+    "packets": [
+      "elevated",
+      "ground",
+      "elevated"
+    ]
+  },
+  {
+    "href": "/?practice=section&line=dl3&from=6&to=5&inspect=22134",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "start": 2390.1,
+    "target": 2527.1,
+    "exit": 2949.1,
+    "last": 2975.205982114357,
+    "firstFrame": 2390.1,
+    "firstPacket": 2390.1,
+    "lastPacket": 2980.446975537646,
+    "frames": 140,
+    "snapshots": 201,
+    "states": [
+      "elevated",
+      "ground",
+      "elevated"
+    ],
+    "packets": [
+      "elevated",
+      "ground",
+      "elevated"
+    ]
+  },
+  {
+    "href": "/?practice=section&line=dl3&from=10&to=11&inspect=44730",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "start": 5555.1,
+    "target": 5692.1,
+    "exit": 5692.1,
+    "last": 5720.357269371963,
+    "firstFrame": 5555.1,
+    "firstPacket": 5555.1,
+    "lastPacket": 5723.887045742416,
+    "frames": 67,
+    "snapshots": 86,
+    "states": [
+      "ground"
+    ],
+    "packets": [
+      "ground"
+    ]
+  },
+  {
+    "href": "/?practice=section&line=dl3&from=11&to=10&inspect=44730",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "start": 3794.1,
+    "target": 3931.1,
+    "exit": 3931.1,
+    "last": 3957.669868176004,
+    "firstFrame": 3794.1,
+    "firstPacket": 3794.1,
+    "lastPacket": 3965.9623426584535,
+    "frames": 83,
+    "snapshots": 83,
+    "states": [
+      "ground"
+    ],
+    "packets": [
+      "ground"
+    ]
+  },
+  {
+    "href": "/?practice=section&line=dl13&from=7&to=8&inspect=25172",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "start": 4187.1,
+    "target": 4324.1,
+    "exit": 4324.1,
+    "last": 4351.419896835396,
+    "firstFrame": 4187.1,
+    "firstPacket": 4187.1,
+    "lastPacket": 4352.031456554918,
+    "frames": 61,
+    "snapshots": 88,
+    "states": [
+      "elevated",
+      "ground",
+      "elevated",
+      "ground"
+    ],
+    "packets": [
+      "elevated",
+      "ground",
+      "elevated",
+      "ground"
+    ]
+  },
+  {
+    "href": "/?practice=section&line=dl13&from=8&to=7&inspect=25172",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "start": 3652.1,
+    "target": 3789.1,
+    "exit": 3789.1,
+    "last": 3816.603244501148,
+    "firstFrame": 3652.1,
+    "firstPacket": 3652.1,
+    "lastPacket": 3819.9305901475955,
+    "frames": 65,
+    "snapshots": 84,
+    "states": [
+      "ground",
+      "elevated",
+      "ground"
+    ],
+    "packets": [
+      "ground",
+      "elevated",
+      "ground"
+    ]
+  },
+  {
+    "href": "/?practice=section&line=cq1&from=18&to=19&inspect=28004",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "start": 5541.9,
+    "target": 5678.9,
+    "exit": 5770.9,
+    "last": 5799.765602189857,
+    "firstFrame": 5541.9,
+    "firstPacket": 5541.9,
+    "lastPacket": 5803.235172500769,
+    "frames": 91,
+    "snapshots": 118,
+    "states": [
+      "tunnel",
+      "elevated"
+    ],
+    "packets": [
+      "tunnel",
+      "elevated"
+    ]
+  },
+  {
+    "href": "/?practice=section&line=cq1&from=19&to=18&inspect=28096",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "start": 884.9,
+    "target": 1021.9,
+    "exit": 1113.9,
+    "last": 1141.867744663243,
+    "firstFrame": 884.9,
+    "firstPacket": 884.9,
+    "lastPacket": 1143.8152734373937,
+    "frames": 86,
+    "snapshots": 116,
+    "states": [
+      "elevated",
+      "tunnel"
+    ],
+    "packets": [
+      "elevated",
+      "tunnel"
+    ]
+  },
+  {
+    "href": "/?practice=section&line=cq1&from=23&to=24&inspect=38689",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "start": 732.9,
+    "target": 869.9,
+    "exit": 981.9,
+    "last": 1011.1626740956935,
+    "firstFrame": 732.9,
+    "firstPacket": 732.9,
+    "lastPacket": 1014.1544673266391,
+    "frames": 92,
+    "snapshots": 125,
+    "states": [
+      "tunnel",
+      "elevated",
+      "tunnel"
+    ],
+    "packets": [
+      "tunnel",
+      "elevated",
+      "tunnel"
+    ]
+  },
+  {
+    "href": "/?practice=section&line=cq1&from=24&to=23&inspect=38801",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "start": 4663.9,
+    "target": 4800.9,
+    "exit": 4912.9,
+    "last": 4942.529492180925,
+    "firstFrame": 4663.9,
+    "firstPacket": 4663.9,
+    "lastPacket": 4943.659805563012,
+    "frames": 85,
+    "snapshots": 124,
+    "states": [
+      "tunnel",
+      "elevated",
+      "tunnel"
+    ],
+    "packets": [
+      "tunnel",
+      "elevated",
+      "tunnel"
+    ]
+  },
+  {
+    "href": "/?practice=section&line=cq6&from=23&to=24&inspect=47108",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "start": 2098.9,
+    "target": 2235.9,
+    "exit": 2356.9,
+    "last": 2385.363520882305,
+    "firstFrame": 2098.9,
+    "firstPacket": 2098.9,
+    "lastPacket": 2387.4607758973457,
+    "frames": 86,
+    "snapshots": 123,
+    "states": [
+      "tunnel",
+      "ground",
+      "tunnel"
+    ],
+    "packets": [
+      "tunnel",
+      "ground",
+      "tunnel"
+    ],
+    "walls": 225
+  },
+  {
+    "href": "/?practice=section&line=cq6&from=24&to=23&inspect=47229",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "start": 6181.9,
+    "target": 6318.9,
+    "exit": 6439.9,
+    "last": 6467.145088904673,
+    "firstFrame": 6181.9,
+    "firstPacket": 6181.9,
+    "lastPacket": 6470.894912582984,
+    "frames": 107,
+    "snapshots": 123,
+    "states": [
+      "tunnel",
+      "ground",
+      "tunnel"
+    ],
+    "packets": [
+      "tunnel",
+      "ground",
+      "tunnel"
+    ],
+    "walls": 185
+  },
+  {
+    "href": "/?practice=section&line=cq9&from=27&to=28&inspect=38616",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "start": 44.900000000000006,
+    "target": 181.9,
+    "exit": 305.9,
+    "last": 335.2930277784768,
+    "firstFrame": 44.900000000000006,
+    "firstPacket": 44.900000000000006,
+    "lastPacket": 347.0919928827425,
+    "frames": 100,
+    "snapshots": 120,
+    "states": [
+      "elevated",
+      "tunnel"
+    ],
+    "packets": [
+      "elevated",
+      "tunnel"
+    ]
+  },
+  {
+    "href": "/?practice=section&line=cq9&from=28&to=27&inspect=38740",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "start": 544.9,
+    "target": 681.9,
+    "exit": 805.9,
+    "last": 838.0421341424188,
+    "firstFrame": 544.9,
+    "firstPacket": 544.9,
+    "lastPacket": 840.881368857951,
+    "frames": 81,
+    "snapshots": 132,
+    "states": [
+      "tunnel",
+      "elevated"
+    ],
+    "packets": [
+      "tunnel",
+      "elevated"
+    ]
+  },
+  {
+    "href": "/?practice=section&line=cq10&from=16&to=17&inspect=26387",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "start": 1559.9,
+    "target": 1696.9,
+    "exit": 1871.9,
+    "last": 1901.6290414075809,
+    "firstFrame": 1559.9,
+    "firstPacket": 1559.9,
+    "lastPacket": 1908.7109771237767,
+    "frames": 103,
+    "snapshots": 144,
+    "states": [
+      "tunnel",
+      "elevated",
+      "tunnel"
+    ],
+    "packets": [
+      "tunnel",
+      "elevated",
+      "tunnel"
+    ]
+  },
+  {
+    "href": "/?practice=section&line=cq10&from=17&to=16&inspect=26562",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "start": 3180.9,
+    "target": 3317.9,
+    "exit": 3492.9,
+    "last": 3519.4471639813983,
+    "firstFrame": 3180.9,
+    "firstPacket": 3180.9,
+    "lastPacket": 3524.3608948746323,
+    "frames": 119,
+    "snapshots": 140,
+    "states": [
+      "tunnel",
+      "elevated",
+      "tunnel"
+    ],
+    "packets": [
+      "tunnel",
+      "elevated",
+      "tunnel"
+    ]
+  },
+  {
+    "href": "/?practice=section&line=cq15&from=4&to=5&inspect=11495",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "start": 1344.9,
+    "target": 1481.9,
+    "exit": 2145.9,
+    "last": 2176.044799325136,
+    "firstFrame": 1344.9,
+    "firstPacket": 1344.9,
+    "lastPacket": 2187.2053568017377,
+    "frames": 168,
+    "snapshots": 255,
+    "states": [
+      "tunnel",
+      "elevated",
+      "tunnel",
+      "elevated",
+      "tunnel"
+    ],
+    "packets": [
+      "tunnel",
+      "elevated",
+      "tunnel",
+      "elevated",
+      "tunnel"
+    ]
+  },
+  {
+    "href": "/?practice=section&line=cq15&from=5&to=4&inspect=12159",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "start": 8059.9,
+    "target": 8196.9,
+    "exit": 8860.9,
+    "last": 8895.974799740601,
+    "firstFrame": 8059.9,
+    "firstPacket": 8059.9,
+    "lastPacket": 8903.485222161846,
+    "frames": 173,
+    "snapshots": 253,
+    "states": [
+      "tunnel",
+      "elevated",
+      "tunnel",
+      "elevated",
+      "tunnel"
+    ],
+    "packets": [
+      "tunnel",
+      "elevated",
+      "tunnel",
+      "elevated",
+      "tunnel"
+    ]
+  },
+  {
+    "href": "/?practice=section&line=cq15&from=16&to=17&inspect=45417",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "start": 130.89999999999998,
+    "target": 267.9,
+    "exit": 331.9,
+    "last": 358.29255431967186,
+    "firstFrame": 130.89999999999998,
+    "firstPacket": 130.89999999999998,
+    "lastPacket": 367.0587162573561,
+    "frames": 77,
+    "snapshots": 111,
+    "states": [
+      "tunnel",
+      "elevated"
+    ],
+    "packets": [
+      "tunnel",
+      "elevated"
+    ]
+  },
+  {
+    "href": "/?practice=section&line=cq15&from=17&to=16&inspect=45481",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "start": 2179.9,
+    "target": 2316.9,
+    "exit": 2380.9,
+    "last": 2408.3556941572037,
+    "firstFrame": 2179.9,
+    "firstPacket": 2179.9,
+    "lastPacket": 2408.3556941572037,
+    "frames": 67,
+    "snapshots": 107,
+    "states": [
+      "elevated",
+      "tunnel"
+    ],
+    "packets": [
+      "elevated",
+      "tunnel"
+    ]
+  },
+  {
+    "href": "/?practice=section&line=cqloop&from=23&to=24&inspect=34272",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "start": 346.9,
+    "target": 483.9,
+    "exit": 794.9,
+    "last": 822.372227252592,
+    "firstFrame": 346.9,
+    "firstPacket": 346.9,
+    "lastPacket": 824.8361429587796,
+    "frames": 135,
+    "snapshots": 175,
+    "states": [
+      "tunnel",
+      "elevated"
+    ],
+    "packets": [
+      "tunnel",
+      "elevated"
+    ]
+  },
+  {
+    "href": "/?practice=section&line=cqloop&from=24&to=23&inspect=34583",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "start": 1587.9,
+    "target": 1724.9,
+    "exit": 2035.9,
+    "last": 2071.0868875802753,
+    "firstFrame": 1587.9,
+    "firstPacket": 1587.9,
+    "lastPacket": 2099.4487605947606,
+    "frames": 120,
+    "snapshots": 186,
+    "states": [
+      "elevated",
+      "tunnel"
+    ],
+    "packets": [
+      "elevated",
+      "tunnel"
+    ]
+  }
+]

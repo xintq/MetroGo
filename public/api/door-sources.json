@@ -1,0 +1,626 @@
+{
+  "dl1": {
+    "open": {
+      "id": "BV1syeMeyEy7",
+      "uploader": "车迷弟06C03-06048",
+      "title": "大连地铁开关门合集",
+      "start": 7.57,
+      "end": 11.17
+    },
+    "close": {
+      "id": "BV17NxVzmEh5",
+      "uploader": "とある科学の01037",
+      "title": "【大连地铁】所有线路的开关门合集",
+      "start": 24.09,
+      "end": 29.64
+    }
+  },
+  "dl2": {
+    "open": {
+      "id": "BV1syeMeyEy7",
+      "uploader": "车迷弟06C03-06048",
+      "title": "大连地铁开关门合集",
+      "start": 98.36,
+      "end": 100.97
+    },
+    "close": {
+      "id": "BV1zC4y12721_p4",
+      "uploader": "Metro-牢张114",
+      "title": "大连地铁所有车型开关门合集（2023重制版） p04 2号线增购车（0236）",
+      "start": 19.91,
+      "end": 26.98
+    }
+  },
+  "dl3": {
+    "open": {
+      "id": "BV1ab4y1B7kU_p6",
+      "uploader": "账号已注销",
+      "title": "大连地铁开关门合集（车内横屏重制版） p06 3号线 二期车门",
+      "start": 1.28,
+      "end": 5.96
+    },
+    "close": {
+      "id": "BV1ab4y1B7kU_p6",
+      "uploader": "账号已注销",
+      "title": "大连地铁开关门合集（车内横屏重制版） p06 3号线 二期车门",
+      "start": 16.4,
+      "end": 23.08
+    }
+  },
+  "dl3b": {
+    "open": {
+      "id": "BV1syeMeyEy7",
+      "uploader": "车迷弟06C03-06048",
+      "title": "大连地铁开关门合集",
+      "start": 220.66,
+      "end": 224.51
+    },
+    "close": {
+      "id": "BV17NxVzmEh5",
+      "uploader": "とある科学の01037",
+      "title": "【大连地铁】所有线路的开关门合集",
+      "start": 96.89,
+      "end": 103.02
+    }
+  },
+  "dl5": {
+    "open": {
+      "id": "BV1zC4y12721_p11",
+      "uploader": "Metro-牢张114",
+      "title": "大连地铁所有车型开关门合集（2023重制版） p11 5号线（0514）",
+      "start": 1.04,
+      "end": 4.26
+    },
+    "close": {
+      "id": "BV1zC4y12721_p11",
+      "uploader": "Metro-牢张114",
+      "title": "大连地铁所有车型开关门合集（2023重制版） p11 5号线（0514）",
+      "start": 16.48,
+      "end": 22.48996
+    }
+  },
+  "dl12": {
+    "open": {
+      "id": "BV1zC4y12721_p13",
+      "uploader": "Metro-牢张114",
+      "title": "大连地铁所有车型开关门合集（2023重制版） p13 12号线增购车（FG2012）",
+      "start": 0.04,
+      "end": 3.69042
+    },
+    "close": {
+      "id": "BV1zC4y12721_p13",
+      "uploader": "Metro-牢张114",
+      "title": "大连地铁所有车型开关门合集（2023重制版） p13 12号线增购车（FG2012）",
+      "start": 11.72,
+      "end": 18.69996
+    }
+  },
+  "dl13": {
+    "open": {
+      "id": "BV1ab4y1B7kU_p5",
+      "uploader": "账号已注销",
+      "title": "大连地铁开关门合集（车内横屏重制版） p05 13号线",
+      "start": 0.75,
+      "end": 4.58
+    },
+    "close": {
+      "id": "BV1ab4y1B7kU_p5",
+      "uploader": "账号已注销",
+      "title": "大连地铁开关门合集（车内横屏重制版） p05 13号线",
+      "start": 14.79,
+      "end": 21.37
+    }
+  },
+  "sy1": {
+    "open": {
+      "id": "BV1RBpyeNEU8",
+      "uploader": "车迷弟06C03-06048",
+      "title": "沈阳地铁开关门合集",
+      "start": 34.93,
+      "end": 38.43
+    },
+    "close": {
+      "id": "BV1RBpyeNEU8",
+      "uploader": "车迷弟06C03-06048",
+      "title": "沈阳地铁开关门合集",
+      "start": 45.31,
+      "end": 51.05
+    }
+  },
+  "sy2": {
+    "open": {
+      "id": "BV1RBpyeNEU8",
+      "uploader": "车迷弟06C03-06048",
+      "title": "沈阳地铁开关门合集",
+      "start": 86.57,
+      "end": 90.75
+    },
+    "close": {
+      "id": "BV18k4y1D7bp_p4",
+      "uploader": "Metro-牢张114",
+      "title": "沈阳地铁所有车型开关门合集（持续更新） p04 2号线增购车（SYM0240）",
+      "start": 35.29,
+      "end": 41.1
+    }
+  },
+  "sy3": {
+    "open": {
+      "id": "BV1xLn7zZE8j",
+      "uploader": "BDK03-FS039",
+      "title": "【沈阳地铁】3号线甘官～余良 出入地过渡区间",
+      "start": 174.32,
+      "end": 178.4
+    },
+    "close": {
+      "id": "BV1nyUAzSE97",
+      "uploader": "汤姆Chang",
+      "title": "沈阳3号线\"甘官站～余良站\"区间运行，含高架-地下过渡段特殊报站语音。",
+      "start": 37.05,
+      "end": 41.1
+    }
+  },
+  "sy4": {
+    "open": {
+      "id": "BV18k4y1D7bp_p5",
+      "uploader": "Metro-牢张114",
+      "title": "沈阳地铁所有车型开关门合集（持续更新） p05 4号线（SYM0427）",
+      "start": 0.07,
+      "end": 3.88004
+    },
+    "close": {
+      "id": "BV18k4y1D7bp_p5",
+      "uploader": "Metro-牢张114",
+      "title": "沈阳地铁所有车型开关门合集（持续更新） p05 4号线（SYM0427）",
+      "start": 34.28,
+      "end": 40.41
+    }
+  },
+  "sy9": {
+    "open": {
+      "id": "BV18k4y1D7bp_p6",
+      "uploader": "Metro-牢张114",
+      "title": "沈阳地铁所有车型开关门合集（持续更新） p06 9号线（SYM0929）",
+      "start": 0.18,
+      "end": 3.77004
+    },
+    "close": {
+      "id": "BV18k4y1D7bp_p6",
+      "uploader": "Metro-牢张114",
+      "title": "沈阳地铁所有车型开关门合集（持续更新） p06 9号线（SYM0929）",
+      "start": 16.69,
+      "end": 23.16996
+    }
+  },
+  "sy10": {
+    "open": {
+      "id": "BV1Bgar6bE15",
+      "uploader": "沈阳交通迷",
+      "title": "沈阳地铁十号线合作街站开关门",
+      "start": 23.51,
+      "end": 26.67
+    },
+    "close": {
+      "id": "BV1Bgar6bE15",
+      "uploader": "沈阳交通迷",
+      "title": "沈阳地铁十号线合作街站开关门",
+      "start": 60.49,
+      "end": 66.09
+    }
+  },
+  "qd1": {
+    "open": {
+      "id": "BV1tcgBzYEov",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【青岛地铁，畅达幸福】青岛地铁所有线路开关门合集",
+      "start": 4.77,
+      "end": 9.71
+    },
+    "close": {
+      "id": "BV1tcgBzYEov",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【青岛地铁，畅达幸福】青岛地铁所有线路开关门合集",
+      "start": 22.26,
+      "end": 27.93
+    }
+  },
+  "qd2": {
+    "open": {
+      "id": "BV1tcgBzYEov",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【青岛地铁，畅达幸福】青岛地铁所有线路开关门合集",
+      "start": 114.13,
+      "end": 118.93
+    },
+    "close": {
+      "id": "BV1tcgBzYEov",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【青岛地铁，畅达幸福】青岛地铁所有线路开关门合集",
+      "start": 130.57,
+      "end": 136.18
+    }
+  },
+  "qd3": {
+    "open": {
+      "id": "BV1tcgBzYEov",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【青岛地铁，畅达幸福】青岛地铁所有线路开关门合集",
+      "start": 142.45,
+      "end": 146.84
+    },
+    "close": {
+      "id": "BV1tcgBzYEov",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【青岛地铁，畅达幸福】青岛地铁所有线路开关门合集",
+      "start": 164.44,
+      "end": 169.04
+    }
+  },
+  "qd4": {
+    "open": {
+      "id": "BV1tcgBzYEov",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【青岛地铁，畅达幸福】青岛地铁所有线路开关门合集",
+      "start": 202.75,
+      "end": 206.08
+    },
+    "close": {
+      "id": "BV1tcgBzYEov",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【青岛地铁，畅达幸福】青岛地铁所有线路开关门合集",
+      "start": 221.16,
+      "end": 227.04
+    }
+  },
+  "qd6": {
+    "open": {
+      "id": "BV1tcgBzYEov",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【青岛地铁，畅达幸福】青岛地铁所有线路开关门合集",
+      "start": 233.3,
+      "end": 237.8
+    },
+    "close": {
+      "id": "BV1tcgBzYEov",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【青岛地铁，畅达幸福】青岛地铁所有线路开关门合集",
+      "start": 252.93,
+      "end": 258.29
+    }
+  },
+  "qd8": {
+    "open": {
+      "id": "BV1tcgBzYEov",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【青岛地铁，畅达幸福】青岛地铁所有线路开关门合集",
+      "start": 265.56,
+      "end": 269.12
+    },
+    "close": {
+      "id": "BV1tcgBzYEov",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【青岛地铁，畅达幸福】青岛地铁所有线路开关门合集",
+      "start": 291.48,
+      "end": 296.09
+    }
+  },
+  "qd11": {
+    "open": {
+      "id": "BV1tcgBzYEov",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【青岛地铁，畅达幸福】青岛地铁所有线路开关门合集",
+      "start": 334.57,
+      "end": 338.99
+    },
+    "close": {
+      "id": "BV1tcgBzYEov",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【青岛地铁，畅达幸福】青岛地铁所有线路开关门合集",
+      "start": 350.92,
+      "end": 356.64
+    }
+  },
+  "qd13": {
+    "open": {
+      "id": "BV1tcgBzYEov",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【青岛地铁，畅达幸福】青岛地铁所有线路开关门合集",
+      "start": 359.98,
+      "end": 364.33
+    },
+    "close": {
+      "id": "BV1tcgBzYEov",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【青岛地铁，畅达幸福】青岛地铁所有线路开关门合集",
+      "start": 376.77,
+      "end": 382.0
+    }
+  },
+  "dl201": {
+    "open": {
+      "id": "BV1A2bP6bEC4_p3",
+      "uploader": "一色轻尘3280",
+      "title": "[ 楼墅之间·百年电车 ] 大连公交201路POV/含原速/（华乐广场—兴工街）全程前方展望 p03 原速",
+      "start": 273.42,
+      "end": 276.75
+    },
+    "close": {
+      "id": "BV1A2bP6bEC4_p3",
+      "uploader": "一色轻尘3280",
+      "title": "[ 楼墅之间·百年电车 ] 大连公交201路POV/含原速/（华乐广场—兴工街）全程前方展望 p03 原速",
+      "start": 285.28,
+      "end": 289.13
+    }
+  },
+  "dl202": {
+    "open": {
+      "id": "BV16Y411b7Qt_p2",
+      "uploader": "Sakura丶李小狼",
+      "title": "『大连公交』『刹不住车了嘿～与北京地铁西郊线的梦幻联动』202路——小平岛前→兴工街全程原速前方展望POV p02 202路上行原速POV",
+      "start": 199.71,
+      "end": 202.76
+    },
+    "close": {
+      "id": "BV16Y411b7Qt_p2",
+      "uploader": "Sakura丶李小狼",
+      "title": "『大连公交』『刹不住车了嘿～与北京地铁西郊线的梦幻联动』202路——小平岛前→兴工街全程原速前方展望POV p02 202路上行原速POV",
+      "start": 215.63,
+      "end": 219.45
+    }
+  },
+  "cq1": {
+    "open": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 103.56,
+      "end": 107.74
+    },
+    "close": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 112.75,
+      "end": 119.58
+    }
+  },
+  "cq2": {
+    "open": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 287.29,
+      "end": 292.19
+    },
+    "close": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 299.37,
+      "end": 304.56
+    }
+  },
+  "cq3": {
+    "open": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 310.18,
+      "end": 315.16
+    },
+    "close": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 318.42,
+      "end": 325.22
+    }
+  },
+  "cq3b": {
+    "open": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 391.05,
+      "end": 395.98
+    },
+    "close": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 400.12,
+      "end": 406.41
+    }
+  },
+  "cq4": {
+    "open": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 452.28,
+      "end": 456.84
+    },
+    "close": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 461.69,
+      "end": 467.54
+    }
+  },
+  "cq5": {
+    "open": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 497.56,
+      "end": 501.72
+    },
+    "close": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 507.49,
+      "end": 514.06
+    }
+  },
+  "cq6": {
+    "open": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 519.23,
+      "end": 524.38
+    },
+    "close": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 527.47,
+      "end": 533.86
+    }
+  },
+  "cq6b": {
+    "open": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 641.98,
+      "end": 647.61
+    },
+    "close": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 651.17,
+      "end": 657.46
+    }
+  },
+  "cq9": {
+    "open": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 664.09,
+      "end": 667.73
+    },
+    "close": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 673.66,
+      "end": 679.22
+    }
+  },
+  "cq10": {
+    "open": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 709.09,
+      "end": 713.32
+    },
+    "close": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 720.47,
+      "end": 726.61
+    }
+  },
+  "cq15": {
+    "open": {
+      "id": "BV1CGWr6UEHj",
+      "uploader": "CRT-PASSENGER",
+      "title": "【重庆轨道交通（CRT）】15号线列车进金童路站+金童路～果塘路运行区间（15013，两江影视城方向）。",
+      "start": 40.21,
+      "end": 46.53429
+    },
+    "close": {
+      "id": "BV1CGWr6UEHj",
+      "uploader": "CRT-PASSENGER",
+      "title": "【重庆轨道交通（CRT）】15号线列车进金童路站+金童路～果塘路运行区间（15013，两江影视城方向）。",
+      "start": 56.37,
+      "end": 63.40754
+    }
+  },
+  "cq18": {
+    "open": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 759.38,
+      "end": 763.73
+    },
+    "close": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 768.58,
+      "end": 775.11
+    }
+  },
+  "cqgb": {
+    "open": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 622.04,
+      "end": 627.94
+    },
+    "close": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 631.88,
+      "end": 638.68
+    }
+  },
+  "cqloop": {
+    "open": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 4.93,
+      "end": 8.94
+    },
+    "close": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 14.33,
+      "end": 21.13
+    }
+  },
+  "cqjt": {
+    "open": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 781.18,
+      "end": 785.42
+    },
+    "close": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 790.03,
+      "end": 796.32
+    }
+  },
+  "cqbt": {
+    "open": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 801.04,
+      "end": 806.38
+    },
+    "close": {
+      "id": "BV16R5i6GELT",
+      "uploader": "车迷弟06C03-06048",
+      "title": "【重庆轨道交通】全线网列车开关门合集",
+      "start": 811.64,
+      "end": 817.75
+    }
+  }
+}

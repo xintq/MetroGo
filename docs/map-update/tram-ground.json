@@ -1,0 +1,16 @@
+[
+  {
+    "id": "dl201",
+    "faces": 201774,
+    "contacts": 1195600,
+    "missed": 0,
+    "minimum": 0.0664
+  },
+  {
+    "id": "dl202",
+    "faces": 275880,
+    "contacts": 1724332,
+    "missed": 0,
+    "minimum": 0.08668
+  }
+]

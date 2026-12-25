@@ -1,0 +1,1262 @@
+[
+  {
+    "line": "dl3",
+    "name": "开发区分岔高架",
+    "ways": [
+      232559461
+    ],
+    "view": "front",
+    "from": 6,
+    "to": 7,
+    "at": 27019,
+    "href": "/?practice=section&line=dl3&from=6&to=7&under=27019",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 115,
+    "triangles": 31626,
+    "samples": 115
+  },
+  {
+    "line": "dl3",
+    "name": "开发区分岔高架",
+    "ways": [
+      232559461
+    ],
+    "view": "front",
+    "from": 7,
+    "to": 6,
+    "at": 27019,
+    "href": "/?practice=section&line=dl3&from=7&to=6&under=27019",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 86,
+    "triangles": 31626,
+    "samples": 86
+  },
+  {
+    "line": "dl12",
+    "name": "铁山站外出入段线",
+    "ways": [
+      404548103
+    ],
+    "view": "front",
+    "from": 5,
+    "to": 6,
+    "at": 36419,
+    "href": "/?practice=section&line=dl12&from=5&to=6&under=36419",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 87,
+    "triangles": 29212,
+    "samples": 87
+  },
+  {
+    "line": "dl12",
+    "name": "铁山站外出入段线",
+    "ways": [
+      404548103
+    ],
+    "view": "front",
+    "from": 6,
+    "to": 5,
+    "at": 36419,
+    "href": "/?practice=section&line=dl12&from=6&to=5&under=36419",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 119,
+    "triangles": 29212,
+    "samples": 119
+  },
+  {
+    "line": "dl13",
+    "name": "沈大高速线",
+    "ways": [
+      153184014,
+      1528125464
+    ],
+    "view": "front",
+    "from": 7,
+    "to": 8,
+    "at": 24984,
+    "href": "/?practice=section&line=dl13&from=7&to=8&under=24984",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 82,
+    "triangles": 45592,
+    "samples": 82
+  },
+  {
+    "line": "dl13",
+    "name": "沈大高速线",
+    "ways": [
+      153184014,
+      1528125464
+    ],
+    "view": "front",
+    "from": 8,
+    "to": 7,
+    "at": 24990,
+    "href": "/?practice=section&line=dl13&from=8&to=7&under=24990",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 80,
+    "triangles": 45592,
+    "samples": 80
+  },
+  {
+    "line": "dl13",
+    "name": "沈大高速线",
+    "ways": [
+      1528125452,
+      232353069
+    ],
+    "view": "front",
+    "from": 8,
+    "to": 9,
+    "at": 37112,
+    "href": "/?practice=section&line=dl13&from=8&to=9&under=37112",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 104,
+    "triangles": 45592,
+    "samples": 104
+  },
+  {
+    "line": "dl13",
+    "name": "沈大高速线",
+    "ways": [
+      1528125452,
+      232353069
+    ],
+    "view": "front",
+    "from": 9,
+    "to": 8,
+    "at": 37118,
+    "href": "/?practice=section&line=dl13&from=9&to=8&under=37118",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 158,
+    "triangles": 45592,
+    "samples": 158
+  },
+  {
+    "line": "sy3",
+    "name": "开发二十二号路铁路桥",
+    "ways": [
+      807843617
+    ],
+    "view": "outside",
+    "from": 1,
+    "to": 2,
+    "at": 4196,
+    "href": "/?practice=section&line=sy3&from=1&to=2&over=4196",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 74,
+    "triangles": 8568,
+    "samples": 74
+  },
+  {
+    "line": "sy3",
+    "name": "开发二十二号路铁路桥",
+    "ways": [
+      807843617
+    ],
+    "view": "outside",
+    "from": 2,
+    "to": 1,
+    "at": 4196,
+    "href": "/?practice=section&line=sy3&from=2&to=1&over=4196",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 79,
+    "triangles": 8568,
+    "samples": 79
+  },
+  {
+    "line": "qd11",
+    "name": "海洋大学出入段线",
+    "ways": [
+      757423447
+    ],
+    "view": "front",
+    "from": 5,
+    "to": 6,
+    "at": 7427,
+    "href": "/?practice=section&line=qd11&from=5&to=6&under=7427",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 112,
+    "triangles": 24066,
+    "samples": 112
+  },
+  {
+    "line": "qd11",
+    "name": "海洋大学出入段线",
+    "ways": [
+      757423447
+    ],
+    "view": "front",
+    "from": 6,
+    "to": 5,
+    "at": 7427,
+    "href": "/?practice=section&line=qd11&from=6&to=5&under=7427",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 100,
+    "triangles": 24066,
+    "samples": 100
+  },
+  {
+    "line": "qd13",
+    "name": "张家楼铁路专用线",
+    "ways": [
+      1358268624
+    ],
+    "view": "front",
+    "from": 14,
+    "to": 15,
+    "at": 35256,
+    "href": "/?practice=section&line=qd13&from=14&to=15&under=35256",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 98,
+    "triangles": 35028,
+    "samples": 98
+  },
+  {
+    "line": "qd13",
+    "name": "张家楼铁路专用线",
+    "ways": [
+      1358268624
+    ],
+    "view": "front",
+    "from": 15,
+    "to": 14,
+    "at": 35256,
+    "href": "/?practice=section&line=qd13&from=15&to=14&under=35256",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 103,
+    "triangles": 35028,
+    "samples": 103
+  },
+  {
+    "line": "qd13",
+    "name": "古镇口出入段线",
+    "ways": [
+      660307153,
+      1552067719
+    ],
+    "view": "outside",
+    "from": 16,
+    "to": 17,
+    "at": 43568,
+    "href": "/?practice=section&line=qd13&from=16&to=17&over=43568",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 67,
+    "triangles": 26732,
+    "samples": 67
+  },
+  {
+    "line": "qd13",
+    "name": "古镇口出入段线",
+    "ways": [
+      660307153,
+      1552067719
+    ],
+    "view": "outside",
+    "from": 17,
+    "to": 16,
+    "at": 43568,
+    "href": "/?practice=section&line=qd13&from=17&to=16&over=43568",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 64,
+    "triangles": 26732,
+    "samples": 64
+  },
+  {
+    "line": "qd13",
+    "name": "董家口线",
+    "ways": [
+      1225540220,
+      624301940
+    ],
+    "view": "front",
+    "from": 21,
+    "to": 22,
+    "at": 66312,
+    "href": "/?practice=section&line=qd13&from=21&to=22&under=66312",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 81,
+    "triangles": 35260,
+    "samples": 81
+  },
+  {
+    "line": "qd13",
+    "name": "董家口线",
+    "ways": [
+      1225540220,
+      624301940
+    ],
+    "view": "front",
+    "from": 22,
+    "to": 21,
+    "at": 66323,
+    "href": "/?practice=section&line=qd13&from=22&to=21&under=66323",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 104,
+    "triangles": 35260,
+    "samples": 104
+  },
+  {
+    "line": "cq1",
+    "name": "赖家桥出入段线",
+    "ways": [
+      1046092146,
+      1046092142
+    ],
+    "view": "outside",
+    "from": 18,
+    "to": 19,
+    "at": 28697,
+    "href": "/?practice=section&line=cq1&from=18&to=19&over=28697",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 61,
+    "triangles": 33292,
+    "samples": 61
+  },
+  {
+    "line": "cq1",
+    "name": "赖家桥出入段线",
+    "ways": [
+      1046092146,
+      1046092142
+    ],
+    "view": "outside",
+    "from": 19,
+    "to": 18,
+    "at": 28697,
+    "href": "/?practice=section&line=cq1&from=19&to=18&over=28697",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 58,
+    "triangles": 33292,
+    "samples": 58
+  },
+  {
+    "line": "cq2",
+    "name": "曾家岩大桥轨道 10 号线",
+    "ways": [
+      1134456894,
+      907042297
+    ],
+    "view": "front",
+    "from": 4,
+    "to": 5,
+    "at": 3275,
+    "href": "/?practice=section&line=cq2&from=4&to=5&under=3275",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 95,
+    "triangles": 23556,
+    "samples": 95
+  },
+  {
+    "line": "cq2",
+    "name": "曾家岩大桥轨道 10 号线",
+    "ways": [
+      1134456894,
+      907042297
+    ],
+    "view": "front",
+    "from": 5,
+    "to": 4,
+    "at": 3280,
+    "href": "/?practice=section&line=cq2&from=5&to=4&under=3280",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 107,
+    "triangles": 23556,
+    "samples": 107
+  },
+  {
+    "line": "cq2",
+    "name": "渝澳大桥轨道 3 号线",
+    "ways": [
+      174721848,
+      1055889732
+    ],
+    "view": "front",
+    "from": 5,
+    "to": 6,
+    "at": 4454,
+    "href": "/?practice=section&line=cq2&from=5&to=6&under=4454",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 107,
+    "triangles": 39816,
+    "samples": 107
+  },
+  {
+    "line": "cq2",
+    "name": "渝澳大桥轨道 3 号线",
+    "ways": [
+      174721848,
+      1055889732
+    ],
+    "view": "front",
+    "from": 6,
+    "to": 5,
+    "at": 4458,
+    "href": "/?practice=section&line=cq2&from=6&to=5&under=4458",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 84,
+    "triangles": 39816,
+    "samples": 84
+  },
+  {
+    "line": "cq2",
+    "name": "大堰出入段线",
+    "ways": [
+      815644102
+    ],
+    "view": "outside",
+    "from": 12,
+    "to": 13,
+    "at": 13031,
+    "href": "/?practice=section&line=cq2&from=12&to=13&over=13031",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 55,
+    "triangles": 5080,
+    "samples": 55
+  },
+  {
+    "line": "cq2",
+    "name": "大堰出入段线",
+    "ways": [
+      815644102
+    ],
+    "view": "outside",
+    "from": 13,
+    "to": 12,
+    "at": 13031,
+    "href": "/?practice=section&line=cq2&from=13&to=12&over=13031",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 47,
+    "triangles": 5080,
+    "samples": 47
+  },
+  {
+    "line": "cq2",
+    "name": "白居寺出入段线",
+    "ways": [
+      551304482
+    ],
+    "view": "outside",
+    "from": 22,
+    "to": 23,
+    "at": 25724,
+    "href": "/?practice=section&line=cq2&from=22&to=23&over=25724",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 64,
+    "triangles": 3560,
+    "samples": 64
+  },
+  {
+    "line": "cq2",
+    "name": "白居寺出入段线",
+    "ways": [
+      551304482
+    ],
+    "view": "outside",
+    "from": 23,
+    "to": 22,
+    "at": 25724,
+    "href": "/?practice=section&line=cq2&from=23&to=22&over=25724",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 56,
+    "triangles": 3560,
+    "samples": 56
+  },
+  {
+    "line": "cq3",
+    "name": "鱼胡路出入段线",
+    "ways": [
+      551320853
+    ],
+    "view": "front",
+    "from": 2,
+    "to": 3,
+    "at": 3877,
+    "href": "/?practice=section&line=cq3&from=2&to=3&under=3877",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 87,
+    "triangles": 6320,
+    "samples": 87
+  },
+  {
+    "line": "cq3",
+    "name": "鱼胡路出入段线",
+    "ways": [
+      551320853
+    ],
+    "view": "front",
+    "from": 3,
+    "to": 2,
+    "at": 3877,
+    "href": "/?practice=section&line=cq3&from=3&to=2&under=3877",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 84,
+    "triangles": 6320,
+    "samples": 84
+  },
+  {
+    "line": "cq3",
+    "name": "牛角沱下层 2 号线",
+    "ways": [
+      825814199,
+      825814197
+    ],
+    "view": "outside",
+    "from": 18,
+    "to": 19,
+    "at": 26201,
+    "href": "/?practice=section&line=cq3&from=18&to=19&over=26201",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 378,
+    "triangles": 7520,
+    "samples": 378
+  },
+  {
+    "line": "cq3",
+    "name": "牛角沱下层 2 号线",
+    "ways": [
+      825814199,
+      825814197
+    ],
+    "view": "outside",
+    "from": 19,
+    "to": 18,
+    "at": 26201,
+    "href": "/?practice=section&line=cq3&from=19&to=18&over=26201",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 67,
+    "triangles": 7520,
+    "samples": 67
+  },
+  {
+    "line": "cq3b",
+    "name": "观月路出入段线",
+    "ways": [
+      1112341013,
+      773885623
+    ],
+    "view": "front",
+    "from": 3,
+    "to": 4,
+    "at": 7320,
+    "href": "/?practice=section&line=cq3b&from=3&to=4&under=7320",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 75,
+    "triangles": 17840,
+    "samples": 75
+  },
+  {
+    "line": "cq3b",
+    "name": "观月路出入段线",
+    "ways": [
+      1112341013,
+      773885623
+    ],
+    "view": "front",
+    "from": 4,
+    "to": 3,
+    "at": 7345,
+    "href": "/?practice=section&line=cq3b&from=4&to=3&under=7345",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 87,
+    "triangles": 17840,
+    "samples": 87
+  },
+  {
+    "line": "cq4",
+    "name": "鱼嘴渝怀线桥",
+    "ways": [
+      1465791895
+    ],
+    "view": "outside",
+    "from": 11,
+    "to": 12,
+    "at": 21446,
+    "href": "/?practice=section&line=cq4&from=11&to=12&over=21446",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 67,
+    "triangles": 4284,
+    "samples": 67
+  },
+  {
+    "line": "cq4",
+    "name": "鱼嘴渝怀线桥",
+    "ways": [
+      1465791895
+    ],
+    "view": "outside",
+    "from": 12,
+    "to": 11,
+    "at": 21446,
+    "href": "/?practice=section&line=cq4&from=12&to=11&over=21446",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 52,
+    "triangles": 4284,
+    "samples": 52
+  },
+  {
+    "line": "cq4",
+    "name": "鱼嘴渝怀线复线桥",
+    "ways": [
+      103279712
+    ],
+    "view": "outside",
+    "from": 11,
+    "to": 12,
+    "at": 21507,
+    "href": "/?practice=section&line=cq4&from=11&to=12&over=21507",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 50,
+    "triangles": 8316,
+    "samples": 50
+  },
+  {
+    "line": "cq4",
+    "name": "鱼嘴渝怀线复线桥",
+    "ways": [
+      103279712
+    ],
+    "view": "outside",
+    "from": 12,
+    "to": 11,
+    "at": 21507,
+    "href": "/?practice=section&line=cq4&from=12&to=11&over=21507",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 60,
+    "triangles": 8316,
+    "samples": 60
+  },
+  {
+    "line": "cq4",
+    "name": "果园港专用右线",
+    "ways": [
+      537153677
+    ],
+    "view": "outside",
+    "from": 11,
+    "to": 12,
+    "at": 21688,
+    "href": "/?practice=section&line=cq4&from=11&to=12&over=21688",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 52,
+    "triangles": 28980,
+    "samples": 52
+  },
+  {
+    "line": "cq4",
+    "name": "果园港专用右线",
+    "ways": [
+      537153677
+    ],
+    "view": "outside",
+    "from": 12,
+    "to": 11,
+    "at": 21688,
+    "href": "/?practice=section&line=cq4&from=12&to=11&over=21688",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 58,
+    "triangles": 28980,
+    "samples": 58
+  },
+  {
+    "line": "cq4",
+    "name": "唐家沱出入段线",
+    "ways": [
+      1085235065,
+      782651542
+    ],
+    "view": "front",
+    "from": 15,
+    "to": 16,
+    "at": 33957,
+    "href": "/?practice=section&line=cq4&from=15&to=16&under=33957",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 101,
+    "triangles": 67002,
+    "samples": 101
+  },
+  {
+    "line": "cq4",
+    "name": "唐家沱出入段线",
+    "ways": [
+      1085235065,
+      782651542
+    ],
+    "view": "front",
+    "from": 16,
+    "to": 15,
+    "at": 33990,
+    "href": "/?practice=section&line=cq4&from=16&to=15&under=33990",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 85,
+    "triangles": 67002,
+    "samples": 85
+  },
+  {
+    "line": "cq4",
+    "name": "太平冲铁路侧线",
+    "ways": [
+      155824720
+    ],
+    "view": "front",
+    "from": 15,
+    "to": 16,
+    "at": 34257,
+    "href": "/?practice=section&line=cq4&from=15&to=16&under=34257",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 99,
+    "triangles": 5922,
+    "samples": 99
+  },
+  {
+    "line": "cq4",
+    "name": "太平冲铁路侧线",
+    "ways": [
+      155824720
+    ],
+    "view": "front",
+    "from": 16,
+    "to": 15,
+    "at": 34257,
+    "href": "/?practice=section&line=cq4&from=16&to=15&under=34257",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 77,
+    "triangles": 5922,
+    "samples": 77
+  },
+  {
+    "line": "cq5",
+    "name": "华岩中心出入段线",
+    "ways": [
+      734140924
+    ],
+    "view": "front",
+    "from": 30,
+    "to": 31,
+    "at": 46158,
+    "href": "/?practice=section&line=cq5&from=30&to=31&under=46158",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 77,
+    "triangles": 35406,
+    "samples": 77
+  },
+  {
+    "line": "cq5",
+    "name": "华岩中心出入段线",
+    "ways": [
+      734140924
+    ],
+    "view": "front",
+    "from": 31,
+    "to": 30,
+    "at": 46158,
+    "href": "/?practice=section&line=cq5&from=31&to=30&under=46158",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 99,
+    "triangles": 35406,
+    "samples": 99
+  },
+  {
+    "line": "cq5",
+    "name": "江跳线联络线",
+    "ways": [
+      1084266250
+    ],
+    "view": "front",
+    "from": 30,
+    "to": 31,
+    "at": 47434,
+    "href": "/?practice=section&line=cq5&from=30&to=31&under=47434",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 88,
+    "triangles": 27972,
+    "samples": 88
+  },
+  {
+    "line": "cq5",
+    "name": "江跳线联络线",
+    "ways": [
+      1084266250
+    ],
+    "view": "front",
+    "from": 31,
+    "to": 30,
+    "at": 47434,
+    "href": "/?practice=section&line=cq5&from=31&to=30&under=47434",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 106,
+    "triangles": 27972,
+    "samples": 106
+  },
+  {
+    "line": "cq6",
+    "name": "刘家坪分岔高架",
+    "ways": [
+      1217809642
+    ],
+    "view": "front",
+    "from": 2,
+    "to": 3,
+    "at": 4352,
+    "href": "/?practice=section&line=cq6&from=2&to=3&under=4352",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 109,
+    "triangles": 37624,
+    "samples": 109
+  },
+  {
+    "line": "cq6",
+    "name": "刘家坪分岔高架",
+    "ways": [
+      1217809642
+    ],
+    "view": "front",
+    "from": 3,
+    "to": 2,
+    "at": 4352,
+    "href": "/?practice=section&line=cq6&from=3&to=2&under=4352",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 84,
+    "triangles": 37624,
+    "samples": 84
+  },
+  {
+    "line": "cq6",
+    "name": "刘家坪洞口出入段线",
+    "ways": [
+      555489352
+    ],
+    "view": "front",
+    "from": 3,
+    "to": 4,
+    "at": 5393,
+    "href": "/?practice=section&line=cq6&from=3&to=4&under=5393",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 70,
+    "triangles": 19162,
+    "samples": 70
+  },
+  {
+    "line": "cq6",
+    "name": "刘家坪洞口出入段线",
+    "ways": [
+      555489352
+    ],
+    "view": "front",
+    "from": 4,
+    "to": 3,
+    "at": 5393,
+    "href": "/?practice=section&line=cq6&from=4&to=3&under=5393",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 74,
+    "triangles": 19162,
+    "samples": 74
+  },
+  {
+    "line": "cq6",
+    "name": "兴胡线",
+    "ways": [
+      775956474,
+      343423451
+    ],
+    "view": "front",
+    "from": 17,
+    "to": 18,
+    "at": 31563,
+    "href": "/?practice=section&line=cq6&from=17&to=18&under=31563",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 78,
+    "triangles": 41984,
+    "samples": 78
+  },
+  {
+    "line": "cq6",
+    "name": "兴胡线",
+    "ways": [
+      775956474,
+      343423451
+    ],
+    "view": "front",
+    "from": 18,
+    "to": 17,
+    "at": 31567,
+    "href": "/?practice=section&line=cq6&from=18&to=17&under=31567",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 77,
+    "triangles": 41984,
+    "samples": 77
+  },
+  {
+    "line": "cq6",
+    "name": "沪蓉线",
+    "ways": [
+      343423435,
+      1455938251
+    ],
+    "view": "front",
+    "from": 17,
+    "to": 18,
+    "at": 31583,
+    "href": "/?practice=section&line=cq6&from=17&to=18&under=31583",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 117,
+    "triangles": 41984,
+    "samples": 117
+  },
+  {
+    "line": "cq6",
+    "name": "沪蓉线",
+    "ways": [
+      343423435,
+      1455938251
+    ],
+    "view": "front",
+    "from": 18,
+    "to": 17,
+    "at": 31587,
+    "href": "/?practice=section&line=cq6&from=18&to=17&under=31587",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 79,
+    "triangles": 41984,
+    "samples": 79
+  },
+  {
+    "line": "cq6",
+    "name": "龙凤溪出入段线",
+    "ways": [
+      533137476,
+      1214452156
+    ],
+    "view": "front",
+    "from": 23,
+    "to": 24,
+    "at": 53101,
+    "href": "/?practice=section&line=cq6&from=23&to=24&under=53101",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 75,
+    "triangles": 29700,
+    "samples": 75
+  },
+  {
+    "line": "cq6",
+    "name": "龙凤溪出入段线",
+    "ways": [
+      533137476,
+      1214452156
+    ],
+    "view": "front",
+    "from": 24,
+    "to": 23,
+    "at": 53114,
+    "href": "/?practice=section&line=cq6&from=24&to=23&under=53114",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 75,
+    "triangles": 29700,
+    "samples": 75
+  },
+  {
+    "line": "cq6b",
+    "name": "刘家坪下层 6 号线",
+    "ways": [
+      327734433,
+      1214305382
+    ],
+    "view": "outside",
+    "from": 0,
+    "to": 1,
+    "at": 461,
+    "href": "/?practice=section&line=cq6b&from=0&to=1&over=461",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 81,
+    "triangles": 47476,
+    "samples": 81
+  },
+  {
+    "line": "cq6b",
+    "name": "刘家坪下层 6 号线",
+    "ways": [
+      327734433,
+      1214305382
+    ],
+    "view": "outside",
+    "from": 1,
+    "to": 0,
+    "at": 461,
+    "href": "/?practice=section&line=cq6b&from=1&to=0&over=461",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 76,
+    "triangles": 47476,
+    "samples": 76
+  },
+  {
+    "line": "cq10",
+    "name": "曾家岩下层 2 号线",
+    "ways": [
+      815816609,
+      815816610
+    ],
+    "view": "outside",
+    "from": 5,
+    "to": 6,
+    "at": 8624,
+    "href": "/?practice=section&line=cq10&from=5&to=6&over=8624",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 42,
+    "triangles": 10320,
+    "samples": 42
+  },
+  {
+    "line": "cq10",
+    "name": "曾家岩下层 2 号线",
+    "ways": [
+      815816609,
+      815816610
+    ],
+    "view": "outside",
+    "from": 6,
+    "to": 5,
+    "at": 8624,
+    "href": "/?practice=section&line=cq10&from=6&to=5&over=8624",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 131,
+    "triangles": 10320,
+    "samples": 131
+  },
+  {
+    "line": "cq10",
+    "name": "渝熊线",
+    "ways": [
+      1492886020,
+      844060861
+    ],
+    "view": "front",
+    "from": 16,
+    "to": 17,
+    "at": 25636,
+    "href": "/?practice=section&line=cq10&from=16&to=17&under=25636",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 96,
+    "triangles": 25092,
+    "samples": 96
+  },
+  {
+    "line": "cq10",
+    "name": "渝熊线",
+    "ways": [
+      1492886020,
+      844060861
+    ],
+    "view": "front",
+    "from": 17,
+    "to": 16,
+    "at": 25643,
+    "href": "/?practice=section&line=cq10&from=17&to=16&under=25643",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 65,
+    "triangles": 25092,
+    "samples": 65
+  },
+  {
+    "line": "cq18",
+    "name": "金鳌山出入段线",
+    "ways": [
+      1153733526,
+      1153733523
+    ],
+    "view": "outside",
+    "from": 2,
+    "to": 3,
+    "at": 4714,
+    "href": "/?practice=section&line=cq18&from=2&to=3&over=4714",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 87,
+    "triangles": 18204,
+    "samples": 87
+  },
+  {
+    "line": "cq18",
+    "name": "金鳌山出入段线",
+    "ways": [
+      1153733526,
+      1153733523
+    ],
+    "view": "outside",
+    "from": 3,
+    "to": 2,
+    "at": 4714,
+    "href": "/?practice=section&line=cq18&from=3&to=2&over=4714",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 80,
+    "triangles": 18204,
+    "samples": 80
+  },
+  {
+    "line": "cqloop",
+    "name": "四公里出入段线",
+    "ways": [
+      658867537,
+      825292321
+    ],
+    "view": "front",
+    "from": 20,
+    "to": 21,
+    "at": 30226,
+    "href": "/?practice=section&line=cqloop&from=20&to=21&under=30226",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 77,
+    "triangles": 41492,
+    "samples": 77
+  },
+  {
+    "line": "cqloop",
+    "name": "四公里出入段线",
+    "ways": [
+      658867537,
+      825292321
+    ],
+    "view": "front",
+    "from": 21,
+    "to": 20,
+    "at": 30251,
+    "href": "/?practice=section&line=cqloop&from=21&to=20&under=30251",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 83,
+    "triangles": 41492,
+    "samples": 83
+  },
+  {
+    "line": "cqloop",
+    "name": "四公里出入段线",
+    "ways": [
+      658867537,
+      825292321
+    ],
+    "view": "front",
+    "from": 20,
+    "to": 21,
+    "at": 30489,
+    "href": "/?practice=section&line=cqloop&from=20&to=21&under=30489",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 87,
+    "triangles": 41492,
+    "samples": 87
+  },
+  {
+    "line": "cqloop",
+    "name": "四公里出入段线",
+    "ways": [
+      658867537,
+      825292321
+    ],
+    "view": "front",
+    "from": 21,
+    "to": 20,
+    "at": 30495,
+    "href": "/?practice=section&line=cqloop&from=21&to=20&under=30495",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 119,
+    "triangles": 41492,
+    "samples": 119
+  },
+  {
+    "line": "cqjt",
+    "name": "跳磴渝贵线桥",
+    "ways": [
+      650261793,
+      1340039727
+    ],
+    "view": "outside",
+    "from": 0,
+    "to": 1,
+    "at": 699,
+    "href": "/?practice=section&line=cqjt&from=0&to=1&over=699",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 88,
+    "triangles": 15416,
+    "samples": 88
+  },
+  {
+    "line": "cqjt",
+    "name": "跳磴渝贵线桥",
+    "ways": [
+      650261793,
+      1340039727
+    ],
+    "view": "outside",
+    "from": 1,
+    "to": 0,
+    "at": 699,
+    "href": "/?practice=section&line=cqjt&from=1&to=0&over=699",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 78,
+    "triangles": 15416,
+    "samples": 78
+  },
+  {
+    "line": "cqjt",
+    "name": "石林寺兴珞线桥",
+    "ways": [
+      672001304,
+      1451055365
+    ],
+    "view": "outside",
+    "from": 1,
+    "to": 2,
+    "at": 6539,
+    "href": "/?practice=section&line=cqjt&from=1&to=2&over=6539",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 81,
+    "triangles": 26568,
+    "samples": 81
+  },
+  {
+    "line": "cqjt",
+    "name": "石林寺兴珞线桥",
+    "ways": [
+      672001304,
+      1451055365
+    ],
+    "view": "outside",
+    "from": 2,
+    "to": 1,
+    "at": 6539,
+    "href": "/?practice=section&line=cqjt&from=2&to=1&over=6539",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 79,
+    "triangles": 26568,
+    "samples": 79
+  },
+  {
+    "line": "cqjt",
+    "name": "渝昆高速线",
+    "ways": [
+      1558133286,
+      1216737080
+    ],
+    "view": "front",
+    "from": 4,
+    "to": 5,
+    "at": 22146,
+    "href": "/?practice=section&line=cqjt&from=4&to=5&under=22146",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 75,
+    "triangles": 45592,
+    "samples": 75
+  },
+  {
+    "line": "cqjt",
+    "name": "渝昆高速线",
+    "ways": [
+      1558133286,
+      1216737080
+    ],
+    "view": "front",
+    "from": 5,
+    "to": 4,
+    "at": 22153,
+    "href": "/?practice=section&line=cqjt&from=5&to=4&under=22153",
+    "build": "/assets/index-Dz5fdt6v.js",
+    "draws": 170,
+    "triangles": 45592,
+    "samples": 170
+  }
+]

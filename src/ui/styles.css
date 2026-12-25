@@ -1,0 +1,115 @@
+@import '@fontsource/barlow/latin-500.css';
+@import '@fontsource/barlow/latin-600.css';
+@import '@fontsource/barlow/latin-700.css';
+@import '@fontsource/barlow-condensed/latin-600.css';
+@import '@fontsource/barlow-condensed/latin-700.css';
+
+:root {
+  --ink:#142d46;
+  --sky-blue:#1676ea;
+  --navy:#122b42;
+  --desk:#21394e;
+  --aqua:#4fe0c6;
+  --body:"Barlow","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --number:"Barlow Condensed","Barlow",sans-serif;
+  --edge:clamp(16px,1.9vw,36px);
+  --deck:clamp(202px,27.3dvh,310px);
+  --line:#ed2683;
+  --ink-on-line:white;
+  font:500 16px/1.45 var(--body);
+  color:var(--ink);
+  background:#122436;
+  -webkit-font-smoothing:antialiased;
+  font-synthesis:weight;
+  user-select:none;
+  -webkit-user-select:none;
+  -webkit-tap-highlight-color:transparent;
+}
+* { box-sizing:border-box }
+html, body { height:100%;margin:0;overscroll-behavior:none;overflow:hidden }
+button,input,select { font:inherit; color:inherit }
+button {
+  background:none;
+  border:none;
+  padding:0;
+  cursor:pointer;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  white-space:nowrap;
+  touch-action:manipulation;
+  transition:background .16s, color .16s, transform .14s, box-shadow .15s,filter .15s;
+}
+button:active:not(:disabled) { transform:translateY(2px) }
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,[tabindex]:focus-visible {
+  outline:3px solid #289aff; outline-offset:3px;
+}
+button:disabled { opacity:.45;cursor:default }
+svg, img { display:block;flex:none }
+button svg, button img { pointer-events:none }
+kbd {
+  border-radius:5px;
+  display:inline-grid;
+  place-items:center;
+  padding:0 4px;
+  height:20px;
+  min-width:20px;
+  font:600 13px/1 var(--body);
+  color:inherit;
+  background:#192c4610;
+  box-shadow:inset 0 0 0 1px #132e4a28,0 1px 0 #ffffff60;
+}
+[hidden] { display:none!important }
+::selection { background:#a6d9fc }
+#game { position:relative; isolation:isolate; display:grid; height:100dvh; width:100vw; grid-template-rows:minmax(0,1fr) var(--deck); overflow:hidden }
+.view { position:relative; min-height:0; min-width:0; overflow:hidden; background:linear-gradient(#70beed,#e4f7ff 60%,#6a8596) }
+#world { width:100%;height:100%;display:block;touch-action:none;cursor:grab }
+#world:active { cursor:grabbing }
+.game-logo {
+  display:block;aspect-ratio:432/128;
+  background:url('/brand/metrogo-departure.svg') center/contain no-repeat;
+}
+#scene-setup {
+  position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;
+  gap:clamp(6px,2.4dvh,26px);color:#244668;font-weight:650;font-size:clamp(14px,1.3vw,19px);
+  background:linear-gradient(180deg,#c0eaff,#f6fcff 67%,#dceffc);pointer-events:none;
+}
+#scene-setup .game-logo {width:min(74vw,49dvh,462px);max-height:62%}
+#game:not([data-rendered]) :is(#world,#departure,#trip-map,.trim) {visibility:hidden}
+#game[data-rendered] #scene-setup {display:none}
+.trim { position:absolute; inset:0; pointer-events:none; box-shadow:inset 0 5px 16px #132b4344 }
+.pillar { position:absolute; top:0;bottom:0; width:clamp(14px,2.1vw,48px);background:linear-gradient(90deg,#243748,#617081 24%,#455463 36%,#233447 47%,#121d26 67%,#0e1c2a 74%,#24394a 83%,#425561 86%,#172b39);box-shadow:3px 0 12px #0005 }
+.pillar.left { left:-1.6%;transform:skewX(-1.6deg) }
+.pillar.right { right:-1.6%;transform:skewX(1.6deg) scaleX(-1) }
+#game:not([data-view="cab"]) .trim {display:none}
+.smoke {
+  color:white;
+  background:#0b2137da;
+  border:1px solid #daf5ff44;
+  box-shadow:0 3px 10px #11212f2c,inset 0 1px 0 #fff1;
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+}
+.smoke { display:inline-flex; height:44px; align-items:center; border-radius:14px; font-size:15px; font-weight:600 }
+.dial-scale { width:100%;height:100%;overflow:visible }
+#speed-arc { filter:drop-shadow(0 1px 4px #2cd5ff80) }
+#speed-pointer { filter:drop-shadow(0 0 3px #30d8ff88) }
+.readout {
+  position:absolute;top:31.6%;left:0;right:0; display:grid; justify-items:center;line-height:1.04;
+}
+.readout strong { font:600 min(34cqh,32cqw)/1 var(--number);letter-spacing:-.022em;color:#fcfdff;font-variant-numeric:tabular-nums }
+.readout small { font-size:min(8.35cqh,8.35cqw);font-weight:550;margin-top:.18em;color:#bed3e5 }
+.drive-state { position:absolute;bottom:8.4%;left:0;right:0;display:flex;align-items:center;justify-content:center;gap:7px;font-size:clamp(12px,7cqh,16px);font-weight:650;color:#5ae7c0 }
+.drive-state:before,.door-light i { content:"";width:7px;height:7px;background:currentColor;display:inline-block;border-radius:50%;box-shadow:0 0 10px #4bd8b999 }
+.urgent .drive-state { color:#ff8a7f }
+.station {min-width:0;flex:1; position:relative;display:grid;justify-items:center;align-content:center;gap:clamp(3px,.62vh,9px);font-size:clamp(12px,1.02vw,19px);font-weight:550;color:#b1c6da}
+.station span {max-width:97%;text-overflow:ellipsis;overflow:hidden}
+.station i {z-index:1;display:grid;place-items:center;width:13px;height:13px;border-radius:50%;background:#0e2136;border:3px solid #87a3bb; box-shadow:0 0 0 2px #0e2136}
+.station:not(:last-child):before {content:'';position:absolute;top:5px;left:50%;width:100%;height:3.5px;background:#48647e}
+.station.past:before { background:var(--line) }
+.station.current:before { background:linear-gradient(to right,var(--line) var(--progress),#5b7189 var(--progress)) }
+.station.current i {border-color:#fff; background:var(--line);box-shadow:0 0 0 3px var(--line);transform:scale(1.02)}
+.station.upcoming i { border-color:#e4f3ff;background:#649aba }
+.station.current,.station.upcoming { color:#fff;font-weight:650 }
+.station.past {opacity:.77}

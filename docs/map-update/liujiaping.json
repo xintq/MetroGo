@@ -1,0 +1,80 @@
+[
+  {
+    "id": "cq6",
+    "tracks": [
+      -19.56,
+      -2.51,
+      2.51,
+      19.56
+    ],
+    "islandWidth": 13.91,
+    "samples": 1204,
+    "doors": 48,
+    "piers": 36,
+    "axisError": 0.00588,
+    "doorError": 0,
+    "openings": 2,
+    "parts": 637,
+    "streets": [
+      {
+        "number": 1351,
+        "probes": 6721,
+        "clearance": 8.278
+      },
+      {
+        "number": 2870,
+        "probes": 6644,
+        "clearance": null
+      },
+      {
+        "number": 3010,
+        "probes": 6600,
+        "clearance": 5.27
+      },
+      {
+        "number": 3011,
+        "probes": 6611,
+        "clearance": 6.928
+      }
+    ]
+  },
+  {
+    "id": "cq6b",
+    "tracks": [
+      -19.56,
+      -2.51,
+      2.51,
+      19.56
+    ],
+    "islandWidth": 13.91,
+    "samples": 1204,
+    "doors": 48,
+    "piers": 44,
+    "axisError": 0.00553,
+    "doorError": 0,
+    "openings": 2,
+    "parts": 551,
+    "streets": [
+      {
+        "number": 113,
+        "probes": 7975,
+        "clearance": 7.552
+      },
+      {
+        "number": 466,
+        "probes": 8932,
+        "clearance": null
+      },
+      {
+        "number": 334,
+        "probes": 6600,
+        "clearance": 5.443
+      },
+      {
+        "number": 335,
+        "probes": 6611,
+        "clearance": 5.629
+      }
+    ]
+  }
+]

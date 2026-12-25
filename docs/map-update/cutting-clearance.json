@@ -1,0 +1,623 @@
+{
+  "summary": {
+    "cuts": 25,
+    "directions": 50,
+    "samples": 282560,
+    "clipped": 7808,
+    "intrusions": 0
+  },
+  "rows": [
+    {
+      "id": "qd11",
+      "range": [
+        4827,
+        5043
+      ],
+      "back": false,
+      "samples": 6856,
+      "clipped": 0,
+      "low": -10.153,
+      "high": -8.421
+    },
+    {
+      "id": "qd11",
+      "range": [
+        4827,
+        5043
+      ],
+      "back": true,
+      "samples": 6856,
+      "clipped": 0,
+      "low": -10.153,
+      "high": -8.421
+    },
+    {
+      "id": "cq2",
+      "range": [
+        8217.9,
+        8334
+      ],
+      "back": false,
+      "samples": 3712,
+      "clipped": 0,
+      "low": -6.534,
+      "high": -2.291
+    },
+    {
+      "id": "cq2",
+      "range": [
+        8217.9,
+        8334
+      ],
+      "back": true,
+      "samples": 3712,
+      "clipped": 0,
+      "low": -6.534,
+      "high": -2.291
+    },
+    {
+      "id": "cq3",
+      "range": [
+        32288.7,
+        32474
+      ],
+      "back": false,
+      "samples": 5928,
+      "clipped": 0,
+      "low": -4.311,
+      "high": -2.545
+    },
+    {
+      "id": "cq3",
+      "range": [
+        32288.7,
+        32474
+      ],
+      "back": true,
+      "samples": 5928,
+      "clipped": 0,
+      "low": -4.311,
+      "high": -2.545
+    },
+    {
+      "id": "cq6",
+      "range": [
+        47108.4,
+        47230.3
+      ],
+      "back": false,
+      "samples": 3904,
+      "clipped": 3904,
+      "low": 1.597,
+      "high": 3.301,
+      "paired": {
+        "walls": 60,
+        "faces": 942,
+        "minMargin": 0.334,
+        "maxGrade": 0.038012
+      }
+    },
+    {
+      "id": "cq6",
+      "range": [
+        47108.4,
+        47230.3
+      ],
+      "back": true,
+      "samples": 3904,
+      "clipped": 3904,
+      "low": 1.597,
+      "high": 3.301,
+      "paired": {
+        "walls": 62,
+        "faces": 942,
+        "minMargin": 0.284,
+        "maxGrade": 0.038029
+      }
+    },
+    {
+      "id": "cq9",
+      "range": [
+        17852,
+        17990
+      ],
+      "back": false,
+      "samples": 4400,
+      "clipped": 0,
+      "low": -8.191,
+      "high": -2.231
+    },
+    {
+      "id": "cq9",
+      "range": [
+        17852,
+        17990
+      ],
+      "back": true,
+      "samples": 4400,
+      "clipped": 0,
+      "low": -8.191,
+      "high": -2.231
+    },
+    {
+      "id": "cqloop",
+      "range": [
+        33504,
+        33517
+      ],
+      "back": false,
+      "samples": 416,
+      "clipped": 0,
+      "low": -3.031,
+      "high": -2.029
+    },
+    {
+      "id": "cqloop",
+      "range": [
+        33504,
+        33517
+      ],
+      "back": true,
+      "samples": 416,
+      "clipped": 0,
+      "low": -3.031,
+      "high": -2.029
+    },
+    {
+      "id": "cqloop",
+      "range": [
+        33563,
+        33641
+      ],
+      "back": false,
+      "samples": 2496,
+      "clipped": 0,
+      "low": -3.085,
+      "high": -1.894
+    },
+    {
+      "id": "cqloop",
+      "range": [
+        33563,
+        33641
+      ],
+      "back": true,
+      "samples": 2496,
+      "clipped": 0,
+      "low": -3.085,
+      "high": -1.894
+    },
+    {
+      "id": "cqloop",
+      "range": [
+        33816,
+        33958
+      ],
+      "back": false,
+      "samples": 4528,
+      "clipped": 0,
+      "low": -5.271,
+      "high": -1.369
+    },
+    {
+      "id": "cqloop",
+      "range": [
+        33816,
+        33958
+      ],
+      "back": true,
+      "samples": 4528,
+      "clipped": 0,
+      "low": -5.271,
+      "high": -1.369
+    },
+    {
+      "id": "cqjt",
+      "range": [
+        1709,
+        1859
+      ],
+      "back": false,
+      "samples": 4776,
+      "clipped": 0,
+      "low": -10.129,
+      "high": -1.334
+    },
+    {
+      "id": "cqjt",
+      "range": [
+        1709,
+        1859
+      ],
+      "back": true,
+      "samples": 4776,
+      "clipped": 0,
+      "low": -10.129,
+      "high": -1.334
+    },
+    {
+      "id": "cqjt",
+      "range": [
+        10430,
+        10597
+      ],
+      "back": false,
+      "samples": 5344,
+      "clipped": 0,
+      "low": -9.485,
+      "high": -1.352
+    },
+    {
+      "id": "cqjt",
+      "range": [
+        10430,
+        10597
+      ],
+      "back": true,
+      "samples": 5344,
+      "clipped": 0,
+      "low": -9.485,
+      "high": -1.352
+    },
+    {
+      "id": "cqjt",
+      "range": [
+        10930,
+        11298
+      ],
+      "back": false,
+      "samples": 11776,
+      "clipped": 0,
+      "low": -5.186,
+      "high": -0.307
+    },
+    {
+      "id": "cqjt",
+      "range": [
+        10930,
+        11298
+      ],
+      "back": true,
+      "samples": 11776,
+      "clipped": 0,
+      "low": -5.186,
+      "high": -0.307
+    },
+    {
+      "id": "cqjt",
+      "range": [
+        19887,
+        19916
+      ],
+      "back": false,
+      "samples": 928,
+      "clipped": 0,
+      "low": -3.914,
+      "high": -2.296
+    },
+    {
+      "id": "cqjt",
+      "range": [
+        19887,
+        19916
+      ],
+      "back": true,
+      "samples": 928,
+      "clipped": 0,
+      "low": -3.914,
+      "high": -2.296
+    },
+    {
+      "id": "cqjt",
+      "range": [
+        23182,
+        23385
+      ],
+      "back": false,
+      "samples": 6496,
+      "clipped": 0,
+      "low": -7.457,
+      "high": -4.278
+    },
+    {
+      "id": "cqjt",
+      "range": [
+        23182,
+        23385
+      ],
+      "back": true,
+      "samples": 6496,
+      "clipped": 0,
+      "low": -7.457,
+      "high": -4.278
+    },
+    {
+      "id": "cqjt",
+      "range": [
+        23695,
+        23819
+      ],
+      "back": false,
+      "samples": 3968,
+      "clipped": 0,
+      "low": -8.722,
+      "high": -6.315
+    },
+    {
+      "id": "cqjt",
+      "range": [
+        23695,
+        23819
+      ],
+      "back": true,
+      "samples": 3968,
+      "clipped": 0,
+      "low": -8.722,
+      "high": -6.315
+    },
+    {
+      "id": "cqbt",
+      "range": [
+        2678,
+        2795
+      ],
+      "back": false,
+      "samples": 3744,
+      "clipped": 0,
+      "low": -2.114,
+      "high": -1.191
+    },
+    {
+      "id": "cqbt",
+      "range": [
+        2678,
+        2795
+      ],
+      "back": true,
+      "samples": 3744,
+      "clipped": 0,
+      "low": -2.114,
+      "high": -1.191
+    },
+    {
+      "id": "cqbt",
+      "range": [
+        2980,
+        3114
+      ],
+      "back": false,
+      "samples": 4272,
+      "clipped": 0,
+      "low": -12.021,
+      "high": -1.199
+    },
+    {
+      "id": "cqbt",
+      "range": [
+        2980,
+        3114
+      ],
+      "back": true,
+      "samples": 4272,
+      "clipped": 0,
+      "low": -12.021,
+      "high": -1.199
+    },
+    {
+      "id": "cqbt",
+      "range": [
+        4895,
+        5007
+      ],
+      "back": false,
+      "samples": 3584,
+      "clipped": 0,
+      "low": -7.704,
+      "high": -1.75
+    },
+    {
+      "id": "cqbt",
+      "range": [
+        4895,
+        5007
+      ],
+      "back": true,
+      "samples": 3584,
+      "clipped": 0,
+      "low": -7.704,
+      "high": -1.75
+    },
+    {
+      "id": "cqbt",
+      "range": [
+        5525,
+        5650
+      ],
+      "back": false,
+      "samples": 4000,
+      "clipped": 0,
+      "low": -4.027,
+      "high": -0.753
+    },
+    {
+      "id": "cqbt",
+      "range": [
+        5525,
+        5650
+      ],
+      "back": true,
+      "samples": 4000,
+      "clipped": 0,
+      "low": -4.027,
+      "high": -0.753
+    },
+    {
+      "id": "cqbt",
+      "range": [
+        6949,
+        7044
+      ],
+      "back": false,
+      "samples": 3032,
+      "clipped": 0,
+      "low": -11.632,
+      "high": -1.816
+    },
+    {
+      "id": "cqbt",
+      "range": [
+        6949,
+        7044
+      ],
+      "back": true,
+      "samples": 3032,
+      "clipped": 0,
+      "low": -11.632,
+      "high": -1.816
+    },
+    {
+      "id": "cqbt",
+      "range": [
+        25568,
+        25649
+      ],
+      "back": false,
+      "samples": 2576,
+      "clipped": 0,
+      "low": -8.216,
+      "high": -2.203
+    },
+    {
+      "id": "cqbt",
+      "range": [
+        25568,
+        25649
+      ],
+      "back": true,
+      "samples": 2576,
+      "clipped": 0,
+      "low": -8.216,
+      "high": -2.203
+    },
+    {
+      "id": "cqbt",
+      "range": [
+        25982,
+        26141
+      ],
+      "back": false,
+      "samples": 5088,
+      "clipped": 0,
+      "low": -7.499,
+      "high": -1.894
+    },
+    {
+      "id": "cqbt",
+      "range": [
+        25982,
+        26141
+      ],
+      "back": true,
+      "samples": 5088,
+      "clipped": 0,
+      "low": -7.499,
+      "high": -1.894
+    },
+    {
+      "id": "cqbt",
+      "range": [
+        26210,
+        26677
+      ],
+      "back": false,
+      "samples": 14944,
+      "clipped": 0,
+      "low": -10.551,
+      "high": -1.434
+    },
+    {
+      "id": "cqbt",
+      "range": [
+        26210,
+        26677
+      ],
+      "back": true,
+      "samples": 14944,
+      "clipped": 0,
+      "low": -10.551,
+      "high": -1.434
+    },
+    {
+      "id": "cqbt",
+      "range": [
+        26777,
+        27497
+      ],
+      "back": false,
+      "samples": 23040,
+      "clipped": 0,
+      "low": -11.894,
+      "high": -0.743
+    },
+    {
+      "id": "cqbt",
+      "range": [
+        26777,
+        27497
+      ],
+      "back": true,
+      "samples": 23040,
+      "clipped": 0,
+      "low": -11.894,
+      "high": -0.743
+    },
+    {
+      "id": "cqbt",
+      "range": [
+        29036,
+        29165
+      ],
+      "back": false,
+      "samples": 4112,
+      "clipped": 0,
+      "low": -10.835,
+      "high": -1.657
+    },
+    {
+      "id": "cqbt",
+      "range": [
+        29036,
+        29165
+      ],
+      "back": true,
+      "samples": 4112,
+      "clipped": 0,
+      "low": -10.835,
+      "high": -1.657
+    },
+    {
+      "id": "cqbt",
+      "range": [
+        29516,
+        29746
+      ],
+      "back": false,
+      "samples": 7360,
+      "clipped": 0,
+      "low": -5.31,
+      "high": -0.547
+    },
+    {
+      "id": "cqbt",
+      "range": [
+        29516,
+        29746
+      ],
+      "back": true,
+      "samples": 7360,
+      "clipped": 0,
+      "low": -5.31,
+      "high": -0.547
+    }
+  ]
+}

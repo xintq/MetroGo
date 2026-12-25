@@ -1,0 +1,136 @@
+/* 主令控制器。手柄刻度、触控轨道和指针使用相同的止挡范围。 */
+.power-housing {
+  container:master / size;
+  display:grid;grid-template-columns:minmax(0,1.94fr) minmax(0,1fr);gap:clamp(7px,.86vw,17px);
+  padding:clamp(6px,.67vw,13px);
+  background:linear-gradient(112deg,#596c7a,#394b5a 18%,#465969 79%,#344859);
+}
+.master-plate,.aux-plate {min-width:0;min-height:0;position:relative}
+.master-plate {
+  border-radius:9px;display:grid;grid-template-columns:32% auto;
+  background:linear-gradient(90deg,#17222d,#212f3d 39%,#151f29 80%,#101922);
+  box-shadow:inset 0 2px 6px #000b,0 1px 1px #98a9b5,0 -1px 2px #07111b;
+}
+.master-plate:after,.master-plate:before {
+  content:"";position:absolute;right:5px;pointer-events:none;width:7px;height:7px;border-radius:50%;
+  background:linear-gradient(125deg,#d2d6d6,#748591 42%,#0d151c 45% 57%,#778591 60%,#c2cacd);
+  box-shadow:0 1px 2px black;
+}
+.master-plate:before {top:5px}
+.master-plate:after {bottom:5px}
+.detent-labels {display:grid;grid-template-rows:1fr .74fr 1fr;gap:3px;padding:6px 0 6px 5px}
+.detent-labels button {
+  position:relative;display:flex;flex-direction:column;gap:3px;
+  min-height:0;white-space:nowrap;line-height:1.04;
+  font-size:clamp(13px,min(5cqw,8.4cqh),20px);font-weight:655;
+  border-radius:5px;box-shadow:inset 2px 0 currentColor;
+  background:linear-gradient(90deg,#ffffff0f,transparent);
+}
+.detent-labels button:hover {background:#94cfff18}
+.detent-labels kbd {height:16px;font-size:12px;color:#c7d7e5;background:#0d1924;box-shadow:inset 0 1px 1px #000a,0 1px #7f98aa55}
+.brake {color:#ff9978}
+.coast {color:#f4f9ff}
+.accelerate {color:#5cebc6}
+.lever {
+  --offset:11.5%;--pos:50%;
+  position:relative;min-width:0;min-height:0;isolation:isolate;
+}
+.slot {
+  position:absolute;border-radius:200px;
+  width:19%;top:5%;bottom:5%;left:58%;transform:translateX(-50%);
+  background:linear-gradient(90deg,#364652 2%,#0a1018 10%,#05090d 22% 78%,#0a1119 90%,#445365);
+  box-shadow:inset 2px 3px 4px #000c,0 1px 2px #dce5eb6e,0 0 0 3px #101822,0 1px 0 4px #45515b;
+}
+.ticks {
+  position:absolute;top:var(--offset);bottom:var(--offset);left:0;width:29%;
+  display:flex;flex-direction:column;justify-content:space-between;pointer-events:none;
+}
+.tick {
+  height:0;width:100%;display:flex;align-items:center;justify-content:flex-end;gap:3px;
+  color:#f9ad93;font:600 clamp(11px,8cqh,20px)/1 var(--number);
+}
+.tick:after {content:"";height:1.4px;width:24%;background:currentColor;opacity:.72}
+.tick.n4 {color:#ecf0f3}
+.tick.n4~.tick {color:#7fe4cb}
+.tick.selected {font-weight:700;color:white;text-shadow:0 0 7px currentColor}
+.tick.selected:after {height:3px;box-shadow:0 0 6px currentColor}
+.pointer {
+  position:absolute;z-index:2;left:29%;width:11%;height:clamp(7px,5cqh,14px);
+  top:calc(var(--offset) + var(--pos)*.77);transform:translateY(-50%);
+  background:#ffdf72;clip-path:polygon(0 50%,100% 0,100% 100%);pointer-events:none;
+}
+#handle {position:absolute;inset:0 0 0 22%;width:78%;height:100%;pointer-events:none}
+#power {
+  position:absolute;inset:calc(var(--offset) - 8px) 0;
+  height:calc(100% - var(--offset)*2 + 16px);width:100%;margin:0;
+  cursor:ns-resize;opacity:0;touch-action:none;writing-mode:vertical-lr;direction:ltr;
+  appearance:none;-webkit-appearance:none;
+}
+#power::-webkit-slider-thumb {appearance:none;-webkit-appearance:none;width:100%;height:16px}
+#power::-moz-range-thumb {width:100%;height:16px}
+.lever:has(:focus-visible) {outline:2px solid #6ac4ff;border-radius:6px}
+.aux-plate {display:grid;grid-template-rows:18% 25% 1fr;gap:3.5%;justify-items:center;align-items:center}
+.notch-window {
+  align-self:stretch;width:100%;display:grid;place-items:center;white-space:nowrap;
+  line-height:1.18;border-radius:5px;background:#0b1a25;box-shadow:inset 0 2px 4px #000a,0 1px #93a6b0;
+  font-size:clamp(11px,min(5.4cqw,9cqh),20px);color:#e8f6ff;
+}
+[data-notch="power"] #notch {color:#65f0c4}
+[data-notch="brake"] #notch {color:#ffab87}
+.wiper-key {
+  align-self:stretch;width:100%;display:flex;align-items:center;gap:5px;
+  font-size:clamp(11px,min(4.1cqw,7.9cqh),17px);font-weight:600;
+  border-radius:7px;color:#f1f8ff;background:linear-gradient(#36475b,#243443);
+  box-shadow:inset 0 1px 1px #a8c0d0,0 2px 1px #101a26,0 0 0 2px #1c2633;
+}
+.wiper-key svg {width:1.28em;height:1.28em}
+#wiper-mode {font-size:.92em;color:#a6e2fc}
+#wiper-mode:before {content:"";display:inline-block;width:.44em;height:.44em;margin:0 .28em .14em 0;border-radius:50%;background:currentColor;box-shadow:0 0 4px currentColor}
+[data-wipers="off"] #wiper-mode:before {background:#667380;box-shadow:none}
+[data-wipers="off"] #wiper-mode {color:#d5e0e9}
+#game[data-view="cab"]:has(#glass-notice:not([hidden])) #wiper-mode {color:#ffd27b}
+#game[data-view="cab"]:has(#glass-notice:not([hidden])) #wiper-mode:before {background:currentColor;box-shadow:0 0 5px #ffae3c}
+[data-wipers="on"] #wiper-mode,.wiping .wiper-key svg {color:#7cf4cb;filter:drop-shadow(0 0 3px #149871)}
+.wiper-key:hover,[data-action="emergency"]:hover {filter:brightness(1.13)}
+[data-action="emergency"] {width:100%;height:100%;flex-direction:column;gap:4px;border-radius:9px;font-size:clamp(10px,min(4.25cqw,7cqh),17px);line-height:1}
+[data-action="emergency"] b {color:#fff3e0;font-weight:650;text-shadow:0 1px 2px #06141c}
+.emergency-cap {
+  position:relative;width:min(22cqw,36cqh);aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle,#343437 54%,#edbb2c 55%,#ffd550 67%,#9f7014 70%);
+  box-shadow:0 1px 0 2px #191f23,0 2px 1px 2px #94a8b4,inset 0 -2px 2px #9f6822;
+}
+.emergency-cap:before {
+  content:"";position:absolute;inset:8% 11% 14%;border-radius:50%;
+  background:radial-gradient(ellipse at 38% 23%,#ff6656,#ed3024 37%,#cc140b 80%,#920802);
+  box-shadow:inset 0 2px 1px #ffdaccac,inset 0 -2px #a6100b,0 3px 0 #700806,0 5px 4px #260700c7;
+}
+.emergency-cap:after {content:"";position:absolute;inset:22% 25% 28%;border-radius:50%;box-shadow:inset 0 1px 2px #f8b1a65c,0 1px #800c0759}
+.urgent .emergency-cap:before,[data-action="emergency"]:active .emergency-cap:before {transform:translateY(3px);box-shadow:0 0 12px #ff392f}
+@container master (max-height:160px) {
+  .detent-labels kbd {display:none}
+}
+@container master (max-width:310px) {
+  .wiper-key {gap:4px}
+  .wiper-key svg,#wiper-mode:before {display:none}
+  .detent-labels kbd {display:none}
+}
+@container master (max-width:220px) {
+  .power-housing .detent-labels {padding:6px 0 6px 3px}
+  .detent-labels button {font-size:11px}
+  .tick {font-size:11px;gap:1px}
+  .notch-window {font-size:clamp(10.5px,6.45cqw,12px)}
+  .wiper-key {font-size:clamp(10px,6cqw,12px);gap:3px;line-height:1.02;min-height:24px}
+  #wiper-mode {font-size:1em}
+  .aux-plate {grid-template-rows:18% max(25%,24px) minmax(0,1fr);gap:5%}
+  [data-action="emergency"] {font-size:10px;gap:2px}
+  .master-plate:before,.master-plate:after {width:4px;height:4px;right:3px}
+}
+@container master (max-height:97px) {
+  /* 紧凑台保留全部九条刻线，隔档标字。上方小窗同步显示所选档位。 */
+  .tick {font-size:12px}
+  .tick:nth-child(even) {font-size:0}
+  .aux-plate {grid-template-rows:18% max(29%,24px) minmax(0,1fr);gap:clamp(4px,6cqh,6px)}
+  [data-action="emergency"] {min-height:0;flex-direction:row;gap:5px}
+  [data-action="emergency"] b {white-space:normal;width:2em;line-height:1.05}
+  .emergency-cap {width:min(14cqw,29cqh)}
+}

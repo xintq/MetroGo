@@ -1,0 +1,346 @@
+{
+  "line": "dl12",
+  "summary": {
+    "trees": 1013346,
+    "pines": 783487,
+    "percent": 77.32
+  },
+  "sections": [
+    {
+      "from": "河口",
+      "to": "蔡大岭",
+      "left": {
+        "55": {
+          "trees": 305,
+          "pines": 255,
+          "percent": 83.61
+        },
+        "170": {
+          "trees": 2087,
+          "pines": 1810,
+          "percent": 86.73
+        },
+        "415": {
+          "trees": 5744,
+          "pines": 4801,
+          "percent": 83.58
+        },
+        "1115": {
+          "trees": 12984,
+          "pines": 10247,
+          "percent": 78.92
+        }
+      },
+      "right": {
+        "55": {
+          "trees": 204,
+          "pines": 173,
+          "percent": 84.8
+        },
+        "170": {
+          "trees": 1134,
+          "pines": 979,
+          "percent": 86.33
+        },
+        "415": {
+          "trees": 5697,
+          "pines": 4717,
+          "percent": 82.8
+        },
+        "1115": {
+          "trees": 12732,
+          "pines": 9937,
+          "percent": 78.05
+        }
+      }
+    },
+    {
+      "from": "蔡大岭",
+      "to": "黄泥川",
+      "left": {
+        "55": {
+          "trees": 1320,
+          "pines": 1137,
+          "percent": 86.14
+        },
+        "170": {
+          "trees": 5037,
+          "pines": 4407,
+          "percent": 87.49
+        },
+        "415": {
+          "trees": 16999,
+          "pines": 14185,
+          "percent": 83.45
+        },
+        "1115": {
+          "trees": 49679,
+          "pines": 38514,
+          "percent": 77.53
+        }
+      },
+      "right": {
+        "55": {
+          "trees": 1066,
+          "pines": 900,
+          "percent": 84.43
+        },
+        "170": {
+          "trees": 5088,
+          "pines": 4388,
+          "percent": 86.24
+        },
+        "415": {
+          "trees": 16273,
+          "pines": 13372,
+          "percent": 82.17
+        },
+        "1115": {
+          "trees": 50521,
+          "pines": 38912,
+          "percent": 77.02
+        }
+      }
+    },
+    {
+      "from": "黄泥川",
+      "to": "龙王塘",
+      "left": {
+        "55": {
+          "trees": 975,
+          "pines": 868,
+          "percent": 89.03
+        },
+        "170": {
+          "trees": 3564,
+          "pines": 3144,
+          "percent": 88.22
+        },
+        "415": {
+          "trees": 14450,
+          "pines": 11724,
+          "percent": 81.13
+        },
+        "1115": {
+          "trees": 74654,
+          "pines": 56826,
+          "percent": 76.12
+        }
+      },
+      "right": {
+        "55": {
+          "trees": 1388,
+          "pines": 1234,
+          "percent": 88.9
+        },
+        "170": {
+          "trees": 6260,
+          "pines": 5499,
+          "percent": 87.84
+        },
+        "415": {
+          "trees": 17103,
+          "pines": 14473,
+          "percent": 84.62
+        },
+        "1115": {
+          "trees": 52205,
+          "pines": 40708,
+          "percent": 77.98
+        }
+      }
+    },
+    {
+      "from": "龙王塘",
+      "to": "塔河湾",
+      "left": {
+        "55": {
+          "trees": 2628,
+          "pines": 2277,
+          "percent": 86.64
+        },
+        "170": {
+          "trees": 9809,
+          "pines": 8535,
+          "percent": 87.01
+        },
+        "415": {
+          "trees": 25922,
+          "pines": 21672,
+          "percent": 83.6
+        },
+        "1115": {
+          "trees": 59497,
+          "pines": 46646,
+          "percent": 78.4
+        }
+      },
+      "right": {
+        "55": {
+          "trees": 922,
+          "pines": 810,
+          "percent": 87.85
+        },
+        "170": {
+          "trees": 6467,
+          "pines": 5655,
+          "percent": 87.44
+        },
+        "415": {
+          "trees": 23556,
+          "pines": 19442,
+          "percent": 82.54
+        },
+        "1115": {
+          "trees": 82525,
+          "pines": 63429,
+          "percent": 76.86
+        }
+      }
+    },
+    {
+      "from": "塔河湾",
+      "to": "旅顺",
+      "left": {
+        "55": {
+          "trees": 2648,
+          "pines": 2282,
+          "percent": 86.18
+        },
+        "170": {
+          "trees": 8448,
+          "pines": 7349,
+          "percent": 86.99
+        },
+        "415": {
+          "trees": 27404,
+          "pines": 22734,
+          "percent": 82.96
+        },
+        "1115": {
+          "trees": 100300,
+          "pines": 77062,
+          "percent": 76.83
+        }
+      },
+      "right": {
+        "55": {
+          "trees": 1942,
+          "pines": 1689,
+          "percent": 86.97
+        },
+        "170": {
+          "trees": 6427,
+          "pines": 5600,
+          "percent": 87.13
+        },
+        "415": {
+          "trees": 20334,
+          "pines": 16889,
+          "percent": 83.06
+        },
+        "1115": {
+          "trees": 71615,
+          "pines": 54925,
+          "percent": 76.69
+        }
+      }
+    },
+    {
+      "from": "旅顺",
+      "to": "铁山",
+      "left": {
+        "55": {
+          "trees": 1213,
+          "pines": 1043,
+          "percent": 85.99
+        },
+        "170": {
+          "trees": 6558,
+          "pines": 5700,
+          "percent": 86.92
+        },
+        "415": {
+          "trees": 28237,
+          "pines": 23291,
+          "percent": 82.48
+        },
+        "1115": {
+          "trees": 88415,
+          "pines": 68144,
+          "percent": 77.07
+        }
+      },
+      "right": {
+        "55": {
+          "trees": 2681,
+          "pines": 2339,
+          "percent": 87.24
+        },
+        "170": {
+          "trees": 9040,
+          "pines": 7878,
+          "percent": 87.15
+        },
+        "415": {
+          "trees": 24626,
+          "pines": 20259,
+          "percent": 82.27
+        },
+        "1115": {
+          "trees": 91653,
+          "pines": 70465,
+          "percent": 76.88
+        }
+      }
+    },
+    {
+      "from": "铁山",
+      "to": "旅顺新港",
+      "left": {
+        "55": {
+          "trees": 370,
+          "pines": 316,
+          "percent": 85.41
+        },
+        "170": {
+          "trees": 1044,
+          "pines": 906,
+          "percent": 86.78
+        },
+        "415": {
+          "trees": 2135,
+          "pines": 1815,
+          "percent": 85.01
+        },
+        "1115": {
+          "trees": 12467,
+          "pines": 9549,
+          "percent": 76.59
+        }
+      },
+      "right": {
+        "55": {
+          "trees": 282,
+          "pines": 232,
+          "percent": 82.27
+        },
+        "170": {
+          "trees": 1181,
+          "pines": 1019,
+          "percent": 86.28
+        },
+        "415": {
+          "trees": 4756,
+          "pines": 3907,
+          "percent": 82.15
+        },
+        "1115": {
+          "trees": 9002,
+          "pines": 7048,
+          "percent": 78.29
+        }
+      }
+    }
+  ]
+}

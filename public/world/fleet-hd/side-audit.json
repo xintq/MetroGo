@@ -1,0 +1,666 @@
+{
+  "dl12-cab": {
+    "source": [
+      380,
+      400
+    ],
+    "output": [
+      1045,
+      1100
+    ],
+    "bytes": 146088,
+    "edit": "reuse",
+    "meanTransfer": 0.455,
+    "lumaNcc": 0.9878,
+    "edgeNcc": 0.9286,
+    "corners": 342,
+    "shiftPx": [
+      0.38,
+      1.7
+    ],
+    "sharpness": [
+      1.16,
+      2.022
+    ]
+  },
+  "dl12-door": {
+    "source": [
+      300,
+      400
+    ],
+    "output": [
+      816,
+      1088
+    ],
+    "bytes": 113248,
+    "edit": "reuse",
+    "meanTransfer": 0.526,
+    "lumaNcc": 0.9899,
+    "edgeNcc": 0.9344,
+    "corners": 259,
+    "shiftPx": [
+      0.3,
+      1.43
+    ],
+    "sharpness": [
+      1.533,
+      2.525
+    ]
+  },
+  "dl12-window": {
+    "source": [
+      496,
+      400
+    ],
+    "output": [
+      1116,
+      900
+    ],
+    "bytes": 144508,
+    "edit": "reuse",
+    "meanTransfer": 0.555,
+    "lumaNcc": 0.9917,
+    "edgeNcc": 0.9296,
+    "corners": 319,
+    "shiftPx": [
+      0.25,
+      0.9
+    ],
+    "sharpness": [
+      1.127,
+      2.025
+    ]
+  },
+  "dl12-window-number": {
+    "source": [
+      496,
+      400
+    ],
+    "output": [
+      1116,
+      900
+    ],
+    "bytes": 148040,
+    "edit": "reuse-number-base",
+    "meanTransfer": 0.555,
+    "lumaNcc": 0.9919,
+    "edgeNcc": 0.9392,
+    "corners": 380,
+    "shiftPx": [
+      0.21,
+      0.8
+    ],
+    "sharpness": [
+      1.214,
+      2.119
+    ],
+    "numberNcc": 0.9976
+  },
+  "dl13-door": {
+    "source": [
+      160,
+      320
+    ],
+    "output": [
+      544,
+      1088
+    ],
+    "bytes": 95792,
+    "edit": "new",
+    "meanTransfer": 0.209,
+    "lumaNcc": 0.993,
+    "edgeNcc": 0.8712,
+    "corners": 550,
+    "shiftPx": [
+      0.26,
+      0.9
+    ],
+    "sharpness": [
+      0.669,
+      1.434
+    ]
+  },
+  "dl13-window": {
+    "source": [
+      288,
+      320
+    ],
+    "output": [
+      981,
+      1090
+    ],
+    "bytes": 157748,
+    "edit": "new",
+    "meanTransfer": 0.2,
+    "lumaNcc": 0.9913,
+    "edgeNcc": 0.896,
+    "corners": 495,
+    "shiftPx": [
+      0.34,
+      1.39
+    ],
+    "sharpness": [
+      0.484,
+      1.023
+    ]
+  },
+  "dl2-cab-door": {
+    "source": [
+      162,
+      416
+    ],
+    "output": [
+      486,
+      1248
+    ],
+    "bytes": 78424,
+    "edit": "new",
+    "meanTransfer": 0.284,
+    "lumaNcc": 0.985,
+    "edgeNcc": 0.8694,
+    "corners": 466,
+    "shiftPx": [
+      0.45,
+      1.63
+    ],
+    "sharpness": [
+      0.649,
+      1.64
+    ]
+  },
+  "dl2-cab-wall": {
+    "source": [
+      278,
+      485
+    ],
+    "output": [
+      834,
+      1455
+    ],
+    "bytes": 53640,
+    "edit": "new",
+    "meanTransfer": 0.037,
+    "lumaNcc": 0.9977,
+    "edgeNcc": 0.8887,
+    "corners": 208,
+    "shiftPx": [
+      0.18,
+      1.5
+    ],
+    "sharpness": [
+      0.172,
+      0.356
+    ],
+    "markingNcc": [
+      0.9993
+    ]
+  },
+  "dl2-door": {
+    "source": [
+      284,
+      416
+    ],
+    "output": [
+      781,
+      1144
+    ],
+    "bytes": 96990,
+    "edit": "new",
+    "meanTransfer": 0.178,
+    "lumaNcc": 0.9929,
+    "edgeNcc": 0.895,
+    "corners": 505,
+    "shiftPx": [
+      0.42,
+      1.46
+    ],
+    "sharpness": [
+      0.435,
+      0.928
+    ]
+  },
+  "dl2-window": {
+    "source": [
+      568,
+      485
+    ],
+    "output": [
+      1136,
+      970
+    ],
+    "bytes": 92060,
+    "edit": "new",
+    "meanTransfer": 0.134,
+    "lumaNcc": 0.9927,
+    "edgeNcc": 0.9053,
+    "corners": 213,
+    "shiftPx": [
+      0.23,
+      1.15
+    ],
+    "sharpness": [
+      0.402,
+      0.84
+    ],
+    "markingNcc": [
+      0.9995,
+      0.9989
+    ]
+  },
+  "dl3-door": {
+    "source": [
+      232,
+      384
+    ],
+    "output": [
+      667,
+      1104
+    ],
+    "bytes": 82168,
+    "edit": "reuse",
+    "meanTransfer": 0.617,
+    "lumaNcc": 0.9901,
+    "edgeNcc": 0.9467,
+    "corners": 181,
+    "shiftPx": [
+      0.48,
+      1.55
+    ],
+    "sharpness": [
+      1.244,
+      2.158
+    ]
+  },
+  "dl3-window": {
+    "source": [
+      584,
+      384
+    ],
+    "output": [
+      1095,
+      720
+    ],
+    "bytes": 79950,
+    "edit": "reuse",
+    "meanTransfer": 0.541,
+    "lumaNcc": 0.9963,
+    "edgeNcc": 0.9744,
+    "corners": 89,
+    "shiftPx": [
+      0.24,
+      0.87
+    ],
+    "sharpness": [
+      0.909,
+      1.52
+    ]
+  },
+  "qd11-door": {
+    "source": [
+      160,
+      320
+    ],
+    "output": [
+      544,
+      1088
+    ],
+    "bytes": 83828,
+    "edit": "new",
+    "meanTransfer": 0.183,
+    "lumaNcc": 0.9883,
+    "edgeNcc": 0.9178,
+    "corners": 549,
+    "shiftPx": [
+      0.19,
+      1.12
+    ],
+    "sharpness": [
+      0.719,
+      1.304
+    ]
+  },
+  "qd11-window": {
+    "source": [
+      512,
+      320
+    ],
+    "output": [
+      1088,
+      680
+    ],
+    "bytes": 136466,
+    "edit": "new",
+    "meanTransfer": 0.372,
+    "lumaNcc": 0.9777,
+    "edgeNcc": 0.9409,
+    "corners": 575,
+    "shiftPx": [
+      0.2,
+      0.8
+    ],
+    "sharpness": [
+      1.642,
+      2.671
+    ]
+  },
+  "qd13-door": {
+    "source": [
+      256,
+      480
+    ],
+    "output": [
+      584,
+      1095
+    ],
+    "bytes": 109372,
+    "edit": "new",
+    "meanTransfer": 0.125,
+    "lumaNcc": 0.9921,
+    "edgeNcc": 0.9217,
+    "corners": 563,
+    "shiftPx": [
+      0.13,
+      0.65
+    ],
+    "sharpness": [
+      0.823,
+      1.55
+    ]
+  },
+  "qd13-window": {
+    "source": [
+      480,
+      480
+    ],
+    "output": [
+      1088,
+      1088
+    ],
+    "bytes": 168826,
+    "edit": "new",
+    "meanTransfer": 0.162,
+    "lumaNcc": 0.9949,
+    "edgeNcc": 0.9311,
+    "corners": 537,
+    "shiftPx": [
+      0.19,
+      0.97
+    ],
+    "sharpness": [
+      0.671,
+      1.242
+    ]
+  },
+  "qd3-cab": {
+    "source": [
+      536,
+      420
+    ],
+    "output": [
+      1206,
+      945
+    ],
+    "bytes": 169144,
+    "edit": "new",
+    "meanTransfer": 0.513,
+    "lumaNcc": 0.9903,
+    "edgeNcc": 0.9506,
+    "corners": 545,
+    "shiftPx": [
+      0.29,
+      1.09
+    ],
+    "sharpness": [
+      1.574,
+      2.43
+    ],
+    "alphaExact": true,
+    "markingNcc": [
+      0.998,
+      0.9959
+    ]
+  },
+  "qd3-door": {
+    "source": [
+      202,
+      420
+    ],
+    "output": [
+      606,
+      1260
+    ],
+    "bytes": 103348,
+    "edit": "new",
+    "meanTransfer": 0.429,
+    "lumaNcc": 0.9895,
+    "edgeNcc": 0.9081,
+    "corners": 269,
+    "shiftPx": [
+      0.5,
+      1.94
+    ],
+    "sharpness": [
+      1.248,
+      2.337
+    ]
+  },
+  "qd3-window": {
+    "source": [
+      412,
+      420
+    ],
+    "output": [
+      1133,
+      1155
+    ],
+    "bytes": 138836,
+    "edit": "new",
+    "meanTransfer": 0.257,
+    "lumaNcc": 0.9965,
+    "edgeNcc": 0.9444,
+    "corners": 370,
+    "shiftPx": [
+      0.29,
+      1.26
+    ],
+    "sharpness": [
+      0.726,
+      1.23
+    ],
+    "markingNcc": [
+      0.9973
+    ]
+  },
+  "qd4-door": {
+    "source": [
+      336,
+      640
+    ],
+    "output": [
+      588,
+      1120
+    ],
+    "bytes": 99364,
+    "edit": "new",
+    "meanTransfer": 0.279,
+    "lumaNcc": 0.9837,
+    "edgeNcc": 0.9207,
+    "corners": 410,
+    "shiftPx": [
+      0.31,
+      1.13
+    ],
+    "sharpness": [
+      1.375,
+      2.295
+    ]
+  },
+  "qd4-window": {
+    "source": [
+      552,
+      640
+    ],
+    "output": [
+      966,
+      1120
+    ],
+    "bytes": 103930,
+    "edit": "new",
+    "meanTransfer": 0.177,
+    "lumaNcc": 0.9915,
+    "edgeNcc": 0.9202,
+    "corners": 417,
+    "shiftPx": [
+      0.34,
+      1.41
+    ],
+    "sharpness": [
+      0.814,
+      1.252
+    ]
+  },
+  "qd6-door": {
+    "source": [
+      256,
+      400
+    ],
+    "output": [
+      704,
+      1100
+    ],
+    "bytes": 118104,
+    "edit": "new",
+    "meanTransfer": 0.253,
+    "lumaNcc": 0.9934,
+    "edgeNcc": 0.8968,
+    "corners": 535,
+    "shiftPx": [
+      0.31,
+      1.21
+    ],
+    "sharpness": [
+      0.869,
+      1.624
+    ]
+  },
+  "qd6-window": {
+    "source": [
+      448,
+      400
+    ],
+    "output": [
+      1092,
+      975
+    ],
+    "bytes": 146254,
+    "edit": "new",
+    "meanTransfer": 0.203,
+    "lumaNcc": 0.9971,
+    "edgeNcc": 0.9257,
+    "corners": 473,
+    "shiftPx": [
+      0.28,
+      1.27
+    ],
+    "sharpness": [
+      0.664,
+      1.235
+    ]
+  },
+  "qd8-door": {
+    "source": [
+      224,
+      448
+    ],
+    "output": [
+      544,
+      1088
+    ],
+    "bytes": 108122,
+    "edit": "new",
+    "meanTransfer": 0.33,
+    "lumaNcc": 0.9875,
+    "edgeNcc": 0.9092,
+    "corners": 532,
+    "shiftPx": [
+      0.26,
+      1.29
+    ],
+    "sharpness": [
+      1.125,
+      2.04
+    ]
+  },
+  "qd8-window": {
+    "source": [
+      352,
+      448
+    ],
+    "output": [
+      858,
+      1092
+    ],
+    "bytes": 130546,
+    "edit": "new",
+    "meanTransfer": 0.236,
+    "lumaNcc": 0.9853,
+    "edgeNcc": 0.9226,
+    "corners": 517,
+    "shiftPx": [
+      0.22,
+      1.24
+    ],
+    "sharpness": [
+      1.125,
+      1.87
+    ]
+  },
+  "sy2-door": {
+    "source": [
+      192,
+      288
+    ],
+    "output": [
+      726,
+      1089
+    ],
+    "bytes": 103684,
+    "edit": "new",
+    "meanTransfer": 0.124,
+    "lumaNcc": 0.995,
+    "edgeNcc": 0.928,
+    "corners": 459,
+    "shiftPx": [
+      0.24,
+      1.7
+    ],
+    "sharpness": [
+      0.697,
+      1.25
+    ]
+  },
+  "sy2-window": {
+    "source": [
+      384,
+      352
+    ],
+    "output": [
+      1092,
+      1001
+    ],
+    "bytes": 170042,
+    "edit": "new",
+    "meanTransfer": 0.257,
+    "lumaNcc": 0.9961,
+    "edgeNcc": 0.9395,
+    "corners": 545,
+    "shiftPx": [
+      0.24,
+      1.04
+    ],
+    "sharpness": [
+      0.804,
+      1.454
+    ]
+  }
+}

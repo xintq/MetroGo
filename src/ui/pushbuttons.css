@@ -1,0 +1,101 @@
+/* 横向装在同一块金属底板上。每个铭牌与按钮共用一个触控区域。 */
+.service-keys {
+  container:keys / size;
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.22fr);
+  border-radius:8px;
+  min-height:0;
+  background:
+    linear-gradient(#edf4fa25,transparent 11%,transparent 87%,#06142152),
+    repeating-linear-gradient(5deg,#ffffff04 0 1px,transparent 1px 3px),
+    linear-gradient(110deg,#455a6b,#2d3f51 41%,#3e5163);
+  box-shadow:inset 0 1px #93aabb,0 -1px 1px #182632,0 2px 0 #19283a,0 3px 1px #6d8494;
+}
+.action-key {
+  --d:min(78cqh,9.3cqw,60px);
+  --light:#ebf9ff;--face:#a8bcc8;--edge:#50616b;--ink:#172731;
+  position:relative;min-width:0;min-height:0;gap:clamp(4px,1.28cqw,17px);
+  border-radius:6px;color:#f1f8ff;font-size:clamp(13px,2.52cqw,19px);
+  font-weight:650;line-height:1.04;
+}
+.action-key+.action-key:before {
+  content:"";height:65%;width:1px;position:absolute;left:0;top:17.5%;
+  background:#0f212ec9;box-shadow:1px 0 #bdcfe526;
+}
+.action-key:hover {background:#d6e8fe0c}
+.service-keys .action-key:active {transform:none}
+.engraving {display:flex;align-items:center;gap:5px;text-shadow:0 1px 1px #091725}
+.action-key kbd {
+  background:#192d3e;color:#bcd3e6;box-shadow:inset 0 1px 2px #0f1723ae,0 1px #90a6b946;
+  font-size:clamp(10px,1.72cqw,14px);height:1.46em;min-width:1.45em;padding:0 2px;border-radius:4px;
+}
+.push-ring,.rotary-ring {
+  flex:none;display:grid;place-items:center;position:relative;
+  width:var(--d);height:var(--d);border-radius:50%;
+  background:conic-gradient(from 13deg,#c8d7db,#545c65 13%,#d1d6d4 29%,#667480 39%,#3a4853 47%,#c2cacd 64%,#626b70 78%,#f3fcff 92%,#c8d7db);
+  box-shadow:0 0 0 1px #19222a,0 2px 0 1px #0a1620,0 3px 3px 1px #111d27b0,0 4px 1px 1px #b1c5d531;
+}
+.push-ring:before,.rotary-ring:before {
+  content:"";position:absolute;inset:7%;border-radius:50%;
+  background:linear-gradient(147deg,#33404a,#070f14 53%,#576674);
+  box-shadow:inset 0 1px 2px 1px #06141b,0 1px 1px #eef9ff6b;
+}
+.key-icon {
+  position:relative;display:grid;place-items:center;width:71%;height:71%;border-radius:50%;
+  transform:translateY(-5%);color:var(--ink);
+  background:
+    linear-gradient(#fff6,transparent 38%),
+    radial-gradient(ellipse at 42% 34%,var(--light),var(--face) 66%,var(--edge) 100%);
+  box-shadow:inset 0 1px 1px #fff7,inset 0 -2px 2px #03102242,0 2px 0 var(--edge),0 3px 2px #010811cc;
+  transition:transform .09s,filter .09s,box-shadow .12s;
+}
+.key-icon svg {width:59%;height:59%;stroke-width:2.4}
+.action-key[data-action="doors"] {--light:#89f4bd;--face:#25b675;--edge:#08543d;--ink:#063d2c}
+.open .action-key[data-action="doors"] {--light:#ffed93;--face:#ffad32;--edge:#9c4a0d;--ink:#59340c}
+.action-key[data-action="announce"] {--light:#aadeff;--face:#2e9cee;--edge:#005789;--ink:#082e4e}
+.action-key[data-action="horn"] {--light:#ffffff;--face:#e0e5db;--edge:#788280}
+.action-key[data-interlocked=true] .key-icon {filter:saturate(.38) brightness(.8)}
+.action-key[data-interlocked=true] .engraving {color:#b4c5d4}
+.at-station .action-key[data-action="doors"]:not([data-interlocked=true]) .key-icon,
+.service-keys .action-key:hover:not([data-interlocked=true]) .key-icon {
+  box-shadow:inset 0 1px 2px #fffa,inset 0 0 4px #fff6,0 2px 0 var(--edge),0 0 6px var(--face);
+  filter:brightness(1.13);
+}
+.service-keys .action-key:is(:active,.pressed):not([data-interlocked=true]) .key-icon {
+  transform:translateY(4%) scale(.97);
+  box-shadow:inset 0 2px 4px #06142373,0 1px 1px #000b,0 0 5px var(--face);
+}
+.rotary-ring i {
+  position:absolute;inset:12%;border-radius:50%;
+  background:repeating-conic-gradient(#39434b 0 3deg,#161c21 3deg 7deg);
+  box-shadow:inset 0 0 0 1px #0f1b22,0 2px 3px #0008;
+  transform:rotate(-40deg);transition:transform .23s cubic-bezier(.36,.03,.24,1.25);
+}
+.rotary-ring i:before {
+  content:"";position:absolute;inset:-1% 29%;border-radius:26%;
+  background:linear-gradient(90deg,#0a151d,#3a4854 13%,#19252c 39%,#101922 79%,#465260);
+  border:1px solid #0a1422;box-shadow:inset 1px 1px #bec9cf61,2px 3px 3px #03070ccf;
+}
+.rotary-ring i:after {
+  content:"";position:absolute;inset:5% 45% 59%;border-radius:1px;
+  background:#fffad6;box-shadow:0 0 2px #000;
+}
+.rotary-ring:after {
+  content:"";position:absolute;width:15%;height:15%;border-radius:50%;right:5%;top:0;
+  background:#19282b;box-shadow:0 0 0 1px #0c202a,inset 0 1px 1px #fff5;
+}
+.auto-switch[aria-pressed=true] .rotary-ring i {transform:rotate(40deg)}
+.auto-switch[aria-pressed=true] .rotary-ring:after {background:#68ffc1;box-shadow:0 0 1px 1px #152b30,0 0 8px 1px #26ed98}
+.auto-switch[aria-pressed=true] .key-label {color:#81ffd1}
+@container keys (max-width:595px) {
+  .action-key kbd {display:none}
+  .action-key {gap:clamp(3px,1.23cqw,7px);--d:min(74cqh,9.8cqw);font-size:clamp(11px,3.4cqw,14px)}
+}
+@container keys (max-width:330px) {
+  .action-key {--d:min(69cqh,9.3cqw);font-size:clamp(10px,3.6cqw,12px);gap:3px}
+  .auto-switch .key-label {white-space:normal;max-width:2.1em}
+}
+@container keys (max-width:242px) {
+  .action-key {--d:min(65cqh,9.1cqw);gap:2px}
+  .engraving {font-size:10px}
+  .key-icon svg {width:77%;height:77%}
+}

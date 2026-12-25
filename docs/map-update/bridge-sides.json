@@ -1,0 +1,159 @@
+{
+  "source": "© OpenStreetMap 贡献者 · OpenStreetMap France 2026-12-19",
+  "summary": {
+    "lines": 39,
+    "candidates": {
+      "liaoning": 102,
+      "shandong": 1374,
+      "chongqing": 73
+    },
+    "sides": 5,
+    "paired": 1,
+    "overlap": 97
+  },
+  "pairs": [
+    {
+      "line": "cq6",
+      "start": 47119,
+      "end": 47216,
+      "left": 555489372,
+      "right": 555489373
+    }
+  ],
+  "endNodes": [
+    {
+      "ref": 555489372,
+      "ends": [
+        5359332978,
+        5359332976
+      ]
+    },
+    {
+      "ref": 555489373,
+      "ends": [
+        5359332979,
+        5359332980
+      ]
+    },
+    {
+      "ref": 555489375,
+      "ends": [
+        5359332978,
+        5359332980
+      ]
+    },
+    {
+      "ref": 555489376,
+      "ends": [
+        5359332976,
+        5359332979
+      ]
+    },
+    {
+      "ref": 555489369,
+      "ends": [
+        5359332974,
+        5359332975
+      ]
+    },
+    {
+      "ref": 1214452161,
+      "ends": [
+        11252183406,
+        11252183407
+      ]
+    }
+  ],
+  "lines": {
+    "dl3b": [],
+    "dl12": [],
+    "dl1": [],
+    "dl2": [],
+    "sy1": [],
+    "sy2": [],
+    "dl3": [],
+    "sy9": [],
+    "sy10": [],
+    "dl13": [],
+    "dl5": [],
+    "sy4": [],
+    "sy3": [],
+    "qd2": [],
+    "qd3": [],
+    "qd13": [],
+    "qd11": [],
+    "qd1": [],
+    "qd8": [],
+    "qd4": [],
+    "qd6": [],
+    "dl201": [
+      {
+        "ref": 1144244614,
+        "kind": "retaining_wall",
+        "start": 5622,
+        "end": 5641,
+        "offset": 20.03,
+        "direction": -1,
+        "deck": false
+      }
+    ],
+    "dl202": [],
+    "cq1": [],
+    "cq2": [],
+    "cq3": [],
+    "cq3b": [],
+    "cq4": [],
+    "cq5": [
+      {
+        "ref": 1218789544,
+        "kind": "retaining_wall",
+        "start": 24878,
+        "end": 24985,
+        "offset": -24.85,
+        "direction": -1,
+        "deck": false
+      }
+    ],
+    "cq6": [
+      {
+        "ref": 555489372,
+        "kind": "embankment",
+        "start": 47118,
+        "end": 47216,
+        "offset": 12.42,
+        "direction": 1,
+        "deck": false,
+        "lowerTowardsTracks": true
+      },
+      {
+        "ref": 555489373,
+        "kind": "embankment",
+        "start": 47119,
+        "end": 47220,
+        "offset": -4.53,
+        "direction": -1,
+        "deck": false,
+        "lowerTowardsTracks": true
+      }
+    ],
+    "cq6b": [],
+    "cq9": [
+      {
+        "ref": 1413520378,
+        "kind": "retaining_wall",
+        "start": 7395,
+        "end": 7411,
+        "offset": 18.81,
+        "direction": 1,
+        "deck": false
+      }
+    ],
+    "cq10": [],
+    "cq15": [],
+    "cq18": [],
+    "cqgb": [],
+    "cqloop": [],
+    "cqjt": [],
+    "cqbt": []
+  }
+}

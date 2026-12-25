@@ -1,0 +1,46 @@
+[
+  {
+    "key": "dl201+",
+    "samples": 859680,
+    "clearanceSamples": 692316,
+    "minGap": -0.0008915617019944477,
+    "maxGap": 0.003461606174669285,
+    "minPlatformGap": 0.7877378034129858,
+    "minSpeed": 5.067876148327113,
+    "slowerAt": 4706,
+    "maxTurn": 0.01918448801600903
+  },
+  {
+    "key": "dl201-",
+    "samples": 859680,
+    "clearanceSamples": 692316,
+    "minGap": -0.001517515702936123,
+    "maxGap": 0.003410132770437002,
+    "minPlatformGap": 0.7892472288129468,
+    "minSpeed": 4.64793000536315,
+    "slowerAt": 4236,
+    "maxTurn": 0.022609725063446495
+  },
+  {
+    "key": "dl202+",
+    "samples": 1177248,
+    "clearanceSamples": 930492,
+    "minGap": -0.0029294769727208347,
+    "maxGap": 0.004835270283074067,
+    "minPlatformGap": 0.666335001516349,
+    "minSpeed": 7.260580326705799,
+    "slowerAt": 7172,
+    "maxTurn": 0.0162210843483197
+  },
+  {
+    "key": "dl202-",
+    "samples": 1177248,
+    "clearanceSamples": 930492,
+    "minGap": -0.0029134466487281685,
+    "maxGap": 0.004809082661333619,
+    "minPlatformGap": 0.6569949810809446,
+    "minSpeed": 7.2653984011451485,
+    "slowerAt": 5064,
+    "maxTurn": 0.016239496710488188
+  }
+]

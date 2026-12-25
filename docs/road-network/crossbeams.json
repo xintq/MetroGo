@@ -1,0 +1,623 @@
+{
+  "count": 84,
+  "aboveRoad": 73,
+  "failures": 0,
+  "minimumCover": 0.14958,
+  "minimumHeadroom": 4.38484,
+  "lines": {
+    "dl3": [
+      {
+        "road": 396,
+        "index": 46,
+        "width": 11.77,
+        "cover": 0.34891,
+        "headroom": 6.30018
+      },
+      {
+        "road": 396,
+        "index": 51,
+        "width": 12.57,
+        "cover": 0.36783,
+        "headroom": 7.64181
+      },
+      {
+        "road": 397,
+        "index": 41,
+        "width": 11.77,
+        "cover": 0.40336,
+        "headroom": 6.4668
+      },
+      {
+        "road": 398,
+        "index": 11,
+        "width": 11.769,
+        "cover": 0.37606,
+        "headroom": 6.61239
+      },
+      {
+        "road": 399,
+        "index": 11,
+        "width": 11.771,
+        "cover": 0.36097,
+        "headroom": 6.3816
+      },
+      {
+        "road": 400,
+        "index": 11,
+        "width": 12.571,
+        "cover": 0.31229,
+        "headroom": 7.04661
+      },
+      {
+        "road": 400,
+        "index": 16,
+        "width": 12.57,
+        "cover": 0.3701,
+        "headroom": 5.43899
+      },
+      {
+        "road": 401,
+        "index": 6,
+        "width": 12.57,
+        "cover": 0.37961,
+        "headroom": 6.37149
+      },
+      {
+        "road": 401,
+        "index": 11,
+        "width": 11.769,
+        "cover": 0.34747,
+        "headroom": 6.06197
+      },
+      {
+        "road": 402,
+        "index": 41,
+        "width": 11.769,
+        "cover": 0.34928,
+        "headroom": 5.78953
+      },
+      {
+        "road": 412,
+        "index": 56,
+        "width": 10.171,
+        "cover": 0.39237,
+        "headroom": 4.72462
+      },
+      {
+        "road": 438,
+        "index": 71,
+        "width": 14.97,
+        "cover": 0.36054,
+        "headroom": 6.58223
+      },
+      {
+        "road": 438,
+        "index": 76,
+        "width": 17.37,
+        "cover": 0.39599,
+        "headroom": 7.06263
+      },
+      {
+        "road": 439,
+        "index": 6,
+        "width": 14.97,
+        "cover": 0.38914,
+        "headroom": 5.31539
+      },
+      {
+        "road": 2435,
+        "index": 6,
+        "width": 18.95,
+        "cover": 0.4086,
+        "headroom": 4.78225
+      },
+      {
+        "road": 2540,
+        "index": 41,
+        "width": 26.079,
+        "cover": 0.26433,
+        "headroom": 4.67407
+      },
+      {
+        "road": 2545,
+        "index": 66,
+        "width": 26.08,
+        "cover": 0.14972,
+        "headroom": 5.46122
+      },
+      {
+        "road": 2673,
+        "index": 61,
+        "width": 18.89,
+        "cover": 0.41894,
+        "headroom": 4.7416
+      },
+      {
+        "road": 3115,
+        "index": 6,
+        "width": 19.029,
+        "cover": 0.37919,
+        "headroom": null
+      }
+    ],
+    "dl12": [
+      {
+        "road": 617,
+        "index": 152,
+        "width": 16.49,
+        "cover": 0.41974,
+        "headroom": 4.62806
+      },
+      {
+        "road": 617,
+        "index": 167,
+        "width": 17.29,
+        "cover": 0.33818,
+        "headroom": 6.69269
+      },
+      {
+        "road": 617,
+        "index": 174,
+        "width": 17.29,
+        "cover": 0.39375,
+        "headroom": 7.20586
+      },
+      {
+        "road": 617,
+        "index": 182,
+        "width": 17.29,
+        "cover": 0.28414,
+        "headroom": 5.41279
+      },
+      {
+        "road": 618,
+        "index": 91,
+        "width": 17.29,
+        "cover": 0.15002,
+        "headroom": 7.41207
+      },
+      {
+        "road": 618,
+        "index": 99,
+        "width": 16.491,
+        "cover": 0.33202,
+        "headroom": 5.56913
+      },
+      {
+        "road": 618,
+        "index": 166,
+        "width": 14.889,
+        "cover": 0.41662,
+        "headroom": 11.51852
+      },
+      {
+        "road": 618,
+        "index": 174,
+        "width": 15.69,
+        "cover": 0.41687,
+        "headroom": 11.47495
+      },
+      {
+        "road": 619,
+        "index": 159,
+        "width": 12.49,
+        "cover": 0.41607,
+        "headroom": 6.22468
+      },
+      {
+        "road": 620,
+        "index": 136,
+        "width": 18.89,
+        "cover": 0.41686,
+        "headroom": 10.40792
+      },
+      {
+        "road": 620,
+        "index": 257,
+        "width": 15.69,
+        "cover": 0.34865,
+        "headroom": 9.02357
+      }
+    ],
+    "qd8": [
+      {
+        "road": 112,
+        "index": 46,
+        "width": 8.57,
+        "cover": 0.4186,
+        "headroom": 4.62918
+      },
+      {
+        "road": 113,
+        "index": 16,
+        "width": 9.371,
+        "cover": 0.4172,
+        "headroom": 5.24441
+      },
+      {
+        "road": 116,
+        "index": 71,
+        "width": 8.57,
+        "cover": 0.33564,
+        "headroom": 7.863
+      },
+      {
+        "road": 206,
+        "index": 36,
+        "width": 10.171,
+        "cover": 0.40927,
+        "headroom": 4.73298
+      }
+    ],
+    "cq2": [
+      {
+        "road": 0,
+        "index": 5,
+        "width": 11.07,
+        "cover": 0.39988,
+        "headroom": null
+      }
+    ],
+    "cq3": [
+      {
+        "road": 10,
+        "index": 36,
+        "width": 26.31,
+        "cover": 0.15017,
+        "headroom": null
+      },
+      {
+        "road": 1422,
+        "index": 136,
+        "width": 9.371,
+        "cover": 0.32488,
+        "headroom": 5.93524
+      },
+      {
+        "road": 1426,
+        "index": 41,
+        "width": 11.77,
+        "cover": 0.34947,
+        "headroom": 5.35761
+      },
+      {
+        "road": 1428,
+        "index": 11,
+        "width": 16.57,
+        "cover": 0.40006,
+        "headroom": null
+      },
+      {
+        "road": 1434,
+        "index": 16,
+        "width": 12.57,
+        "cover": 0.39918,
+        "headroom": 4.83053
+      },
+      {
+        "road": 1456,
+        "index": 21,
+        "width": 14.17,
+        "cover": 0.3673,
+        "headroom": 18.6702
+      }
+    ],
+    "cq4": [
+      {
+        "road": 20,
+        "index": 16,
+        "width": 19.771,
+        "cover": 0.40578,
+        "headroom": 4.71407
+      },
+      {
+        "road": 24,
+        "index": 76,
+        "width": 22.17,
+        "cover": 0.38022,
+        "headroom": 7.85025
+      },
+      {
+        "road": 63,
+        "index": 81,
+        "width": 27.77,
+        "cover": 0.40805,
+        "headroom": 17.74923
+      }
+    ],
+    "cq5": [
+      {
+        "road": 742,
+        "index": 21,
+        "width": 18.97,
+        "cover": 0.24409,
+        "headroom": 4.77365
+      },
+      {
+        "road": 768,
+        "index": 41,
+        "width": 21.369,
+        "cover": 0.33364,
+        "headroom": 12.39217
+      }
+    ],
+    "cq6": [
+      {
+        "road": 707,
+        "index": 6,
+        "width": 10.171,
+        "cover": 0.29503,
+        "headroom": null
+      },
+      {
+        "road": 728,
+        "index": 46,
+        "width": 14.97,
+        "cover": 0.39159,
+        "headroom": 5.09599
+      },
+      {
+        "road": 740,
+        "index": 11,
+        "width": 9.37,
+        "cover": 0.4037,
+        "headroom": 8.30389
+      },
+      {
+        "road": 748,
+        "index": 41,
+        "width": 27.77,
+        "cover": 0.34224,
+        "headroom": null
+      },
+      {
+        "road": 757,
+        "index": 16,
+        "width": 22.17,
+        "cover": 0.38387,
+        "headroom": 5.07154
+      },
+      {
+        "road": 2562,
+        "index": 11,
+        "width": 24.63,
+        "cover": 0.14958,
+        "headroom": null
+      },
+      {
+        "road": 2563,
+        "index": 36,
+        "width": 23.031,
+        "cover": 0.15011,
+        "headroom": null
+      },
+      {
+        "road": 2795,
+        "index": 171,
+        "width": 17.43,
+        "cover": 0.34853,
+        "headroom": null
+      }
+    ],
+    "cq9": [
+      {
+        "road": 416,
+        "index": 46,
+        "width": 14.97,
+        "cover": 0.39176,
+        "headroom": 5.09599
+      },
+      {
+        "road": 432,
+        "index": 11,
+        "width": 17.37,
+        "cover": 0.34257,
+        "headroom": 10.06087
+      }
+    ],
+    "cq10": [
+      {
+        "road": 545,
+        "index": 6,
+        "width": 20.57,
+        "cover": 0.15025,
+        "headroom": 4.38484
+      },
+      {
+        "road": 560,
+        "index": 16,
+        "width": 18.97,
+        "cover": 0.37177,
+        "headroom": 4.97978
+      },
+      {
+        "road": 571,
+        "index": 16,
+        "width": 12.57,
+        "cover": 0.39074,
+        "headroom": 8.94625
+      },
+      {
+        "road": 587,
+        "index": 21,
+        "width": 14.17,
+        "cover": 0.36661,
+        "headroom": 18.66177
+      },
+      {
+        "road": 638,
+        "index": 96,
+        "width": 18.17,
+        "cover": 0.39365,
+        "headroom": 4.56106
+      }
+    ],
+    "cq15": [
+      {
+        "road": 530,
+        "index": 96,
+        "width": 18.17,
+        "cover": 0.39365,
+        "headroom": 4.56106
+      }
+    ],
+    "cq18": [
+      {
+        "road": 46,
+        "index": 76,
+        "width": 27.77,
+        "cover": 0.33524,
+        "headroom": 4.70671
+      },
+      {
+        "road": 51,
+        "index": 76,
+        "width": 14.17,
+        "cover": 0.40209,
+        "headroom": 6.35339
+      },
+      {
+        "road": 728,
+        "index": 76,
+        "width": 16.49,
+        "cover": 0.3782,
+        "headroom": null
+      },
+      {
+        "road": 731,
+        "index": 56,
+        "width": 17.29,
+        "cover": 0.36865,
+        "headroom": null
+      }
+    ],
+    "cqloop": [
+      {
+        "road": 689,
+        "index": 11,
+        "width": 21.37,
+        "cover": 0.39649,
+        "headroom": 4.64766
+      },
+      {
+        "road": 722,
+        "index": 46,
+        "width": 14.97,
+        "cover": 0.39178,
+        "headroom": 5.09597
+      },
+      {
+        "road": 750,
+        "index": 16,
+        "width": 22.17,
+        "cover": 0.38406,
+        "headroom": 5.07379
+      },
+      {
+        "road": 760,
+        "index": 76,
+        "width": 18.17,
+        "cover": 0.33395,
+        "headroom": 10.95705
+      },
+      {
+        "road": 763,
+        "index": 56,
+        "width": 14.97,
+        "cover": 0.22231,
+        "headroom": 13.26342
+      },
+      {
+        "road": 773,
+        "index": 96,
+        "width": 17.37,
+        "cover": 0.37085,
+        "headroom": 4.84991
+      },
+      {
+        "road": 1931,
+        "index": 26,
+        "width": 13.47,
+        "cover": 0.22593,
+        "headroom": 4.96196
+      },
+      {
+        "road": 3334,
+        "index": 21,
+        "width": 26.971,
+        "cover": 0.39265,
+        "headroom": 6.70326
+      },
+      {
+        "road": 3334,
+        "index": 31,
+        "width": 21.369,
+        "cover": 0.39146,
+        "headroom": 6.60066
+      },
+      {
+        "road": 3334,
+        "index": 36,
+        "width": 22.17,
+        "cover": 0.38705,
+        "headroom": 6.56629
+      },
+      {
+        "road": 3334,
+        "index": 51,
+        "width": 22.97,
+        "cover": 0.38532,
+        "headroom": 6.45925
+      },
+      {
+        "road": 3334,
+        "index": 56,
+        "width": 22.169,
+        "cover": 0.39181,
+        "headroom": 6.3787
+      },
+      {
+        "road": 3334,
+        "index": 61,
+        "width": 22.169,
+        "cover": 0.39154,
+        "headroom": 6.3212
+      },
+      {
+        "road": 3334,
+        "index": 66,
+        "width": 22.17,
+        "cover": 0.38285,
+        "headroom": 6.24832
+      },
+      {
+        "road": 3334,
+        "index": 71,
+        "width": 22.17,
+        "cover": 0.39166,
+        "headroom": 6.22945
+      },
+      {
+        "road": 3334,
+        "index": 76,
+        "width": 22.171,
+        "cover": 0.39149,
+        "headroom": 6.18603
+      },
+      {
+        "road": 3334,
+        "index": 81,
+        "width": 24.57,
+        "cover": 0.39125,
+        "headroom": 6.44032
+      },
+      {
+        "road": 3334,
+        "index": 86,
+        "width": 25.371,
+        "cover": 0.39013,
+        "headroom": 7.54825
+      }
+    ]
+  }
+}

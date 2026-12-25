@@ -1,0 +1,36 @@
+#live-ride {
+  position:absolute;
+  inset:0;
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  background:#183047;
+  opacity:0;
+  pointer-events:none;
+  transition:opacity .16s ease;
+}
+#game[data-view="film"] #live-ride.visible {opacity:1}
+#film-source {
+  display:none;
+  height:auto;
+  max-width:calc(100% - var(--edge)*2);
+  overflow-wrap:anywhere;
+  position:absolute;
+  top:clamp(92px,11.3vh,110px);
+  left:var(--edge);
+  padding:8px 13px;
+  pointer-events:none;
+  border-radius:11px;
+  font-size:13px;
+  font-weight:550;
+}
+#game[data-view="film"] #film-source {display:flex}
+
+@media(max-width:700px) and (min-height:501px), (max-aspect-ratio:3/4) {
+  #film-source {top:calc(max(12px,env(safe-area-inset-top)) + 55px);font-size:11px;padding:7px 10px}
+}
+@media(max-height:590px) and (orientation:landscape) {
+  #film-source {top:59px;font-size:10px;padding:6px 9px}
+}
+

@@ -1,0 +1,115 @@
+[
+  {
+    "line": "dl12",
+    "name": "铁山站外出入段线",
+    "ways": [
+      404548103
+    ],
+    "contacts": [
+      36419.3
+    ],
+    "joins": 2,
+    "crossover": false,
+    "columns": 3,
+    "probes": 113,
+    "lights": 0,
+    "startError": 0,
+    "endError": 0.00325,
+    "wireError": 0.00089,
+    "grade": 0.03379
+  },
+  {
+    "line": "cq2",
+    "name": "大堰出入段线",
+    "ways": [
+      815644102
+    ],
+    "contacts": [
+      13031.8
+    ],
+    "joins": 1,
+    "crossover": false,
+    "columns": 2,
+    "probes": 41,
+    "lights": 0,
+    "startError": 0,
+    "endError": 0.00394,
+    "wireError": null,
+    "grade": 0.04405
+  },
+  {
+    "line": "cq4",
+    "name": "唐家沱出入段线",
+    "ways": [
+      1085235065,
+      782651542
+    ],
+    "contacts": [
+      33957.3,
+      33990.5
+    ],
+    "joins": 2,
+    "crossover": true,
+    "columns": 5,
+    "probes": 240,
+    "lights": 0,
+    "startError": 0.00329,
+    "endError": 0.00524,
+    "wireError": 0.00105,
+    "grade": 0.02821
+  },
+  {
+    "line": "cq6",
+    "name": "刘家坪洞口出入段线",
+    "ways": [
+      555489352
+    ],
+    "contacts": [
+      5393.1
+    ],
+    "joins": 1,
+    "crossover": false,
+    "columns": 2,
+    "probes": 44,
+    "lights": 0,
+    "startError": 0,
+    "endError": 0.00323,
+    "wireError": 0.00014,
+    "grade": 0.04482,
+    "cover": {
+      "roadAboveSoil": {
+        "contacts": 7643,
+        "minimum": 0.4925
+      },
+      "bridgeAboveSoil": {
+        "contacts": 12201,
+        "minimum": 3.4156
+      },
+      "bridgeAboveRoad": {
+        "contacts": 74,
+        "minimum": 5.6301
+      }
+    }
+  },
+  {
+    "line": "cq6",
+    "name": "龙凤溪出入段线",
+    "ways": [
+      533137476,
+      1214452156
+    ],
+    "contacts": [
+      53101.2,
+      53114
+    ],
+    "joins": 2,
+    "crossover": true,
+    "columns": 3,
+    "probes": 174,
+    "lights": 0,
+    "startError": 0.00587,
+    "endError": 0.00537,
+    "wireError": 0.00148,
+    "grade": 0.04386
+  }
+]

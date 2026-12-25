@@ -1,0 +1,116 @@
+{
+  "sites": [
+    {
+      "line": "cq4",
+      "area": 569,
+      "way": 1066841328,
+      "height": 14,
+      "floor": [
+        235.12,
+        235.12
+      ],
+      "rise": [
+        0.26,
+        0.26
+      ],
+      "gates": 4
+    },
+    {
+      "line": "cq4",
+      "area": 569,
+      "way": 658745474,
+      "height": 14,
+      "floor": [
+        235.12,
+        235.12
+      ],
+      "rise": [
+        0.38,
+        0.39
+      ],
+      "gates": 14
+    },
+    {
+      "line": "cq6",
+      "area": 619,
+      "way": 486221629,
+      "height": 25,
+      "floor": [
+        211.25,
+        211.25
+      ],
+      "rise": [
+        3.77,
+        3.69
+      ]
+    },
+    {
+      "line": "cq6",
+      "area": 619,
+      "way": 486221622,
+      "height": 158,
+      "floor": [
+        226.62,
+        226.62
+      ],
+      "rise": [
+        4.92,
+        9.75
+      ]
+    },
+    {
+      "line": "dl202",
+      "area": 460,
+      "way": 219328459,
+      "height": 14,
+      "floor": [
+        46.96,
+        46.96
+      ],
+      "rise": [
+        2.6,
+        4.07
+      ]
+    },
+    {
+      "line": "cq3",
+      "area": 544,
+      "way": 703447513,
+      "height": 3.2,
+      "floor": [
+        465.2,
+        465.2
+      ],
+      "rise": [
+        4.24,
+        4.24
+      ]
+    },
+    {
+      "line": "cq5",
+      "area": 610,
+      "way": 736571421,
+      "height": 14,
+      "floor": [
+        286.45,
+        286.45
+      ],
+      "rise": [
+        7.11,
+        3.71
+      ]
+    }
+  ],
+  "docks": {
+    "masked": 44,
+    "pontoons": 4,
+    "walkways": 6,
+    "piers": 1,
+    "columns": 98,
+    "landings": 24,
+    "railChecks": 83625,
+    "maxJoint": 0.418,
+    "smallestFootDepth": 1.74,
+    "maxWalkGrade": 0.174
+  }
+}

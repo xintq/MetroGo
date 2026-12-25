@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#eef4f9">
+  <title>全线高架核查 · 地铁出发！ MetroGo!</title>
+  <link rel="icon" href="/brand/departure.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/world/bridge-audit.css">
+  <script type="module" src="/world/bridge-audit.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/"><img src="/brand/departure.svg" alt="" width="32" height="32">地铁出发！</a>
+    <nav aria-label="页面导航">
+      <a href="/world/bridges.html">站间试驾</a>
+      <a href="/">返回驾驶室</a>
+    </nav>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="heading">
+      <div>
+        <h1 id="heading">全线高架核查</h1>
+        <p id="coverage" role="status">正在读取本地线路…</p>
+        <a class="download" href="/api/bridge-sections.csv" download="四城高架区间明细.csv">
+          <span aria-hidden="true">↓</span> 下载全部区间表
+        </a>
+      </div>
+      <a class="landscape" href="/?practice=section&amp;line=cq18&amp;from=1&amp;to=2&amp;bridge=3721">
+        <img src="/world/bridge-jinaoshan.jpg" alt="重庆 18 号线的两股高架分别接入山坡上的两个洞口">
+        <span>试开金鳌山双洞口</span>
+      </a>
+    </section>
+    <div id="catalog" hidden>
+      <div class="tools">
+        <nav id="cities" aria-label="选择城市"></nav>
+        <label class="find"><span aria-hidden="true"></span>
+          <input type="search" id="search" aria-label="查找线路、车站或桥名" placeholder="查线路、车站或桥名" autocomplete="off">
+        </label>
+      </div>
+      <div class="modes" role="group" aria-label="按区间筛选">
+        <button data-filter="all">全部区间</button>
+        <button data-filter="deck">经过高架</button>
+        <button data-filter="diff">上下行有别</button>
+        <button data-filter="heads">桥头差值</button>
+        <button data-filter="review">待核实</button>
+      </div>
+      <div class="key">
+        <strong id="count" role="status" aria-live="polite"></strong>
+        <label id="near-marker" hidden>
+          <input type="checkbox" id="near" checked>
+          <span>从待核实点前 137 米试驾<small>取消勾选可从车站发车</small></span>
+        </label>
+        <div class="legend"><span>高架</span><span>地面</span><span>隧道</span><span>车站</span><span id="marker">差异处</span></div>
+      </div>
+      <p class="head-guide" id="head-guide" hidden>这里列出模拟桥面比地图标注短的桥头。里程从线路正向首站算起，返程里程递减。差值只在桥头，桥面中间没有断口。</p>
+      <div id="results"></div>
+      <div id="empty" hidden>
+        <p>没有符合条件的区间。</p><button id="reset">查看所有线路</button>
+      </div>
+      <details class="about">
+        <summary>怎样读这张线路表？</summary>
+        <p>每条色带按该线全长绘制。两个车站之间是一个区间，可能先经过高架，再回到地面。白点是车站。橙圈标出上下行差异，切到「桥头差值」或「待核实」时改为标出对应地点。极短的桥会加宽显示，展开后可看详细里程。</p>
+        <p>「待核实」里的方向按钮标有要观察的里程。返程从另一端接近这段轨道，所以里程可能不同。「另选桥位」会打开这个区间的桥梁清单。</p>
+        <p>正向从左边的起点出发。上下行不完全相同时，两行色带按同一组站点对齐。从右往左读返程，便于比较桥头、洞口和路堑。</p>
+        <p>同一座高架穿过车站时，前后区间都记为经过高架。跨越正线的公路桥、铁路桥另在站间试驾的「桥下穿行」列出。</p>
+        <p id="method"></p>
+        <p id="edges"></p>
+        <a class="bridge-download" href="/api/bridge-matches.csv" download="四城逐桥对照表.csv">下载逐桥对照表</a>
+        <p id="basis"></p>
+      </details>
+    </div>
+  </main>
+</body>
+</html>

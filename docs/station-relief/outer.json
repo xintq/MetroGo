@@ -1,0 +1,170 @@
+[
+  {
+    "map": "dl3b",
+    "plots": 16,
+    "proposedNodes": 5005,
+    "largestProposal": 6.96,
+    "guarded": 541
+  },
+  {
+    "map": "dl3",
+    "plots": 40,
+    "proposedNodes": 17250,
+    "largestProposal": 9.53,
+    "guarded": 1381
+  },
+  {
+    "map": "dl12",
+    "plots": 12,
+    "proposedNodes": 3232,
+    "largestProposal": 5.73,
+    "guarded": 105
+  },
+  {
+    "map": "sy3",
+    "plots": 8,
+    "proposedNodes": 7443,
+    "largestProposal": 6.28,
+    "guarded": 1620
+  },
+  {
+    "map": "qd11",
+    "plots": 34,
+    "proposedNodes": 10834,
+    "largestProposal": 7.0,
+    "guarded": 464
+  },
+  {
+    "map": "qd13",
+    "plots": 4,
+    "proposedNodes": 3003,
+    "largestProposal": 7.93,
+    "guarded": 49
+  },
+  {
+    "map": "dl201",
+    "plots": 184,
+    "proposedNodes": 40101,
+    "largestProposal": 23.28,
+    "guarded": 5822
+  },
+  {
+    "map": "dl202",
+    "plots": 185,
+    "proposedNodes": 55952,
+    "largestProposal": 14.24,
+    "guarded": 3859
+  },
+  {
+    "map": "cq1",
+    "plots": 106,
+    "proposedNodes": 20451,
+    "largestProposal": 11.25,
+    "guarded": 1087
+  },
+  {
+    "map": "cq2",
+    "plots": 385,
+    "proposedNodes": 69188,
+    "largestProposal": 23.28,
+    "guarded": 6938
+  },
+  {
+    "map": "cq3",
+    "plots": 526,
+    "proposedNodes": 104188,
+    "largestProposal": 19.2,
+    "guarded": 6340
+  },
+  {
+    "map": "cq3b",
+    "plots": 56,
+    "proposedNodes": 19697,
+    "largestProposal": 8.77,
+    "guarded": 783
+  },
+  {
+    "map": "cq4",
+    "plots": 40,
+    "proposedNodes": 12546,
+    "largestProposal": 14.04,
+    "guarded": 484
+  },
+  {
+    "map": "cq5",
+    "plots": 77,
+    "proposedNodes": 21487,
+    "largestProposal": 9.09,
+    "guarded": 1561
+  },
+  {
+    "map": "cq6",
+    "plots": 132,
+    "proposedNodes": 18703,
+    "largestProposal": 23.06,
+    "guarded": 1592
+  },
+  {
+    "map": "cq6b",
+    "plots": 71,
+    "proposedNodes": 7331,
+    "largestProposal": 17.11,
+    "guarded": 673
+  },
+  {
+    "map": "cq9",
+    "plots": 51,
+    "proposedNodes": 8101,
+    "largestProposal": 14.75,
+    "guarded": 351
+  },
+  {
+    "map": "cq10",
+    "plots": 60,
+    "proposedNodes": 8303,
+    "largestProposal": 23.28,
+    "guarded": 697
+  },
+  {
+    "map": "cq15",
+    "plots": 12,
+    "proposedNodes": 6386,
+    "largestProposal": 7.43,
+    "guarded": 156
+  },
+  {
+    "map": "cq18",
+    "plots": 70,
+    "proposedNodes": 14591,
+    "largestProposal": 14.08,
+    "guarded": 812
+  },
+  {
+    "map": "cqgb",
+    "plots": 1,
+    "proposedNodes": 90,
+    "largestProposal": 4.18,
+    "guarded": 2
+  },
+  {
+    "map": "cqloop",
+    "plots": 81,
+    "proposedNodes": 16319,
+    "largestProposal": 22.98,
+    "guarded": 1224
+  },
+  {
+    "map": "cqjt",
+    "plots": 53,
+    "proposedNodes": 10313,
+    "largestProposal": 8.0,
+    "guarded": 638
+  },
+  {
+    "map": "cqbt",
+    "plots": 28,
+    "proposedNodes": 3248,
+    "largestProposal": 5.9,
+    "guarded": 140
+  }
+]

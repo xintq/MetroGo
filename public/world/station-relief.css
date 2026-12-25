@@ -1,0 +1,170 @@
+*{box-sizing:border-box}
+:root{
+  --ink:#11364e;
+  --sea:#126b9f;
+  --land:#08735f;
+  --hint:#526f80;
+  --rail:#1977af;
+  color:var(--ink);
+  background:#eef5f8;
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  font-variant-numeric:tabular-nums;
+}
+body{margin:0;padding:0 22px 36px}
+header,main{max-width:1090px;margin:auto}
+header,nav,.brand,.top,.toolbar,.picker,.legend,.legend label,.travel-title,.scales,#cities,#cities button,.ends{
+  display:flex;
+  align-items:center;
+}
+[hidden]{display:none!important}
+a,button,select,input{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button{background:none;border:0;padding:0}
+a{text-decoration:none}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,canvas:focus-visible,summary:focus-visible{
+  outline:3px solid #de8612;
+  outline-offset:3px;
+}
+header{height:74px;justify-content:space-between}
+.brand{font-size:19px;font-weight:780;gap:10px}
+nav{gap:26px;font-size:14px;color:#23587d;font-weight:640}
+nav a{line-height:44px}
+nav a:hover,#center:hover{text-decoration:underline}
+.top{justify-content:space-between;margin:9px 0 22px;gap:16px}
+h1{font-size:clamp(29px,3.8vw,40px);margin:0;line-height:1.26;letter-spacing:-.03em}
+#cities{gap:6px;max-width:100%}
+#cities button{border-radius:8px;gap:8px;min-height:44px;padding:0 16px;font-weight:680;justify-content:center}
+#cities button img{width:26px;height:26px;object-fit:contain}
+#cities [aria-pressed=true]{color:#14587c;background:#fff;box-shadow:0 0 0 2px #bdd7e5}
+#cities button:hover{background:#ffffffb3}
+.atlas{overflow:hidden;background:white;border-radius:20px;box-shadow:0 8px 26px #16445d0b}
+.toolbar{gap:22px;padding:20px 26px}
+.picker{position:relative;min-width:0}
+.route i{background:var(--rail);min-width:9px;height:27px;border-radius:3px;margin-right:10px}
+select{
+  appearance:none;
+  -webkit-appearance:none;
+  background:none;
+  border:none;
+  padding:0 24px 0 0;
+  height:44px;
+  max-width:100%;
+  field-sizing:content;
+  text-overflow:ellipsis;
+  font-size:clamp(18px,2.4vw,25px);
+  font-weight:740;
+}
+.route select{font-size:19px}
+.station{max-width:42%}
+.picker:after{
+  content:"";
+  position:absolute;
+  right:4px;
+  top:calc(50% - 6px);
+  width:7px;
+  height:7px;
+  border:solid currentColor;
+  border-width:0 2px 2px 0;
+  transform:rotate(45deg);
+  pointer-events:none;
+}
+#reverse{color:var(--sea);font-size:15px;min-height:44px;font-weight:660;flex-shrink:0}
+#reverse:not(:disabled):after{content:"⇄";margin-left:7px;font-size:20px;vertical-align:-1px}
+#reverse:not(:disabled):hover{color:#084466}
+#reverse:disabled{color:var(--hint);cursor:default}
+#drive{margin-left:auto;background:#106c98;color:#fff;line-height:44px;padding:0 23px;font-weight:690;border-radius:9px;white-space:nowrap}
+#drive:hover{background:#085a82}
+#drive:not([href]){opacity:.42;pointer-events:none}
+.cross{background:#e4f4fb}
+.legend{gap:23px;padding:10px 24px 2px;font-size:14px;font-weight:590;min-height:52px;white-space:nowrap}
+.legend label{min-height:38px;cursor:pointer;gap:6px}
+.legend input{width:16px;height:16px;accent-color:#216080;margin:0}
+.legend #original{accent-color:#aa561e}
+.current{display:flex;align-items:center;gap:8px;color:#106950}
+.current:before,.legend i{content:"";width:20px;border-top:3px solid #08735f}
+.legend i{border-color:#b45617;border-top-style:dashed}
+.scales{background:#fff;margin-left:auto;border-radius:8px;padding:3px}
+.scales button{min-height:32px;min-width:57px;border-radius:6px}
+.scales [aria-pressed=true]{background:#205773;color:white}
+.figure{position:relative}
+canvas{display:block;width:100%;height:clamp(275px,37vh,430px);cursor:crosshair;touch-action:pan-y}
+#profile:focus-visible{outline-offset:-3px}
+#status{position:absolute;inset:0;display:grid;place-items:center;background:#e4f4fb;color:#23597b}
+.readings{display:grid;grid-template-columns:repeat(4,1fr);padding:17px 26px 19px;background:#fff}
+.readings div{padding:0 0 0 clamp(14px,4vw,52px);border-left:1px solid #d5e4e6}
+.readings div:first-child{padding:0;border:0}
+.readings span,.ends,#hint,details{font-size:14px;color:var(--hint)}
+.readings strong{display:block;margin-top:3px;font-size:clamp(17px,2.3vw,24px);font-weight:690;line-height:1.4}
+.now strong{color:var(--land)}
+.position strong{color:var(--sea)}
+#foundation{display:block;color:#385d72;margin:0 26px 13px;font-size:15px;line-height:1.55;font-variant-numeric:tabular-nums}
+#foundation[data-building]{font-weight:620;color:#145879}
+.travel{margin:0 26px;padding:12px 0 19px;border-top:1px solid #d9e6e9}
+.travel-title,.ends{justify-content:space-between}
+.travel-title output{font-size:17px;font-weight:690}
+#center{font-size:14px;color:#145f8b;font-weight:650;min-height:34px}
+#guide{position:relative}
+#offset{display:block;width:100%;height:32px;margin:0;accent-color:var(--sea);cursor:ew-resize}
+.ends{font-size:13px}
+#hint{margin:17px 4px 6px;line-height:1.7}
+details{margin:6px 4px 0;max-width:760px;line-height:1.72}
+summary{font-weight:660;cursor:pointer;color:#245875;padding:7px 0}
+details p{margin:8px 0}
+.foot{float:right;margin:4px 5px 0 0;font-size:14px;font-weight:650;color:#145f8b}
+.foot a{display:inline-block;line-height:36px}
+.foot a:hover{text-decoration:underline}
+@media(max-width:480px){.foot{font-size:13px}}
+@media(max-width:850px){
+  .toolbar{gap:13px;padding:15px 20px}
+  .station{max-width:34%}
+  #drive{padding:0 16px}
+  #cities button{padding:0 10px}
+}
+@media(max-width:700px){
+  body{padding:0 12px 24px}
+  header{height:58px}
+  .brand{gap:7px;font-size:16px}
+  .brand img{width:26px;height:26px}
+  nav{font-size:13px;gap:16px}
+  .top{align-items:flex-start;flex-direction:column;gap:11px;margin:5px 4px 14px}
+  #cities{width:100%;justify-content:space-between}
+  #cities button{min-height:40px;font-size:15px;gap:5px;padding:0 7px}
+  #cities button img{width:22px;height:22px}
+  .atlas{border-radius:13px}
+  .toolbar{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;padding:8px 14px 12px}
+  .route{width:max-content;max-width:31vw}
+  .station{max-width:100%;width:fit-content}
+  .route i{min-width:6px;height:20px;margin-right:6px}
+  select,.route select{font-size:17px;padding-right:18px}
+  .station select{font-size:19px}
+  #reverse{grid-column:1/3;grid-row:2;justify-self:start;max-width:calc(100% - 112px);text-align:left;font-size:14px}
+  #drive{grid-column:2;grid-row:2;position:relative;line-height:40px;padding:0 14px;font-size:14px}
+  .legend{padding:6px 12px 0;gap:13px;font-size:13px;min-height:44px}
+  .legend input{width:14px;height:14px}
+  .legend label{gap:4px}
+  .current{gap:5px}
+  .current:before,.legend i{width:15px}
+  .scales{padding:2px}
+  .scales button{min-width:42px}
+  canvas{height:clamp(238px,33vh,330px)}
+  .readings{grid-template-columns:1.27fr 1fr 1fr 1.27fr;padding:14px 11px 15px}
+  .readings div{padding:0 0 0 8px}
+  .readings strong{font-size:clamp(13px,3.8vw,17px)}
+  .readings span,.ends,#center{font-size:12px}
+  #foundation{margin:0 14px 10px;font-size:13px}
+  .travel{margin:0 14px;padding:6px 0 14px}
+  .travel-title output{font-size:15px}
+  #hint,details{font-size:13px}
+}
+@media(max-width:385px){
+  .legend{gap:7px;padding-inline:8px;font-size:12px}
+  .current:before{width:10px}
+  .legend label{gap:3px}
+  .legend i{display:none}
+  .scales button{min-width:34px}
+  .readings{grid-template-columns:1fr 1fr;gap:7px 12px;padding-block:10px}
+  #foundation{margin:0 10px 8px;letter-spacing:-.25px;font-size:12.5px}
+  .readings div:nth-child(odd){padding-left:0;border:0}
+  .readings strong{font-size:16px}
+  .station select{font-size:16px}
+  #cities button{font-size:14px;padding:0 4px}
+}

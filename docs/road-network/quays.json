@@ -1,0 +1,85 @@
+{
+  "probes": 69372,
+  "records": [
+    {
+      "id": "cq4",
+      "low": false,
+      "probes": 20850,
+      "abutment": 24,
+      "minimum": 0.055102,
+      "maximum": 0.86814
+    },
+    {
+      "id": "cq4",
+      "low": true,
+      "probes": 20850,
+      "abutment": 24,
+      "minimum": 0.055102,
+      "maximum": 0.86814
+    },
+    {
+      "id": "cq1",
+      "low": false,
+      "probes": 2251,
+      "contact": 1725,
+      "submerged": 135,
+      "maximum": 1.339816
+    },
+    {
+      "id": "cq1",
+      "low": true,
+      "probes": 2251,
+      "contact": 1725,
+      "submerged": 135,
+      "maximum": 1.339816
+    },
+    {
+      "id": "cq6",
+      "low": false,
+      "probes": 390,
+      "span": 2866,
+      "posts": 2
+    },
+    {
+      "id": "cq6",
+      "low": true,
+      "probes": 390,
+      "span": 2866,
+      "posts": 2
+    },
+    {
+      "id": "cqloop",
+      "low": false,
+      "probes": 390,
+      "span": 796,
+      "posts": 2
+    },
+    {
+      "id": "cqloop",
+      "way": 1198300368,
+      "low": false,
+      "probes": 10805,
+      "wet": 7090,
+      "submerged": 2050,
+      "minimum": 1.17064,
+      "maximum": 1.89627
+    },
+    {
+      "id": "cqloop",
+      "low": true,
+      "probes": 390,
+      "span": 796,
+      "posts": 2
+    },
+    {
+      "id": "cqloop",
+      "way": 1198300368,
+      "low": true,
+      "probes": 10805,
+      "wet": 7090,
+      "submerged": 2050,
+      "minimum": 1.17064,
+      "maximum": 1.89627
+    }
+  ]
+}

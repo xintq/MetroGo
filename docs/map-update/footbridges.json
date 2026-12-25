@@ -1,0 +1,78 @@
+{
+  "sidewalks": [
+    {
+      "id": "cq2",
+      "way": 1417570351,
+      "start": 1604.8
+    },
+    {
+      "id": "cq2",
+      "way": 1417570349,
+      "start": 1641.6
+    }
+  ],
+  "report": [
+    {
+      "id": "dl3",
+      "way": 239896891,
+      "name": "香炉礁至金家街人行天桥",
+      "at": 4944.5,
+      "parts": 651,
+      "supports": 8,
+      "treeProbes": 111,
+      "stairProbes": 234,
+      "roadProbes": 0,
+      "minRailHeight": 7.015
+    },
+    {
+      "id": "dl3",
+      "way": 187360363,
+      "name": "保税区至双 D 港人行天桥",
+      "at": 34449.1,
+      "parts": 561,
+      "supports": 6,
+      "treeProbes": 109,
+      "stairProbes": 153,
+      "roadProbes": 0,
+      "minRailHeight": 6.95
+    },
+    {
+      "id": "dl3",
+      "way": 240834772,
+      "name": "双 D 港东侧人行天桥",
+      "at": 36640.7,
+      "parts": 1184,
+      "supports": 10,
+      "treeProbes": 350,
+      "stairProbes": 159,
+      "roadProbes": 0,
+      "minRailHeight": 7.16
+    },
+    {
+      "id": "dl3",
+      "way": 1103338100,
+      "name": "小窑湾至金石滩人行天桥",
+      "at": 44369.1,
+      "parts": 554,
+      "supports": 6,
+      "treeProbes": 107,
+      "stairProbes": 148,
+      "roadProbes": 0,
+      "minRailHeight": 6.925
+    },
+    {
+      "id": "dl202",
+      "way": 813375758,
+      "name": "学苑广场人行天桥",
+      "at": 7392,
+      "parts": 988,
+      "supports": 9,
+      "treeProbes": 232,
+      "stairProbes": 232,
+      "roadProbes": 2400,
+      "minRailHeight": 6.96,
+      "minWalkingCenter": 0.877,
+      "minLaneCenter": 2.846
+    }
+  ]
+}

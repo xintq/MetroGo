@@ -1,0 +1,131 @@
+{
+  "build": "/assets/index-Do3mVL_x.js",
+  "checks": [
+    {
+      "title": "新城大街与砂石支路",
+      "query": "?practice=section&line=dl12&from=4&to=5&inspect=19750",
+      "at": 19750,
+      "start": 19613.5,
+      "frames": 142,
+      "streets": 592,
+      "error": 0
+    },
+    {
+      "title": "学苑广场往海事大学",
+      "query": "?practice=section&line=dl202&from=11&to=12&inspect=7530",
+      "at": 7530,
+      "start": 7468.5,
+      "frames": 76,
+      "streets": 1152,
+      "error": 0
+    },
+    {
+      "title": "杨树沟一侧的服务路",
+      "query": "?practice=section&line=dl202&from=11&to=12&inspect=7600",
+      "at": 7600,
+      "start": 7538.5,
+      "frames": 86,
+      "streets": 1313,
+      "error": 0
+    },
+    {
+      "title": "河口至小平岛前的球场支路",
+      "query": "?practice=section&line=dl202&from=17&to=18&inspect=12240",
+      "at": 12240,
+      "start": 12178.5,
+      "frames": 109,
+      "streets": 1116,
+      "error": 0
+    },
+    {
+      "title": "细河路",
+      "query": "?practice=section&line=sy3&from=6&to=7&inspect=14558",
+      "at": 14558,
+      "start": 14421.5,
+      "frames": 135,
+      "streets": 1463,
+      "error": 0
+    },
+    {
+      "title": "滨海公路",
+      "query": "?practice=section&line=qd11&from=8&to=9&inspect=15214",
+      "at": 15214,
+      "start": 15077.5,
+      "frames": 146,
+      "streets": 1071,
+      "error": 0
+    },
+    {
+      "title": "花石沟大桥",
+      "query": "?practice=section&line=cq5&from=1&to=2&inspect=1642",
+      "at": 1642,
+      "start": 1505.5,
+      "frames": 116,
+      "streets": 1154,
+      "error": 0
+    },
+    {
+      "title": "余松路",
+      "query": "?practice=section&line=cq5&from=16&to=17&inspect=25464",
+      "at": 25464,
+      "start": 25327.5,
+      "frames": 128,
+      "streets": 1024,
+      "error": 0
+    },
+    {
+      "title": "巴同路停车通道",
+      "query": "?practice=section&line=cq18&from=5&to=6&inspect=10274",
+      "at": 10274,
+      "start": 10137.5,
+      "frames": 128,
+      "streets": 895,
+      "error": 0
+    },
+    {
+      "title": "功成街往解放广场",
+      "query": "?practice=section&line=dl202&from=3&to=2&inspect=1842",
+      "at": 1842,
+      "start": 1904.5,
+      "frames": 78,
+      "streets": 1356,
+      "error": 0
+    },
+    {
+      "title": "董家口港往泊里",
+      "query": "?practice=section&line=qd13&from=20&to=21&inspect=63425",
+      "at": 63425,
+      "start": 63288.5,
+      "frames": 153,
+      "streets": 1222,
+      "error": 0
+    },
+    {
+      "title": "佛图关往李子坝",
+      "query": "?practice=section&line=cq2&from=7&to=6&inspect=5812",
+      "at": 5812,
+      "start": 5949.5,
+      "frames": 117,
+      "streets": 1083,
+      "error": 0
+    },
+    {
+      "title": "嘉陵江边护岸",
+      "query": "?practice=section&line=cq1&from=16&to=17&inspect=19481",
+      "at": 19481,
+      "start": 19344.5,
+      "frames": 121,
+      "streets": 847,
+      "error": 0
+    },
+    {
+      "title": "寸滩港引道",
+      "query": "?practice=section&line=cq4&from=19&to=20&inspect=40769",
+      "at": 40769,
+      "start": 40632.5,
+      "frames": 109,
+      "streets": 798,
+      "error": 0
+    }
+  ]
+}

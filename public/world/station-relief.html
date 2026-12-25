@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#eef5f8">
+  <title>站旁地形 · 地铁出发！ MetroGo!</title>
+  <link rel="icon" href="/brand/departure.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/world/station-relief.css">
+  <script type="module" src="/world/station-relief.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/"><img src="/brand/departure.svg" alt="" width="31" height="31">地铁出发！</a>
+    <nav aria-label="页面导航">
+      <a href="/world/bridges.html">站间试驾</a>
+      <a href="/">返回驾驶室</a>
+    </nav>
+  </header>
+  <main>
+    <div class="top">
+      <h1>站旁地形</h1>
+      <div id="cities" role="group" aria-label="城市"></div>
+    </div>
+    <section class="atlas" aria-label="地形横断面">
+      <div class="toolbar">
+        <label class="picker route"><i id="paint"></i><select id="line" aria-label="选择线路"></select></label>
+        <label class="picker station"><select id="station" aria-label="选择露天站"></select></label>
+        <button id="reverse" type="button" aria-label="切换行车方向"></button>
+        <a id="drive">从本站试驾</a>
+      </div>
+      <div class="cross">
+        <div class="legend">
+          <span class="current">当前地面</span>
+          <label><input id="original" type="checkbox" checked><i></i>修复前</label>
+          <label><input id="blocks" type="checkbox" checked>建筑</label>
+          <div class="scales" aria-label="单侧显示范围" role="group">
+            <button type="button" data-span="100" aria-pressed="true">近景</button>
+            <button type="button" data-span="200" aria-pressed="false">远景</button>
+          </div>
+        </div>
+        <div class="figure">
+          <canvas id="profile" tabindex="0" role="slider" aria-label="查看两侧的地面高差" aria-orientation="horizontal"
+            aria-valuemin="-100" aria-valuemax="100" aria-valuenow="-40" aria-describedby="hint"></canvas>
+          <div id="status" role="status">正在读取线路地形…</div>
+        </div>
+      </div>
+      <div class="readings" role="status" aria-live="polite">
+        <div class="position"><span>横向位置</span><strong id="lateral"></strong></div>
+        <div><span>修复前</span><strong id="was"></strong></div>
+        <div class="now"><span>当前地面</span><strong id="now"></strong></div>
+        <div class="difference"><span>高差变化</span><strong id="delta"></strong></div>
+      </div>
+      <output id="foundation" for="profile offset" aria-live="polite"></output>
+      <div class="travel">
+        <div class="travel-title">
+          <output id="where" for="offset"></output>
+          <button type="button" id="center">回到站中心</button>
+        </div>
+        <div id="guide">
+          <input type="range" min="0" max="60" step="1" value="36" id="offset" aria-label="沿线移动横断面">
+          <div class="ends"><span id="begin"></span><span id="end"></span></div>
+        </div>
+      </div>
+    </section>
+    <p id="hint">点选图中位置查看高差，拖动下方滑块沿轨道移动。标高以轨面为零，左右以行车方向为准。</p>
+    <div class="foot">
+      <a href="/api/ground-sections/stations.csv" download="四城露天站地形核查.csv">下载逐站核查表</a>
+    </div>
+    <details>
+      <summary>怎样读地形图？</summary>
+      <p>横断面穿过双线中点。横向刻度表示到中点的距离，纵向刻度表示相对轨面的高度，单位都是米。正数在轨面以上，负数在轨面以下。为看清坡度，横纵比例会分别调整。</p>
+      <p>绿线和橙色虚线分别取自当前和修复前的行车地形。图中只画出断面切到的建筑，深色墙脚为地基。选中楼房可读出首层相对轨面的高度，以及这一点的首层与地面高差。架空站房下方保留通道，仅画出剖面经过的支柱。平台住宅和塔楼分别从庭院顶板和裙楼屋面起算。高楼可能超出画面，列车图标只标示轨道位置。遮蔽区、道路和桥梁请在试驾中查看。</p>
+      <p>用左右方向键可逐点查看外墙、楼内和坡面高度。四城 238 个露天或高架站次按线路分别收录。以站中心前后各 450 米为范围，每 15 米取一个断面，略过隧道。线路端点只显示能行驶的方向。</p>
+      <p>高程参考 Copernicus GLO-30、FABDEM 和实拍资料。坡面、挡墙及楼基为游戏估算，不能作为测绘或工程依据。</p>
+    </details>
+  </main>
+</body>
+</html>

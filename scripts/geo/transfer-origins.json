@@ -1,0 +1,15 @@
+{
+  "8":[{"line":"dl3","station":7,"name":"开发区","origin":[-12687.39,14244.03]}],
+  "14":[{"line":"dl13","station":11,"name":"九里","origin":[16118.44,-31275.98]}],
+  "429":[{"line":"dl202","station":0,"name":"兴工街","origin":[-189.91,66.31]}],
+  "488":[{"line":"cqbt","station":0,"name":"璧山","origin":[19.56,-39.61]}],
+  "492":[{"line":"cq10","station":6,"name":"曾家岩","origin":[847.71,6908.93]}],
+  "493":[{"line":"cq3","station":18,"name":"牛角沱","origin":[-3305.43,20521.57]}],
+  "511":[{"line":"cq3","station":0,"name":"鱼洞","origin":[-24.2,15.04]}],
+  "524":[{"line":"cqloop","station":21,"name":"四公里","origin":[-11845.73,-1423.03]}],
+  "546":[{"line":"cq3b","station":0,"name":"碧津","origin":[-5.79,-8.79]}],
+  "569":[{"line":"cq4","station":15,"name":"唐家沱","origin":[17292.37,-18718.29]}],
+  "613":[{"line":"cq18","station":1,"name":"跳磴","origin":[-228.86,1617.39]},{"line":"cqjt","station":0,"name":"跳磴","origin":[-33.07,9.95]}],
+  "617":[{"line":"cq6b","station":0,"name":"刘家坪","origin":[7.4,19.75]}],
+  "642":[{"line":"cq9","station":4,"name":"土湾","origin":[-2992.27,1389.37]}]
+}

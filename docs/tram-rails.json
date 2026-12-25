@@ -1,0 +1,38 @@
+[
+  {
+    "key": "dl201+",
+    "length": 9020,
+    "joints": 428,
+    "sections": 11220,
+    "worstGauge": 0.00044360121481834547,
+    "stationShift": 0.0012451411784331244,
+    "maxTurnDegrees": 0.77175587496996
+  },
+  {
+    "key": "dl201-",
+    "length": 9020,
+    "joints": 428,
+    "sections": 11228,
+    "worstGauge": 0.0004047964462969844,
+    "stationShift": 0.0012451411784331244,
+    "maxTurnDegrees": 0.7731896819298093
+  },
+  {
+    "key": "dl202+",
+    "length": 12328,
+    "joints": 588,
+    "sections": 14392,
+    "worstGauge": 0.0005762790818006902,
+    "stationShift": 0.001225865584733442,
+    "maxTurnDegrees": 0.8003196113044813
+  },
+  {
+    "key": "dl202-",
+    "length": 12328,
+    "joints": 588,
+    "sections": 14380,
+    "worstGauge": 0.0005687995567960069,
+    "stationShift": 0.001225865584733442,
+    "maxTurnDegrees": 0.6320192267845292
+  }
+]

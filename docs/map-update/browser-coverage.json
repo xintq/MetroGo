@@ -1,0 +1,953 @@
+{
+  "summary": {
+    "build": "/assets/index-Dz5fdt6v.js",
+    "full": {
+      "directions": 78,
+      "arrivals": 1610,
+      "meters": 2864842,
+      "spans": 343,
+      "blocks": 10141,
+      "submissions": 2520771
+    },
+    "intervals": {
+      "meters": 2864842,
+      "spans": 663,
+      "blocks": 10309,
+      "submissions": 1419885,
+      "frames": 1050110,
+      "snapshots": 645910,
+      "bridgePackets": 164322,
+      "onBridge": 273133
+    },
+    "buttons": {
+      "section": 1610,
+      "deck": 753,
+      "rail": 76,
+      "river": 38,
+      "divided": 10,
+      "overhead": 88,
+      "review": 22
+    },
+    "links": 2597,
+    "comparisons": 19,
+    "headScenes": 356,
+    "coveredDrives": 4,
+    "service": {
+      "sections": 1610,
+      "portions": 663,
+      "under": 136,
+      "over": 28,
+      "landmarks": 138,
+      "review": 22,
+      "checks": 5729504,
+      "runs": 2597,
+      "stops": 2603,
+      "upstreamStarts": 6,
+      "atPlatform": 345,
+      "peak": 0,
+      "drift": 0
+    },
+    "custom": {
+      "routes": 20620,
+      "express": 19010,
+      "drives": 39630,
+      "arrivals": 219006,
+      "passed": 179376,
+      "meters": 314283144,
+      "bridgeMeters": 70516927,
+      "coveredDeckMeters": 432621,
+      "fragments": 24653,
+      "coordinates": 1765518,
+      "rails": 1251402892,
+      "maxDrift": 0,
+      "peakError": 0
+    },
+    "catalog": {
+      "lines": 39,
+      "sections": 805,
+      "driveLinks": 1610,
+      "detailWindows": 11,
+      "differentMeters": 266,
+      "unconfirmed": 11,
+      "widths": [
+        320,
+        360,
+        390,
+        600,
+        630,
+        760,
+        768,
+        844,
+        980,
+        1280,
+        1440
+      ],
+      "download": 309363,
+      "bridgeDownload": 45224,
+      "bridgeRows": 338,
+      "reviewLinks": 22,
+      "heads": 89,
+      "shortMeters": 106
+    }
+  },
+  "lines": [
+    {
+      "id": "dl1",
+      "city": "大连",
+      "title": "1号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 42,
+        "meters": 52920,
+        "spans": 0,
+        "blocks": 0,
+        "submissions": 0
+      },
+      "buttons": {
+        "section": 42,
+        "deck": 0,
+        "rail": 0,
+        "river": 0,
+        "divided": 0,
+        "overhead": 0,
+        "review": 0
+      }
+    },
+    {
+      "id": "dl2",
+      "city": "大连",
+      "title": "2号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 56,
+        "meters": 75940,
+        "spans": 0,
+        "blocks": 0,
+        "submissions": 0
+      },
+      "buttons": {
+        "section": 56,
+        "deck": 0,
+        "rail": 0,
+        "river": 0,
+        "divided": 0,
+        "overhead": 0,
+        "review": 0
+      }
+    },
+    {
+      "id": "dl3",
+      "city": "大连",
+      "title": "3号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 22,
+        "meters": 97400,
+        "spans": 54,
+        "blocks": 469,
+        "submissions": 255938
+      },
+      "buttons": {
+        "section": 22,
+        "deck": 70,
+        "rail": 2,
+        "river": 0,
+        "divided": 0,
+        "overhead": 42,
+        "review": 4
+      }
+    },
+    {
+      "id": "dl3b",
+      "city": "大连",
+      "title": "3号线支线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 12,
+        "meters": 26120,
+        "spans": 2,
+        "blocks": 312,
+        "submissions": 46058
+      },
+      "buttons": {
+        "section": 12,
+        "deck": 12,
+        "rail": 0,
+        "river": 0,
+        "divided": 0,
+        "overhead": 0,
+        "review": 0
+      }
+    },
+    {
+      "id": "dl5",
+      "city": "大连",
+      "title": "5号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 34,
+        "meters": 46960,
+        "spans": 0,
+        "blocks": 0,
+        "submissions": 0
+      },
+      "buttons": {
+        "section": 34,
+        "deck": 0,
+        "rail": 0,
+        "river": 0,
+        "divided": 0,
+        "overhead": 0,
+        "review": 0
+      }
+    },
+    {
+      "id": "dl12",
+      "city": "大连",
+      "title": "12号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 14,
+        "meters": 80760,
+        "spans": 16,
+        "blocks": 780,
+        "submissions": 92311
+      },
+      "buttons": {
+        "section": 14,
+        "deck": 30,
+        "rail": 2,
+        "river": 0,
+        "divided": 0,
+        "overhead": 0,
+        "review": 0
+      }
+    },
+    {
+      "id": "dl13",
+      "city": "大连",
+      "title": "13号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 22,
+        "meters": 86360,
+        "spans": 38,
+        "blocks": 620,
+        "submissions": 72163
+      },
+      "buttons": {
+        "section": 22,
+        "deck": 52,
+        "rail": 4,
+        "river": 0,
+        "divided": 0,
+        "overhead": 4,
+        "review": 2
+      }
+    },
+    {
+      "id": "dl201",
+      "city": "大连",
+      "title": "201路有轨电车",
+      "runs": {
+        "directions": 2,
+        "arrivals": 32,
+        "meters": 17910,
+        "spans": 0,
+        "blocks": 0,
+        "submissions": 0
+      },
+      "buttons": {
+        "section": 32,
+        "deck": 0,
+        "rail": 0,
+        "river": 0,
+        "divided": 0,
+        "overhead": 2,
+        "review": 0
+      }
+    },
+    {
+      "id": "dl202",
+      "city": "大连",
+      "title": "202路有轨电车",
+      "runs": {
+        "directions": 2,
+        "arrivals": 36,
+        "meters": 24526,
+        "spans": 12,
+        "blocks": 58,
+        "submissions": 30369
+      },
+      "buttons": {
+        "section": 36,
+        "deck": 14,
+        "rail": 0,
+        "river": 0,
+        "divided": 0,
+        "overhead": 10,
+        "review": 0
+      }
+    },
+    {
+      "id": "sy1",
+      "city": "沈阳",
+      "title": "1号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 62,
+        "meters": 86134,
+        "spans": 0,
+        "blocks": 0,
+        "submissions": 0
+      },
+      "buttons": {
+        "section": 62,
+        "deck": 0,
+        "rail": 0,
+        "river": 0,
+        "divided": 0,
+        "overhead": 0,
+        "review": 0
+      }
+    },
+    {
+      "id": "sy2",
+      "city": "沈阳",
+      "title": "2号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 64,
+        "meters": 91816,
+        "spans": 0,
+        "blocks": 0,
+        "submissions": 0
+      },
+      "buttons": {
+        "section": 64,
+        "deck": 0,
+        "rail": 0,
+        "river": 0,
+        "divided": 0,
+        "overhead": 0,
+        "review": 0
+      }
+    },
+    {
+      "id": "sy3",
+      "city": "沈阳",
+      "title": "3号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 52,
+        "meters": 72262,
+        "spans": 2,
+        "blocks": 390,
+        "submissions": 64121
+      },
+      "buttons": {
+        "section": 52,
+        "deck": 24,
+        "rail": 2,
+        "river": 0,
+        "divided": 0,
+        "overhead": 0,
+        "review": 0
+      }
+    },
+    {
+      "id": "sy4",
+      "city": "沈阳",
+      "title": "4号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 44,
+        "meters": 64128,
+        "spans": 0,
+        "blocks": 0,
+        "submissions": 0
+      },
+      "buttons": {
+        "section": 44,
+        "deck": 0,
+        "rail": 0,
+        "river": 0,
+        "divided": 0,
+        "overhead": 0,
+        "review": 0
+      }
+    },
+    {
+      "id": "sy9",
+      "city": "沈阳",
+      "title": "9号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 44,
+        "meters": 56614,
+        "spans": 0,
+        "blocks": 0,
+        "submissions": 0
+      },
+      "buttons": {
+        "section": 44,
+        "deck": 0,
+        "rail": 0,
+        "river": 0,
+        "divided": 0,
+        "overhead": 0,
+        "review": 0
+      }
+    },
+    {
+      "id": "sy10",
+      "city": "沈阳",
+      "title": "10号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 40,
+        "meters": 54160,
+        "spans": 0,
+        "blocks": 0,
+        "submissions": 0
+      },
+      "buttons": {
+        "section": 40,
+        "deck": 0,
+        "rail": 0,
+        "river": 0,
+        "divided": 0,
+        "overhead": 0,
+        "review": 0
+      }
+    },
+    {
+      "id": "qd1",
+      "city": "青岛",
+      "title": "1号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 80,
+        "meters": 118836,
+        "spans": 0,
+        "blocks": 0,
+        "submissions": 0
+      },
+      "buttons": {
+        "section": 80,
+        "deck": 0,
+        "rail": 0,
+        "river": 0,
+        "divided": 0,
+        "overhead": 0,
+        "review": 0
+      }
+    },
+    {
+      "id": "qd2",
+      "city": "青岛",
+      "title": "2号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 48,
+        "meters": 55720,
+        "spans": 0,
+        "blocks": 0,
+        "submissions": 0
+      },
+      "buttons": {
+        "section": 48,
+        "deck": 0,
+        "rail": 0,
+        "river": 0,
+        "divided": 0,
+        "overhead": 0,
+        "review": 0
+      }
+    },
+    {
+      "id": "qd3",
+      "city": "青岛",
+      "title": "3号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 42,
+        "meters": 48944,
+        "spans": 0,
+        "blocks": 0,
+        "submissions": 0
+      },
+      "buttons": {
+        "section": 42,
+        "deck": 0,
+        "rail": 0,
+        "river": 0,
+        "divided": 0,
+        "overhead": 0,
+        "review": 0
+      }
+    },
+    {
+      "id": "qd4",
+      "city": "青岛",
+      "title": "4号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 48,
+        "meters": 60422,
+        "spans": 0,
+        "blocks": 0,
+        "submissions": 0
+      },
+      "buttons": {
+        "section": 48,
+        "deck": 0,
+        "rail": 0,
+        "river": 0,
+        "divided": 0,
+        "overhead": 0,
+        "review": 0
+      }
+    },
+    {
+      "id": "qd6",
+      "city": "青岛",
+      "title": "6号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 40,
+        "meters": 60092,
+        "spans": 0,
+        "blocks": 0,
+        "submissions": 0
+      },
+      "buttons": {
+        "section": 40,
+        "deck": 0,
+        "rail": 0,
+        "river": 0,
+        "divided": 0,
+        "overhead": 0,
+        "review": 0
+      }
+    },
+    {
+      "id": "qd8",
+      "city": "青岛",
+      "title": "8号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 32,
+        "meters": 121558,
+        "spans": 2,
+        "blocks": 162,
+        "submissions": 19040
+      },
+      "buttons": {
+        "section": 32,
+        "deck": 6,
+        "rail": 0,
+        "river": 0,
+        "divided": 0,
+        "overhead": 0,
+        "review": 0
+      }
+    },
+    {
+      "id": "qd11",
+      "city": "青岛",
+      "title": "蓝谷快线（11号线）",
+      "runs": {
+        "directions": 2,
+        "arrivals": 40,
+        "meters": 108742,
+        "spans": 8,
+        "blocks": 1023,
+        "submissions": 114551
+      },
+      "buttons": {
+        "section": 40,
+        "deck": 46,
+        "rail": 2,
+        "river": 0,
+        "divided": 0,
+        "overhead": 0,
+        "review": 0
+      }
+    },
+    {
+      "id": "qd13",
+      "city": "青岛",
+      "title": "西海岸快线（13号线）",
+      "runs": {
+        "directions": 2,
+        "arrivals": 44,
+        "meters": 139116,
+        "spans": 2,
+        "blocks": 1221,
+        "submissions": 244274
+      },
+      "buttons": {
+        "section": 44,
+        "deck": 38,
+        "rail": 6,
+        "river": 0,
+        "divided": 0,
+        "overhead": 0,
+        "review": 0
+      }
+    },
+    {
+      "id": "cq1",
+      "city": "重庆",
+      "title": "1号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 48,
+        "meters": 87320,
+        "spans": 8,
+        "blocks": 420,
+        "submissions": 71039
+      },
+      "buttons": {
+        "section": 48,
+        "deck": 30,
+        "rail": 2,
+        "river": 2,
+        "divided": 0,
+        "overhead": 2,
+        "review": 4
+      }
+    },
+    {
+      "id": "cq2",
+      "city": "重庆",
+      "title": "2号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 48,
+        "meters": 60378,
+        "spans": 4,
+        "blocks": 666,
+        "submissions": 279906
+      },
+      "buttons": {
+        "section": 48,
+        "deck": 46,
+        "rail": 8,
+        "river": 2,
+        "divided": 0,
+        "overhead": 10,
+        "review": 0
+      }
+    },
+    {
+      "id": "cq3",
+      "city": "重庆",
+      "title": "3号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 76,
+        "meters": 108042,
+        "spans": 12,
+        "blocks": 975,
+        "submissions": 408633
+      },
+      "buttons": {
+        "section": 76,
+        "deck": 74,
+        "rail": 4,
+        "river": 4,
+        "divided": 0,
+        "overhead": 6,
+        "review": 0
+      }
+    },
+    {
+      "id": "cq3b",
+      "city": "重庆",
+      "title": "3号线（空港线）",
+      "runs": {
+        "directions": 2,
+        "arrivals": 12,
+        "meters": 20870,
+        "spans": 4,
+        "blocks": 223,
+        "submissions": 46380
+      },
+      "buttons": {
+        "section": 12,
+        "deck": 14,
+        "rail": 2,
+        "river": 0,
+        "divided": 0,
+        "overhead": 0,
+        "review": 0
+      }
+    },
+    {
+      "id": "cq4",
+      "city": "重庆",
+      "title": "4号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 62,
+        "meters": 116028,
+        "spans": 10,
+        "blocks": 400,
+        "submissions": 102580
+      },
+      "buttons": {
+        "section": 62,
+        "deck": 28,
+        "rail": 10,
+        "river": 0,
+        "divided": 0,
+        "overhead": 2,
+        "review": 0
+      }
+    },
+    {
+      "id": "cq5",
+      "city": "重庆",
+      "title": "5号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 62,
+        "meters": 95768,
+        "spans": 6,
+        "blocks": 199,
+        "submissions": 68422
+      },
+      "buttons": {
+        "section": 62,
+        "deck": 14,
+        "rail": 4,
+        "river": 2,
+        "divided": 0,
+        "overhead": 0,
+        "review": 0
+      }
+    },
+    {
+      "id": "cq6",
+      "city": "重庆",
+      "title": "6号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 54,
+        "meters": 120328,
+        "spans": 14,
+        "blocks": 319,
+        "submissions": 101668
+      },
+      "buttons": {
+        "section": 54,
+        "deck": 34,
+        "rail": 10,
+        "river": 6,
+        "divided": 2,
+        "overhead": 0,
+        "review": 2
+      }
+    },
+    {
+      "id": "cq6b",
+      "city": "重庆",
+      "title": "6号线东站段",
+      "runs": {
+        "directions": 2,
+        "arrivals": 6,
+        "meters": 12362,
+        "spans": 2,
+        "blocks": 48,
+        "submissions": 9205
+      },
+      "buttons": {
+        "section": 6,
+        "deck": 6,
+        "rail": 2,
+        "river": 0,
+        "divided": 2,
+        "overhead": 0,
+        "review": 0
+      }
+    },
+    {
+      "id": "cq9",
+      "city": "重庆",
+      "title": "9号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 56,
+        "meters": 78960,
+        "spans": 10,
+        "blocks": 76,
+        "submissions": 21627
+      },
+      "buttons": {
+        "section": 56,
+        "deck": 18,
+        "rail": 0,
+        "river": 2,
+        "divided": 0,
+        "overhead": 0,
+        "review": 2
+      }
+    },
+    {
+      "id": "cq10",
+      "city": "重庆",
+      "title": "10号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 50,
+        "meters": 86472,
+        "spans": 12,
+        "blocks": 191,
+        "submissions": 87926
+      },
+      "buttons": {
+        "section": 50,
+        "deck": 16,
+        "rail": 4,
+        "river": 4,
+        "divided": 0,
+        "overhead": 2,
+        "review": 2
+      }
+    },
+    {
+      "id": "cq15",
+      "city": "重庆",
+      "title": "15号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 34,
+        "meters": 95712,
+        "spans": 12,
+        "blocks": 144,
+        "submissions": 10169
+      },
+      "buttons": {
+        "section": 34,
+        "deck": 14,
+        "rail": 0,
+        "river": 4,
+        "divided": 0,
+        "overhead": 0,
+        "review": 4
+      }
+    },
+    {
+      "id": "cq18",
+      "city": "重庆",
+      "title": "18号线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 36,
+        "meters": 56250,
+        "spans": 8,
+        "blocks": 243,
+        "submissions": 36484
+      },
+      "buttons": {
+        "section": 36,
+        "deck": 22,
+        "rail": 2,
+        "river": 4,
+        "divided": 4,
+        "overhead": 0,
+        "review": 0
+      }
+    },
+    {
+      "id": "cqgb",
+      "city": "重庆",
+      "title": "国博线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 24,
+        "meters": 51598,
+        "spans": 10,
+        "blocks": 139,
+        "submissions": 19273
+      },
+      "buttons": {
+        "section": 24,
+        "deck": 14,
+        "rail": 0,
+        "river": 2,
+        "divided": 0,
+        "overhead": 0,
+        "review": 0
+      }
+    },
+    {
+      "id": "cqloop",
+      "city": "重庆",
+      "title": "环线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 66,
+        "meters": 101422,
+        "spans": 10,
+        "blocks": 174,
+        "submissions": 101643
+      },
+      "buttons": {
+        "section": 66,
+        "deck": 16,
+        "rail": 4,
+        "river": 6,
+        "divided": 0,
+        "overhead": 2,
+        "review": 2
+      }
+    },
+    {
+      "id": "cqjt",
+      "city": "重庆",
+      "title": "江跳线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 12,
+        "meters": 52666,
+        "spans": 16,
+        "blocks": 443,
+        "submissions": 51055
+      },
+      "buttons": {
+        "section": 12,
+        "deck": 34,
+        "rail": 6,
+        "river": 0,
+        "divided": 0,
+        "overhead": 2,
+        "review": 0
+      }
+    },
+    {
+      "id": "cqbt",
+      "city": "重庆",
+      "title": "璧铜线",
+      "runs": {
+        "directions": 2,
+        "arrivals": 14,
+        "meters": 73226,
+        "spans": 69,
+        "blocks": 446,
+        "submissions": 165936
+      },
+      "buttons": {
+        "section": 14,
+        "deck": 81,
+        "rail": 0,
+        "river": 0,
+        "divided": 2,
+        "overhead": 4,
+        "review": 0
+      }
+    }
+  ]
+}

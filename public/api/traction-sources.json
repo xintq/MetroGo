@@ -1,0 +1,780 @@
+{
+  "dl1": {
+    "Power": {
+      "id": "BV1U2421w7Ch",
+      "title": "【全网首发】大连地铁1、2号线列车DKZ17型牵引，中车时代电气TGN-51L型IGBT-VVVF电磁录音",
+      "author": "FOCUS_DLBus",
+      "start": 125.91,
+      "end": 147.85
+    },
+    "Brake": {
+      "id": "BV1U2421w7Ch",
+      "title": "【全网首发】大连地铁1、2号线列车DKZ17型牵引，中车时代电气TGN-51L型IGBT-VVVF电磁录音",
+      "author": "FOCUS_DLBus",
+      "start": 198.28,
+      "end": 215.57
+    }
+  },
+  "dl2": {
+    "Power": {
+      "id": "BV1Sy421h7Uo",
+      "title": "【全网首发】大连地铁2号线列车永磁实验车组（0231、0240）中车时代电气TGN-75E型IGBT-VVVF电磁录音",
+      "author": "FOCUS_DLBus",
+      "start": 86.56,
+      "end": 106.98
+    },
+    "Brake": {
+      "id": "BV1Sy421h7Uo",
+      "title": "【全网首发】大连地铁2号线列车永磁实验车组（0231、0240）中车时代电气TGN-75E型IGBT-VVVF电磁录音",
+      "author": "FOCUS_DLBus",
+      "start": 146.66,
+      "end": 160.19
+    }
+  },
+  "dl3": {
+    "Power": {
+      "id": "BV1UPPoe3ES6",
+      "title": "【嗷呜↑】响彻大连湾二十多年的经典升调东芝牵引！大连地铁3号线FG0型0012车，东芝株式会社SVF058-B0型IGBT-VVVF电磁录音",
+      "author": "FOCUS_DLBus",
+      "start": 121.55,
+      "end": 142.54
+    },
+    "Brake": {
+      "id": "BV1UPPoe3ES6",
+      "title": "【嗷呜↑】响彻大连湾二十多年的经典升调东芝牵引！大连地铁3号线FG0型0012车，东芝株式会社SVF058-B0型IGBT-VVVF电磁录音",
+      "author": "FOCUS_DLBus",
+      "start": 258.63,
+      "end": 272.13
+    },
+    "Cruise": {
+      "id": "BV1hTZYY8ELg",
+      "title": "【大连地铁】【纯净走行音】大连地铁3号线FG0028车走行音 使用大连电牵IGBT-VVVF 东芝电机",
+      "author": "口罩水里游",
+      "start": 62.8,
+      "end": 84.6
+    },
+    "Slow": {
+      "id": "BV1hTZYY8ELg",
+      "title": "【大连地铁】【纯净走行音】大连地铁3号线FG0028车走行音 使用大连电牵IGBT-VVVF 东芝电机",
+      "author": "口罩水里游",
+      "start": 216.4,
+      "end": 222.36
+    }
+  },
+  "dl3b": {
+    "Power": {
+      "id": "BV1CgNd6rEFg",
+      "title": "【更纯净的走行音】【全异步调制的特殊程序】大连地铁3号线FG0037走行音 大连电牵VVVF 株洲电机",
+      "author": "口罩水里游",
+      "start": 2.3,
+      "end": 25.91
+    },
+    "Brake": {
+      "id": "BV1CgNd6rEFg",
+      "title": "【更纯净的走行音】【全异步调制的特殊程序】大连地铁3号线FG0037走行音 大连电牵VVVF 株洲电机",
+      "author": "口罩水里游",
+      "start": 203.89,
+      "end": 222.72
+    },
+    "Cruise": {
+      "id": "BV1CgNd6rEFg",
+      "title": "【更纯净的走行音】【全异步调制的特殊程序】大连地铁3号线FG0037走行音 大连电牵VVVF 株洲电机",
+      "author": "口罩水里游",
+      "start": 47.32,
+      "end": 68.96
+    }
+  },
+  "dl5": {
+    "Power": {
+      "id": "BV1wZFTe7E8z",
+      "title": "【新春快乐】大连地铁5号线80km/h级中国标准B型列车（中车大连B2平台），中车时代电气t Power-TN30型IGBT-VVVF电磁录音",
+      "author": "FOCUS_DLBus",
+      "start": 145.62,
+      "end": 165.86
+    },
+    "Brake": {
+      "id": "BV1wZFTe7E8z",
+      "title": "【新春快乐】大连地铁5号线80km/h级中国标准B型列车（中车大连B2平台），中车时代电气t Power-TN30型IGBT-VVVF电磁录音",
+      "author": "FOCUS_DLBus",
+      "start": 179.11,
+      "end": 196.0
+    },
+    "Cruise": {
+      "id": "BV1HZ3gzCEjH",
+      "title": "【大连地铁】大连地铁5号线0510车走行音 使用中车时代VVVF 株洲电机",
+      "author": "口罩水里游",
+      "start": 120.5,
+      "end": 141.51
+    }
+  },
+  "dl12": {
+    "Power": {
+      "id": "BV1L34y1T7XW",
+      "title": "[走行音]大连地铁12号线全区间走行音",
+      "author": "福南所CRH1A-A-1186",
+      "start": 9.83,
+      "end": 33.6
+    },
+    "Brake": {
+      "id": "BV1L34y1T7XW",
+      "title": "[走行音]大连地铁12号线全区间走行音",
+      "author": "福南所CRH1A-A-1186",
+      "start": 165.91,
+      "end": 184.84
+    },
+    "Cruise": {
+      "id": "BV1L34y1T7XW",
+      "title": "[走行音]大连地铁12号线全区间走行音",
+      "author": "福南所CRH1A-A-1186",
+      "start": 105.73,
+      "end": 127.59
+    },
+    "Slow": {
+      "id": "BV1L34y1T7XW",
+      "title": "[走行音]大连地铁12号线全区间走行音",
+      "author": "福南所CRH1A-A-1186",
+      "start": 20.91,
+      "end": 28.76
+    }
+  },
+  "dl13": {
+    "Power": {
+      "id": "BV1VUKhzkELc",
+      "title": "【大连地铁】【唯一一组大连电牵+永磁的独苗车】大连地铁13号线1320车走行音（含120km/h达速） 使用大连电牵IGBT-VVVF 中车永磁电机",
+      "author": "口罩水里游",
+      "start": 42.17,
+      "end": 64.16
+    },
+    "Brake": {
+      "id": "BV1VUKhzkELc",
+      "title": "【大连地铁】【唯一一组大连电牵+永磁的独苗车】大连地铁13号线1320车走行音（含120km/h达速） 使用大连电牵IGBT-VVVF 中车永磁电机",
+      "author": "口罩水里游",
+      "start": 339.24,
+      "end": 357.26
+    },
+    "Cruise": {
+      "id": "BV1VUKhzkELc",
+      "title": "【大连地铁】【唯一一组大连电牵+永磁的独苗车】大连地铁13号线1320车走行音（含120km/h达速） 使用大连电牵IGBT-VVVF 中车永磁电机",
+      "author": "口罩水里游",
+      "start": 468.33,
+      "end": 493.48
+    }
+  },
+  "sy1": {
+    "Power": {
+      "id": "BV1FHmkY1E2X",
+      "title": "【电磁录音】沈阳地铁1号线 SYM0115车 三菱IGBT-VVVF 电磁录音",
+      "author": "Tupolevbureau",
+      "start": 17.72,
+      "end": 37.25
+    },
+    "Brake": {
+      "id": "BV1FHmkY1E2X",
+      "title": "【电磁录音】沈阳地铁1号线 SYM0115车 三菱IGBT-VVVF 电磁录音",
+      "author": "Tupolevbureau",
+      "start": 96.25,
+      "end": 111.92
+    }
+  },
+  "sy2": {
+    "Power": {
+      "id": "BV1ED6aY8E5h",
+      "title": "沈阳地铁二号线201号车电磁录音1",
+      "author": "地铁航空航天大学站",
+      "start": 0.065,
+      "end": 23.71
+    },
+    "Brake": {
+      "id": "BV1ED6aY8E5h",
+      "title": "沈阳地铁二号线201号车电磁录音1",
+      "author": "地铁航空航天大学站",
+      "start": 108.65,
+      "end": 123.67
+    }
+  },
+  "sy3": {
+    "Power": {
+      "id": "BV1y56gYyEay_p2",
+      "title": "【沈阳地铁】3号线对比度特别强烈的标识色和列车色带 p02 出站视频",
+      "author": "_十月飘雪_",
+      "start": 19.67,
+      "end": 39.88
+    },
+    "Brake": {
+      "id": "BV1y56gYyEay_p1",
+      "title": "【沈阳地铁】3号线对比度特别强烈的标识色和列车色带 p01 进站视频",
+      "author": "_十月飘雪_",
+      "start": 14.18,
+      "end": 33.84
+    },
+    "Cruise": {
+      "id": "BV1xLn7zZE8j",
+      "title": "【沈阳地铁】3号线甘官～余良 出入地过渡区间",
+      "author": "BDK03-FS039",
+      "start": 89.62,
+      "end": 111.42
+    }
+  },
+  "sy4": {
+    "Power": {
+      "id": "BV1ZsWX6uEPr",
+      "title": "沈阳地铁四号线SY4永磁车手动驾驶下的走行音",
+      "author": "SY沈阳地铁追加制作者",
+      "start": 48.75,
+      "end": 71.22
+    },
+    "Brake": {
+      "id": "BV1ZsWX6uEPr",
+      "title": "沈阳地铁四号线SY4永磁车手动驾驶下的走行音",
+      "author": "SY沈阳地铁追加制作者",
+      "start": 16.12,
+      "end": 36.73
+    },
+    "Cruise": {
+      "id": "BV1Gm421G7XG",
+      "title": "【沈阳地铁】常见高频注入程序 4号线永磁牵引列车走行音",
+      "author": "CR400AF-S-2216",
+      "start": 46.45,
+      "end": 69.34
+    }
+  },
+  "sy9": {
+    "Power": {
+      "id": "BV1FxsM6REX4",
+      "title": "【永磁TN34原声】沈阳地铁九号线增购车启动走行音",
+      "author": "DF4DH-0078",
+      "start": 19.69,
+      "end": 37.19
+    },
+    "Brake": {
+      "id": "BV1C4411s77R",
+      "title": "【皇姑屯站通过】沈阳地铁9号线 列车进出站/走行音合集 庞巴迪IGBT-VVVF",
+      "author": "Gann_TV",
+      "start": 186.71,
+      "end": 206.72
+    },
+    "Cruise": {
+      "id": "BV1C4411s77R",
+      "title": "【皇姑屯站通过】沈阳地铁9号线 列车进出站/走行音合集 庞巴迪IGBT-VVVF",
+      "author": "Gann_TV",
+      "start": 131.52,
+      "end": 150.83
+    }
+  },
+  "sy10": {
+    "Power": {
+      "id": "BV1Jp421f7ZM",
+      "title": "沈阳地铁10号线 中车时代 IGBT- VVVF 电磁录音",
+      "author": "CXQ-个人版",
+      "start": 1.45,
+      "end": 22.72
+    },
+    "Brake": {
+      "id": "BV1Jp421f7ZM",
+      "title": "沈阳地铁10号线 中车时代 IGBT- VVVF 电磁录音",
+      "author": "CXQ-个人版",
+      "start": 90.32,
+      "end": 107.67
+    }
+  },
+  "qd1": {
+    "Power": {
+      "id": "BV1cw19Y3Enk",
+      "title": "【青岛地铁】1号线-SFM62型列车-四方研究所VVVF电磁录音",
+      "author": "Eleso_Lydian",
+      "start": 33.16,
+      "end": 56.15
+    },
+    "Brake": {
+      "id": "BV1cw19Y3Enk",
+      "title": "【青岛地铁】1号线-SFM62型列车-四方研究所VVVF电磁录音",
+      "author": "Eleso_Lydian",
+      "start": 106.23,
+      "end": 121.41
+    }
+  },
+  "qd2": {
+    "Power": {
+      "id": "BV1za411m7hp_p3",
+      "title": "【青岛地铁】2号线列车6B编组和中车时代VVVF p03 出站视频",
+      "author": "_十月飘雪_",
+      "start": 5.21,
+      "end": 24.88
+    },
+    "Brake": {
+      "id": "BV1SD3569EjC_p2",
+      "title": "[青岛地铁]2号线和郑州3号线较为相似的色带和vvvf p02 芝泉路 李村公园方向进站",
+      "author": "醉梦の摄氏度",
+      "start": 9.39,
+      "end": 29.52
+    },
+    "Cruise": {
+      "id": "BV1za411m7hp_p1",
+      "title": "【青岛地铁】2号线列车6B编组和中车时代VVVF p01 运行区间",
+      "author": "_十月飘雪_",
+      "start": 47.69,
+      "end": 66.51
+    }
+  },
+  "qd3": {
+    "Power": {
+      "id": "BV1oqx9eqE8e",
+      "title": "【青岛地铁】3号线-SFM17型列车-阿尔斯通VVVF电磁录音",
+      "author": "Eleso_Lydian",
+      "start": 34.17,
+      "end": 56.78
+    },
+    "Brake": {
+      "id": "BV1oqx9eqE8e",
+      "title": "【青岛地铁】3号线-SFM17型列车-阿尔斯通VVVF电磁录音",
+      "author": "Eleso_Lydian",
+      "start": 110.9,
+      "end": 133.12
+    }
+  },
+  "qd4": {
+    "Power": {
+      "id": "BV1GpeZzpELu",
+      "title": "【绝妙组合】青岛地铁4号线 四方所VVVF+株洲电机 电磁线圈录音",
+      "author": "57路28585",
+      "start": 25.31,
+      "end": 46.388
+    },
+    "Brake": {
+      "id": "BV1GpeZzpELu",
+      "title": "【绝妙组合】青岛地铁4号线 四方所VVVF+株洲电机 电磁线圈录音",
+      "author": "57路28585",
+      "start": 81.8,
+      "end": 96.84
+    }
+  },
+  "qd6": {
+    "Power": {
+      "id": "BV1y142197fF",
+      "title": "磁拾音器录制青岛地铁6号线四方所IGBT-VVVF",
+      "author": "ASJS全球猫",
+      "start": 5.45,
+      "end": 27.56
+    },
+    "Brake": {
+      "id": "BV1y142197fF",
+      "title": "磁拾音器录制青岛地铁6号线四方所IGBT-VVVF",
+      "author": "ASJS全球猫",
+      "start": 76.49,
+      "end": 95.25
+    },
+    "Cruise": {
+      "id": "BV1Pq9iBGEbK_p1",
+      "title": "【青岛地铁】6号线类似于济南4的四方所VVVF和无人驾驶模式 p01 运行实录（辛屯～华山）",
+      "author": "BDK03-FS039",
+      "start": 49.32,
+      "end": 70.54
+    }
+  },
+  "qd8": {
+    "Power": {
+      "id": "BV187421d7sy",
+      "title": "【电磁录音】磁拾音器录制青岛地铁8号线四方永济IGBT-VVVF",
+      "author": "ASJS全球猫",
+      "start": 6.85,
+      "end": 29.54
+    },
+    "Brake": {
+      "id": "BV187421d7sy",
+      "title": "【电磁录音】磁拾音器录制青岛地铁8号线四方永济IGBT-VVVF",
+      "author": "ASJS全球猫",
+      "start": 88.19,
+      "end": 110.53
+    },
+    "Cruise": {
+      "id": "BV1DKggzsEkX",
+      "title": "【青岛地铁】8号线最大号0820号车运行于跨海区段大洋-青岛北站区间",
+      "author": "车迷弟06C03-06048",
+      "start": 185.72,
+      "end": 210.39
+    }
+  },
+  "qd11": {
+    "Power": {
+      "id": "BV1Wt421w7rC",
+      "title": "磁拾音器录制青岛地铁11号线四方所IGBT-VVVF【电磁录音】",
+      "author": "ASJS全球猫",
+      "start": 7.27,
+      "end": 29.24
+    },
+    "Brake": {
+      "id": "BV1Wt421w7rC",
+      "title": "磁拾音器录制青岛地铁11号线四方所IGBT-VVVF【电磁录音】",
+      "author": "ASJS全球猫",
+      "start": 120.89,
+      "end": 144.48
+    }
+  },
+  "qd13": {
+    "Power": {
+      "id": "BV1nw4m1Y7LW",
+      "title": "【电磁录音】磁拾音器录制青岛地铁西海岸快线（13号线）四方所VVVF",
+      "author": "ASJS全球猫",
+      "start": 5.26,
+      "end": 27.38
+    },
+    "Brake": {
+      "id": "BV1nw4m1Y7LW",
+      "title": "【电磁录音】磁拾音器录制青岛地铁西海岸快线（13号线）四方所VVVF",
+      "author": "ASJS全球猫",
+      "start": 91.88,
+      "end": 112.76
+    },
+    "Cruise": {
+      "id": "BV1Hz4y1H7Ly",
+      "title": "【青岛地铁】高架段限速严重！13号线SFM49型列车走行音",
+      "author": "CR400AF-S-2216",
+      "start": 53.38,
+      "end": 70.67
+    }
+  },
+  "dl201": {
+    "Power": {
+      "id": "BV1ba4y1y7VT",
+      "title": "[4K60]大连有轨电车201路区间DL3000运转实录(兴工街→华乐广场)",
+      "author": "菠菜_yaya牠老子",
+      "start": 11.92,
+      "end": 31.72
+    },
+    "Brake": {
+      "id": "BV1ba4y1y7VT",
+      "title": "[4K60]大连有轨电车201路区间DL3000运转实录(兴工街→华乐广场)",
+      "author": "菠菜_yaya牠老子",
+      "start": 163.35,
+      "end": 177.94
+    },
+    "Slow": {
+      "id": "BV1ba4y1y7VT",
+      "title": "[4K60]大连有轨电车201路区间DL3000运转实录(兴工街→华乐广场)",
+      "author": "菠菜_yaya牠老子",
+      "start": 12.23,
+      "end": 20.36
+    },
+    "Cruise": {
+      "id": "BV1ba4y1y7VT",
+      "title": "[4K60]大连有轨电车201路区间DL3000运转实录(兴工街→华乐广场)",
+      "author": "菠菜_yaya牠老子",
+      "start": 202.71,
+      "end": 215.18
+    }
+  },
+  "dl202": {
+    "Power": {
+      "id": "BV1UuqWYyEF8",
+      "title": "【全网首发】可能采用中车时代牵引的大饼子？大连202路中车大连FG4型“安萨尔多”有轨电车2224车VVVF电磁录音",
+      "author": "FOCUS_DLBus",
+      "start": 112.23,
+      "end": 129.56
+    },
+    "Brake": {
+      "id": "BV1UuqWYyEF8",
+      "title": "【全网首发】可能采用中车时代牵引的大饼子？大连202路中车大连FG4型“安萨尔多”有轨电车2224车VVVF电磁录音",
+      "author": "FOCUS_DLBus",
+      "start": 231.64,
+      "end": 251.62
+    },
+    "Slow": {
+      "id": "BV16Y411b7Qt_p2",
+      "title": "『大连公交』『刹不住车了嘿～与北京地铁西郊线的梦幻联动』202路——小平岛前→兴工街全程原速前方展望POV p02 202路上行原速POV",
+      "author": "Sakura丶李小狼",
+      "start": 183.46,
+      "end": 192.65
+    },
+    "Cruise": {
+      "id": "BV16Y411b7Qt_p2",
+      "title": "『大连公交』『刹不住车了嘿～与北京地铁西郊线的梦幻联动』202路——小平岛前→兴工街全程原速前方展望POV p02 202路上行原速POV",
+      "author": "Sakura丶李小狼",
+      "start": 273.3,
+      "end": 287.54
+    }
+  },
+  "cq1": {
+    "Power": {
+      "id": "BV1f34y1b7oY",
+      "title": "【重庆轨道交通】1号线四方所牵引车石井坡出站",
+      "author": "4LCA-2138",
+      "start": 8.62,
+      "end": 23.96
+    },
+    "Brake": {
+      "id": "BV1nCgN6yEHt_p1",
+      "title": "【重庆轨道交通】1号线增购车四方所VVVF与株电飞机音的奇妙组合。 p01 进站（小什字）",
+      "author": "咪咪の正宗艺術家_",
+      "start": 15.84,
+      "end": 29.03
+    }
+  },
+  "cq2": {
+    "Power": {
+      "id": "BV1mxUYz5Ehm",
+      "title": "【全网首发】【电磁录音】重庆轨道交通2号线8编二次增购车组中车时代TGN-66系列新信号启用后低出力电磁录音",
+      "author": "森林胖胖熊",
+      "start": 0.08,
+      "end": 19.96
+    },
+    "Brake": {
+      "id": "BV1mxUYz5Ehm",
+      "title": "【全网首发】【电磁录音】重庆轨道交通2号线8编二次增购车组中车时代TGN-66系列新信号启用后低出力电磁录音",
+      "author": "森林胖胖熊",
+      "start": 83.29,
+      "end": 102.5
+    },
+    "Cruise": {
+      "id": "BV1Vwxq6oEis",
+      "title": "【电磁录音】【02045下线纪念】来自2016的绝唱！重庆轨道交通2号线/3号线四方所SRTSP 11P-300055电磁录音",
+      "author": "森林胖胖熊",
+      "start": 24.28,
+      "end": 41.53
+    }
+  },
+  "cq3": {
+    "Power": {
+      "id": "BV1w3igBpEpR_p1",
+      "title": "【新改造车速递】重庆轨道交通3号线03029电磁录音+区间运行+出站 p01 电磁录音红旗河沟-观音桥（日立三电平IGBT-VVVF）",
+      "author": "森林胖胖熊",
+      "start": 12.15,
+      "end": 32.14
+    },
+    "Brake": {
+      "id": "BV1w3igBpEpR_p1",
+      "title": "【新改造车速递】重庆轨道交通3号线03029电磁录音+区间运行+出站 p01 电磁录音红旗河沟-观音桥（日立三电平IGBT-VVVF）",
+      "author": "森林胖胖熊",
+      "start": 79.67,
+      "end": 99.82
+    },
+    "Cruise": {
+      "id": "BV1w3igBpEpR_p1",
+      "title": "【新改造车速递】重庆轨道交通3号线03029电磁录音+区间运行+出站 p01 电磁录音红旗河沟-观音桥（日立三电平IGBT-VVVF）",
+      "author": "森林胖胖熊",
+      "start": 39.86,
+      "end": 50.43
+    }
+  },
+  "cq4": {
+    "Power": {
+      "id": "BV13tHzeCEaS",
+      "title": "【全网首发 地铁VVVF】重庆四号线一期车庞巴迪电磁录音",
+      "author": "368TYZ-XIS03H",
+      "start": 29.66,
+      "end": 47.51
+    },
+    "Brake": {
+      "id": "BV13tHzeCEaS",
+      "title": "【全网首发 地铁VVVF】重庆四号线一期车庞巴迪电磁录音",
+      "author": "368TYZ-XIS03H",
+      "start": 146.19,
+      "end": 168.98
+    }
+  },
+  "cq5": {
+    "Power": {
+      "id": "BV1Sw411T7An",
+      "title": "【电磁录音】重庆轨道交通五号线北延车",
+      "author": "368TYZ-XIS03H",
+      "start": 16.65,
+      "end": 38.93
+    },
+    "Brake": {
+      "id": "BV1Sw411T7An",
+      "title": "【电磁录音】重庆轨道交通五号线北延车",
+      "author": "368TYZ-XIS03H",
+      "start": 107.77,
+      "end": 129.63
+    }
+  },
+  "cq6": {
+    "Power": {
+      "id": "BV1AM411B7oZ",
+      "title": "重庆轨道交通6号线 川仪安萨尔多布瑞达IGBT-VVVF 高清电磁线圈录音",
+      "author": "CR400AF-B-2116",
+      "start": 22.96,
+      "end": 41.86
+    },
+    "Brake": {
+      "id": "BV1AM411B7oZ",
+      "title": "重庆轨道交通6号线 川仪安萨尔多布瑞达IGBT-VVVF 高清电磁线圈录音",
+      "author": "CR400AF-B-2116",
+      "start": 67.32,
+      "end": 86.24
+    }
+  },
+  "cq6b": {
+    "Power": {
+      "id": "BV1jVk8zNEy2",
+      "title": "[全网首发]重庆轨道交通6号线东延段增购车06080电磁录音（中车时代T-powerTGN51V）",
+      "author": "ZTFF-02064",
+      "start": 19.12,
+      "end": 38.62
+    },
+    "Brake": {
+      "id": "BV1jVk8zNEy2",
+      "title": "[全网首发]重庆轨道交通6号线东延段增购车06080电磁录音（中车时代T-powerTGN51V）",
+      "author": "ZTFF-02064",
+      "start": 95.92,
+      "end": 119.54
+    }
+  },
+  "cq9": {
+    "Power": {
+      "id": "BV1wUkwB2Ew3",
+      "title": "4.68km/h/s加速，动听ABB五度和声！重庆轨道交通9号线列车走行音",
+      "author": "CR400AF-S-2216",
+      "start": 18.21,
+      "end": 34.4
+    },
+    "Brake": {
+      "id": "BV1wUkwB2Ew3",
+      "title": "4.68km/h/s加速，动听ABB五度和声！重庆轨道交通9号线列车走行音",
+      "author": "CR400AF-S-2216",
+      "start": 73.02,
+      "end": 84.63
+    }
+  },
+  "cq10": {
+    "Power": {
+      "id": "BV1QJ4m177VJ",
+      "title": "重庆轨道交通10号线走行音/白噪音",
+      "author": "SFM06-0102",
+      "start": 26.46,
+      "end": 46.84
+    },
+    "Brake": {
+      "id": "BV1yF411D7Uz",
+      "title": "【电磁录音频谱】重庆轨道交通1号线增购／9号线／10号线一期／四号线二期四方所",
+      "author": "368TYZ-XIS03H",
+      "start": 46.29,
+      "end": 60.89
+    }
+  },
+  "cq15": {
+    "Power": {
+      "id": "BV16YWB6qEvz",
+      "title": "【首发】【电磁录音】重庆轨道交通15号线时代永磁电磁录音",
+      "author": "森林胖胖熊",
+      "start": 34.8,
+      "end": 61.87
+    },
+    "Brake": {
+      "id": "BV16YWB6qEvz",
+      "title": "【首发】【电磁录音】重庆轨道交通15号线时代永磁电磁录音",
+      "author": "森林胖胖熊",
+      "start": 145.29,
+      "end": 180.13
+    }
+  },
+  "cq18": {
+    "Power": {
+      "id": "BV16Xb6zgE4F",
+      "title": "【电磁录音】重庆轨道交通18号线电磁录音",
+      "author": "SFM06-0102",
+      "start": 36.74,
+      "end": 58.74
+    },
+    "Brake": {
+      "id": "BV16Xb6zgE4F",
+      "title": "【电磁录音】重庆轨道交通18号线电磁录音",
+      "author": "SFM06-0102",
+      "start": 95.48,
+      "end": 119.56
+    }
+  },
+  "cqloop": {
+    "Power": {
+      "id": "BV1dw4m1r7tX",
+      "title": "【重庆地铁】环线（0号线）列车时代VVVF+永济电机走行音录音",
+      "author": "無敗の三冠ウマ娘05035",
+      "start": 1.85,
+      "end": 20.44
+    },
+    "Brake": {
+      "id": "BV1dw4m1r7tX",
+      "title": "【重庆地铁】环线（0号线）列车时代VVVF+永济电机走行音录音",
+      "author": "無敗の三冠ウマ娘05035",
+      "start": 78.48,
+      "end": 94.82
+    }
+  },
+  "cqjt": {
+    "Power": {
+      "id": "BV1eT411H7P4",
+      "title": "重庆轨道交通江跳线 四方所IGBT-VVVF 电磁线圈录音 交直流切换区间",
+      "author": "CR400AF-B-2116",
+      "start": 35.32,
+      "end": 58.56
+    },
+    "Brake": {
+      "id": "BV1eT411H7P4",
+      "title": "重庆轨道交通江跳线 四方所IGBT-VVVF 电磁线圈录音 交直流切换区间",
+      "author": "CR400AF-B-2116",
+      "start": 144.23,
+      "end": 167.82
+    },
+    "Cruise": {
+      "id": "BV1Sp6KBAETW",
+      "title": "加速优秀，收敛型随机载波！重庆轨道交通江跳线列车走行音（双福-享堂）",
+      "author": "CR400AF-S-2216",
+      "start": 96.18,
+      "end": 115.91
+    }
+  },
+  "cqbt": {
+    "Power": {
+      "id": "BV1qnRjBLEXB_p1",
+      "title": "【重庆轨道交通】四方所高速永磁！璧铜线滤波电磁录音 p01 134304",
+      "author": "T7010_S25K",
+      "start": 15.43,
+      "end": 37.86
+    },
+    "Brake": {
+      "id": "BV1qnRjBLEXB_p1",
+      "title": "【重庆轨道交通】四方所高速永磁！璧铜线滤波电磁录音 p01 134304",
+      "author": "T7010_S25K",
+      "start": 127.65,
+      "end": 153.4
+    }
+  },
+  "cq3b": {
+    "Power": {
+      "id": "BV1w3igBpEpR_p1",
+      "title": "【新改造车速递】重庆轨道交通3号线03029电磁录音+区间运行+出站 p01 电磁录音红旗河沟-观音桥（日立三电平IGBT-VVVF）",
+      "author": "森林胖胖熊",
+      "start": 12.15,
+      "end": 32.14
+    },
+    "Brake": {
+      "id": "BV1w3igBpEpR_p1",
+      "title": "【新改造车速递】重庆轨道交通3号线03029电磁录音+区间运行+出站 p01 电磁录音红旗河沟-观音桥（日立三电平IGBT-VVVF）",
+      "author": "森林胖胖熊",
+      "start": 79.67,
+      "end": 99.82
+    },
+    "Cruise": {
+      "id": "BV1w3igBpEpR_p1",
+      "title": "【新改造车速递】重庆轨道交通3号线03029电磁录音+区间运行+出站 p01 电磁录音红旗河沟-观音桥（日立三电平IGBT-VVVF）",
+      "author": "森林胖胖熊",
+      "start": 39.86,
+      "end": 50.43
+    }
+  },
+  "cqgb": {
+    "Power": {
+      "id": "BV1AM411B7oZ",
+      "title": "重庆轨道交通6号线 川仪安萨尔多布瑞达IGBT-VVVF 高清电磁线圈录音",
+      "author": "CR400AF-B-2116",
+      "start": 22.96,
+      "end": 41.86
+    },
+    "Brake": {
+      "id": "BV1AM411B7oZ",
+      "title": "重庆轨道交通6号线 川仪安萨尔多布瑞达IGBT-VVVF 高清电磁线圈录音",
+      "author": "CR400AF-B-2116",
+      "start": 67.32,
+      "end": 86.24
+    }
+  }
+}

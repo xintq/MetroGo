@@ -1,0 +1,104 @@
+/* 行车屏保留站名、车门、广播和相邻各站。驾驶指令在上方独立的状态栏。 */
+.center-column {
+  display:grid;grid-template-rows:minmax(0,1fr) var(--base-key);gap:var(--gap);
+  min-height:0;min-width:0;padding-bottom:2px;
+}
+.line-screen {
+  container:service / size;
+  border-radius:12px;min-height:0;min-width:0;
+  background:linear-gradient(130deg,#102940,#071a2c 80%);
+  box-shadow:var(--bezel);
+}
+.service-panel {
+  height:100%;padding:3px clamp(8px,2.65cqw,25px);
+  display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:52fr 48fr;
+  grid-template-areas:'now doors' 'route route';
+  align-items:center;column-gap:clamp(5px,1.25cqw,16px);
+  font-size:clamp(12px,2.6cqw,16px);font-weight:560;font-variant-numeric:tabular-nums;
+}
+.screen-top {display:flex;grid-area:now;align-items:center;justify-content:flex-start;gap:clamp(5px,1.65cqw,16px);min-width:0;height:100%}
+.screen-top:hover,#stop-chain:hover {filter:brightness(1.17)}
+.next-label {font-size:clamp(12px,2.7cqw,19px);color:#aac2d9;font-weight:550}
+#next-name {font-size:clamp(15px,min(5.3cqw,25cqh),34px);color:#f5fbff;font-weight:700;min-width:0;overflow:hidden;text-overflow:ellipsis}
+#dist {font-size:clamp(13px,min(3.62cqw,18cqh),25px);color:#71cbff;font-weight:650}
+.door-light {grid-area:doors;justify-self:end;display:inline-flex;white-space:nowrap;gap:6px;align-items:center;color:#66dec0;font-weight:600;font-size:clamp(12px,2.75cqw,18px)}
+.open .door-light {color:#ffcc68}
+#stop-chain {grid-area:route;display:flex;align-items:center;align-self:stretch;border-top:1px solid #86b1d138;gap:0;min-width:0}
+.station {line-height:1.14;gap:clamp(3px,4cqh,9px);font-size:clamp(11px,min(2.7cqw,12.4cqh),18px);letter-spacing:.01em}
+.station i {width:clamp(9px,9cqh,14px);height:clamp(9px,9cqh,14px);border-width:2px}
+.station:not(:last-child):before {top:clamp(3.5px,3.8cqh,5.6px);height:clamp(2px,2.1cqh,4px)}
+.station.current i {box-shadow:0 0 0 2px var(--line),0 0 10px var(--line)}
+.desk-display {display:none;grid-area:message;min-width:0;align-items:center;justify-items:start}
+.service-panel:has(.desk-display>div:not([hidden])) {
+  grid-template-rows:35fr 24fr 41fr;
+  grid-template-areas:'now doors' 'message message' 'route route';
+}
+.desk-display:has(>div:not([hidden])) {display:grid}
+.desk-display>div {
+  grid-area:1/1;min-width:0;max-width:100%;display:flex;align-items:center;gap:6px;
+  font-size:clamp(10px,min(3cqw,13cqh),16px);font-weight:590;line-height:1.14;color:#b8efff;
+}
+.radio b {overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.radio svg {color:#58dfbc;width:1.22em;height:1.22em}
+.radio span {font-size:.77em;padding:1px 4px;border-radius:4px;border:1px solid #89cde180;white-space:nowrap}
+#toast {color:#ffdc89}
+.desk-display:has(#toast:not([hidden])) .radio {visibility:hidden}
+@container service (max-width:471px) {
+  .service-panel {column-gap:4px}
+  #next-name {font-size:clamp(13px,4.7cqw,19px)}
+  .long-name #next-name {font-size:clamp(12px,3.98cqw,17px)}
+  #dist {font-size:clamp(12px,3.75cqw,16px)}
+  .door-light {font-size:11px}
+  .station {font-size:clamp(10px,3.1cqw,12px)}
+}
+@container service (max-width:353px) {
+  .service-panel {padding:1px 6px;column-gap:4px}
+  .screen-top.long-name .next-label {display:none}
+  .screen-top {gap:4px}
+  .screen-top.here #dist {display:none}
+  .screen-top.here .next-label {display:inline;font-size:10px}
+  .station {font-size:10px}
+  .door-light {gap:4px}
+  .radio span {display:none}
+}
+@container service (max-width:281px) {
+  .next-label,.screen-top.here.long-name .next-label {display:none}
+  .door-light {font-size:10px}
+  .station {font-size:9.5px}
+  .station.past:first-child,.station:last-child:not(.upcoming):not(.current),
+  .station:nth-last-child(2):has(+ .station:last-child:not(.upcoming):not(.current)):before {display:none}
+  .service-panel {padding:0 5px}
+  #next-name {font-size:12px}
+  .station.current i {box-shadow:0 0 0 1.5px var(--line)}
+  #dist {font-size:11px}
+}
+#glass-notice button {
+  color:#ffe19b;background:#ffb6321a;box-shadow:inset 0 0 0 1px #ffc56575;
+  font-size:max(12px,1em);line-height:1.04;gap:6px;min-height:clamp(26px,23cqh,32px);
+  border-radius:5px;padding:0 7px;touch-action:manipulation;
+}
+@media (pointer:coarse) {
+  #glass-notice button {min-height:clamp(28px,23cqh,34px);font-size:max(13px,1em)}
+}
+@container service (max-width:223px) {
+  #glass-notice button {gap:3px;padding:0 5px}
+  #glass-notice svg {display:none}
+}
+@container service (max-width:177px) {
+  #glass-condition {display:none}
+}
+#glass-notice button:hover {background:#29415b;color:#fff4bc}
+#glass-notice svg {height:1.14em;width:1.14em}
+.desk-display:has(#toast:not([hidden])) #glass-notice,#game:not([data-view=cab]) #glass-notice {display:none}
+/* 报站和玻璃提醒可以同时操作，紧急提示仍独占一行。 */
+.desk-display:has(#radio:not([hidden])):has(#glass-notice:not([hidden])):not(:has(#toast:not([hidden]))) {
+  grid-template-columns:minmax(0,1fr) max-content;column-gap:5px;
+}
+#radio:not([hidden]) ~ #glass-notice {grid-column:2}
+@container service (max-width:462px) {
+  #radio:not([hidden]) ~ #glass-notice #glass-condition {display:none}
+}
+@container service (max-width:300px) {
+  #radio:not([hidden]) ~ #glass-notice svg {display:none}
+}
+#game:has(#glass-notice:not([hidden]))[data-view=cab] .wiper-key {box-shadow:0 0 0 2px #ffc565,0 0 11px #ffbd5066}

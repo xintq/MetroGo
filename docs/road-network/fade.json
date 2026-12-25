@@ -1,0 +1,816 @@
+{
+  "totals": [
+    {
+      "detail": "high",
+      "lines": 26,
+      "columns": 1030,
+      "blended": 33317,
+      "solidFaces": 47991856,
+      "fadedFaces": 1166802,
+      "matches": 404902,
+      "earth": 0
+    },
+    {
+      "detail": "low",
+      "lines": 26,
+      "columns": 1030,
+      "blended": 2309,
+      "solidFaces": 41674614,
+      "fadedFaces": 1058722,
+      "matches": 405456,
+      "earth": 0
+    },
+    {
+      "detail": "far",
+      "lines": 26,
+      "columns": 1030,
+      "blended": 2309,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    }
+  ],
+  "records": [
+    {
+      "id": "dl3",
+      "detail": "high",
+      "columns": 78,
+      "blended": 1263,
+      "solidFaces": 2863568,
+      "fadedFaces": 72868,
+      "matches": 27436,
+      "earth": 0
+    },
+    {
+      "id": "dl3",
+      "detail": "low",
+      "columns": 78,
+      "blended": 78,
+      "solidFaces": 2536728,
+      "fadedFaces": 68148,
+      "matches": 27436,
+      "earth": 0
+    },
+    {
+      "id": "dl3",
+      "detail": "far",
+      "columns": 78,
+      "blended": 78,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "dl3b",
+      "detail": "high",
+      "columns": 0,
+      "blended": 38,
+      "solidFaces": 582106,
+      "fadedFaces": 17588,
+      "matches": 7048,
+      "earth": 0
+    },
+    {
+      "id": "dl3b",
+      "detail": "low",
+      "columns": 0,
+      "blended": 0,
+      "solidFaces": 520266,
+      "fadedFaces": 17042,
+      "matches": 7048,
+      "earth": 0
+    },
+    {
+      "id": "dl3b",
+      "detail": "far",
+      "columns": 0,
+      "blended": 0,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "dl12",
+      "detail": "high",
+      "columns": 0,
+      "blended": 177,
+      "solidFaces": 1253626,
+      "fadedFaces": 24469,
+      "matches": 9806,
+      "earth": 0
+    },
+    {
+      "id": "dl12",
+      "detail": "low",
+      "columns": 0,
+      "blended": 0,
+      "solidFaces": 996546,
+      "fadedFaces": 23151,
+      "matches": 9806,
+      "earth": 0
+    },
+    {
+      "id": "dl12",
+      "detail": "far",
+      "columns": 0,
+      "blended": 0,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "dl13",
+      "detail": "high",
+      "columns": 19,
+      "blended": 202,
+      "solidFaces": 1016035,
+      "fadedFaces": 20370,
+      "matches": 8145,
+      "earth": 0
+    },
+    {
+      "id": "dl13",
+      "detail": "low",
+      "columns": 19,
+      "blended": 19,
+      "solidFaces": 775097,
+      "fadedFaces": 19390,
+      "matches": 8145,
+      "earth": 0
+    },
+    {
+      "id": "dl13",
+      "detail": "far",
+      "columns": 19,
+      "blended": 19,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "dl201",
+      "detail": "high",
+      "columns": 44,
+      "blended": 509,
+      "solidFaces": 928256,
+      "fadedFaces": 24343,
+      "matches": 8839,
+      "earth": 0
+    },
+    {
+      "id": "dl201",
+      "detail": "low",
+      "columns": 44,
+      "blended": 44,
+      "solidFaces": 833484,
+      "fadedFaces": 22433,
+      "matches": 8850,
+      "earth": 0
+    },
+    {
+      "id": "dl201",
+      "detail": "far",
+      "columns": 44,
+      "blended": 44,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "dl202",
+      "detail": "high",
+      "columns": 10,
+      "blended": 368,
+      "solidFaces": 970150,
+      "fadedFaces": 24014,
+      "matches": 8982,
+      "earth": 0
+    },
+    {
+      "id": "dl202",
+      "detail": "low",
+      "columns": 10,
+      "blended": 10,
+      "solidFaces": 905326,
+      "fadedFaces": 22376,
+      "matches": 8982,
+      "earth": 0
+    },
+    {
+      "id": "dl202",
+      "detail": "far",
+      "columns": 10,
+      "blended": 10,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "sy3",
+      "detail": "high",
+      "columns": 2,
+      "blended": 43,
+      "solidFaces": 491232,
+      "fadedFaces": 15302,
+      "matches": 6318,
+      "earth": 0
+    },
+    {
+      "id": "sy3",
+      "detail": "low",
+      "columns": 2,
+      "blended": 2,
+      "solidFaces": 437228,
+      "fadedFaces": 14574,
+      "matches": 6318,
+      "earth": 0
+    },
+    {
+      "id": "sy3",
+      "detail": "far",
+      "columns": 2,
+      "blended": 2,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "qd8",
+      "detail": "high",
+      "columns": 20,
+      "blended": 81,
+      "solidFaces": 505312,
+      "fadedFaces": 12274,
+      "matches": 4964,
+      "earth": 0
+    },
+    {
+      "id": "qd8",
+      "detail": "low",
+      "columns": 20,
+      "blended": 20,
+      "solidFaces": 467172,
+      "fadedFaces": 12106,
+      "matches": 4964,
+      "earth": 0
+    },
+    {
+      "id": "qd8",
+      "detail": "far",
+      "columns": 20,
+      "blended": 20,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "qd11",
+      "detail": "high",
+      "columns": 1,
+      "blended": 210,
+      "solidFaces": 1544754,
+      "fadedFaces": 32888,
+      "matches": 13224,
+      "earth": 0
+    },
+    {
+      "id": "qd11",
+      "detail": "low",
+      "columns": 1,
+      "blended": 1,
+      "solidFaces": 1282070,
+      "fadedFaces": 31400,
+      "matches": 13228,
+      "earth": 0
+    },
+    {
+      "id": "qd11",
+      "detail": "far",
+      "columns": 1,
+      "blended": 1,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "qd13",
+      "detail": "high",
+      "columns": 9,
+      "blended": 131,
+      "solidFaces": 1229372,
+      "fadedFaces": 33223,
+      "matches": 13450,
+      "earth": 0
+    },
+    {
+      "id": "qd13",
+      "detail": "low",
+      "columns": 9,
+      "blended": 9,
+      "solidFaces": 993934,
+      "fadedFaces": 31883,
+      "matches": 13450,
+      "earth": 0
+    },
+    {
+      "id": "qd13",
+      "detail": "far",
+      "columns": 9,
+      "blended": 9,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "cq1",
+      "detail": "high",
+      "columns": 5,
+      "blended": 698,
+      "solidFaces": 1265286,
+      "fadedFaces": 30747,
+      "matches": 11314,
+      "earth": 0
+    },
+    {
+      "id": "cq1",
+      "detail": "low",
+      "columns": 5,
+      "blended": 141,
+      "solidFaces": 1077976,
+      "fadedFaces": 28431,
+      "matches": 11379,
+      "earth": 0
+    },
+    {
+      "id": "cq1",
+      "detail": "far",
+      "columns": 5,
+      "blended": 141,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "cq2",
+      "detail": "high",
+      "columns": 56,
+      "blended": 2763,
+      "solidFaces": 2683827,
+      "fadedFaces": 70604,
+      "matches": 22472,
+      "earth": 0
+    },
+    {
+      "id": "cq2",
+      "detail": "low",
+      "columns": 56,
+      "blended": 92,
+      "solidFaces": 2324937,
+      "fadedFaces": 61816,
+      "matches": 22495,
+      "earth": 0
+    },
+    {
+      "id": "cq2",
+      "detail": "far",
+      "columns": 56,
+      "blended": 92,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "cq3",
+      "detail": "high",
+      "columns": 53,
+      "blended": 3106,
+      "solidFaces": 3947484,
+      "fadedFaces": 90763,
+      "matches": 30185,
+      "earth": 0
+    },
+    {
+      "id": "cq3",
+      "detail": "low",
+      "columns": 53,
+      "blended": 53,
+      "solidFaces": 3390320,
+      "fadedFaces": 80703,
+      "matches": 30296,
+      "earth": 0
+    },
+    {
+      "id": "cq3",
+      "detail": "far",
+      "columns": 53,
+      "blended": 53,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "cq3b",
+      "detail": "high",
+      "columns": 15,
+      "blended": 810,
+      "solidFaces": 706492,
+      "fadedFaces": 22194,
+      "matches": 7462,
+      "earth": 0
+    },
+    {
+      "id": "cq3b",
+      "detail": "low",
+      "columns": 15,
+      "blended": 15,
+      "solidFaces": 611346,
+      "fadedFaces": 19426,
+      "matches": 7462,
+      "earth": 0
+    },
+    {
+      "id": "cq3b",
+      "detail": "far",
+      "columns": 15,
+      "blended": 15,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "cq4",
+      "detail": "high",
+      "columns": 66,
+      "blended": 1841,
+      "solidFaces": 2467544,
+      "fadedFaces": 51272,
+      "matches": 17170,
+      "earth": 0
+    },
+    {
+      "id": "cq4",
+      "detail": "low",
+      "columns": 66,
+      "blended": 271,
+      "solidFaces": 2145436,
+      "fadedFaces": 46112,
+      "matches": 17170,
+      "earth": 0
+    },
+    {
+      "id": "cq4",
+      "detail": "far",
+      "columns": 66,
+      "blended": 271,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "cq5",
+      "detail": "high",
+      "columns": 62,
+      "blended": 2593,
+      "solidFaces": 3841712,
+      "fadedFaces": 91049,
+      "matches": 30942,
+      "earth": 0
+    },
+    {
+      "id": "cq5",
+      "detail": "low",
+      "columns": 62,
+      "blended": 62,
+      "solidFaces": 3397546,
+      "fadedFaces": 82553,
+      "matches": 31014,
+      "earth": 0
+    },
+    {
+      "id": "cq5",
+      "detail": "far",
+      "columns": 62,
+      "blended": 62,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "cq6",
+      "detail": "high",
+      "columns": 125,
+      "blended": 3663,
+      "solidFaces": 3839753,
+      "fadedFaces": 107096,
+      "matches": 36097,
+      "earth": 0
+    },
+    {
+      "id": "cq6",
+      "detail": "low",
+      "columns": 125,
+      "blended": 367,
+      "solidFaces": 3355891,
+      "fadedFaces": 96496,
+      "matches": 36128,
+      "earth": 0
+    },
+    {
+      "id": "cq6",
+      "detail": "far",
+      "columns": 125,
+      "blended": 367,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "cq6b",
+      "detail": "high",
+      "columns": 2,
+      "blended": 495,
+      "solidFaces": 456932,
+      "fadedFaces": 16748,
+      "matches": 5582,
+      "earth": 0
+    },
+    {
+      "id": "cq6b",
+      "detail": "low",
+      "columns": 2,
+      "blended": 2,
+      "solidFaces": 396080,
+      "fadedFaces": 15574,
+      "matches": 5582,
+      "earth": 0
+    },
+    {
+      "id": "cq6b",
+      "detail": "far",
+      "columns": 2,
+      "blended": 2,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "cq9",
+      "detail": "high",
+      "columns": 87,
+      "blended": 2684,
+      "solidFaces": 3346454,
+      "fadedFaces": 69349,
+      "matches": 23260,
+      "earth": 0
+    },
+    {
+      "id": "cq9",
+      "detail": "low",
+      "columns": 87,
+      "blended": 483,
+      "solidFaces": 2934902,
+      "fadedFaces": 62767,
+      "matches": 23316,
+      "earth": 0
+    },
+    {
+      "id": "cq9",
+      "detail": "far",
+      "columns": 87,
+      "blended": 483,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "cq10",
+      "detail": "high",
+      "columns": 87,
+      "blended": 3224,
+      "solidFaces": 3054523,
+      "fadedFaces": 76622,
+      "matches": 24538,
+      "earth": 0
+    },
+    {
+      "id": "cq10",
+      "detail": "low",
+      "columns": 87,
+      "blended": 351,
+      "solidFaces": 2660899,
+      "fadedFaces": 67998,
+      "matches": 24575,
+      "earth": 0
+    },
+    {
+      "id": "cq10",
+      "detail": "far",
+      "columns": 87,
+      "blended": 351,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "cq15",
+      "detail": "high",
+      "columns": 38,
+      "blended": 1900,
+      "solidFaces": 2724888,
+      "fadedFaces": 69900,
+      "matches": 24004,
+      "earth": 0
+    },
+    {
+      "id": "cq15",
+      "detail": "low",
+      "columns": 38,
+      "blended": 38,
+      "solidFaces": 2401078,
+      "fadedFaces": 63226,
+      "matches": 24073,
+      "earth": 0
+    },
+    {
+      "id": "cq15",
+      "detail": "far",
+      "columns": 38,
+      "blended": 38,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "cq18",
+      "detail": "high",
+      "columns": 43,
+      "blended": 1419,
+      "solidFaces": 1292176,
+      "fadedFaces": 32673,
+      "matches": 10302,
+      "earth": 0
+    },
+    {
+      "id": "cq18",
+      "detail": "low",
+      "columns": 43,
+      "blended": 43,
+      "solidFaces": 1141624,
+      "fadedFaces": 28215,
+      "matches": 10304,
+      "earth": 0
+    },
+    {
+      "id": "cq18",
+      "detail": "far",
+      "columns": 43,
+      "blended": 43,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "cqgb",
+      "detail": "high",
+      "columns": 70,
+      "blended": 961,
+      "solidFaces": 1561816,
+      "fadedFaces": 28212,
+      "matches": 9134,
+      "earth": 0
+    },
+    {
+      "id": "cqgb",
+      "detail": "low",
+      "columns": 70,
+      "blended": 70,
+      "solidFaces": 1382198,
+      "fadedFaces": 25838,
+      "matches": 9167,
+      "earth": 0
+    },
+    {
+      "id": "cqgb",
+      "detail": "far",
+      "columns": 70,
+      "blended": 70,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "cqloop",
+      "detail": "high",
+      "columns": 98,
+      "blended": 3031,
+      "solidFaces": 3323863,
+      "fadedFaces": 75457,
+      "matches": 23975,
+      "earth": 0
+    },
+    {
+      "id": "cqloop",
+      "detail": "low",
+      "columns": 98,
+      "blended": 98,
+      "solidFaces": 2910085,
+      "fadedFaces": 64507,
+      "matches": 23999,
+      "earth": 0
+    },
+    {
+      "id": "cqloop",
+      "detail": "far",
+      "columns": 98,
+      "blended": 98,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "cqjt",
+      "detail": "high",
+      "columns": 16,
+      "blended": 622,
+      "solidFaces": 1204856,
+      "fadedFaces": 28525,
+      "matches": 10006,
+      "earth": 0
+    },
+    {
+      "id": "cqjt",
+      "detail": "low",
+      "columns": 16,
+      "blended": 16,
+      "solidFaces": 1054764,
+      "fadedFaces": 26007,
+      "matches": 10008,
+      "earth": 0
+    },
+    {
+      "id": "cqjt",
+      "detail": "far",
+      "columns": 16,
+      "blended": 16,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    },
+    {
+      "id": "cqbt",
+      "detail": "high",
+      "columns": 24,
+      "blended": 485,
+      "solidFaces": 889839,
+      "fadedFaces": 28252,
+      "matches": 10247,
+      "earth": 0
+    },
+    {
+      "id": "cqbt",
+      "detail": "low",
+      "columns": 24,
+      "blended": 24,
+      "solidFaces": 741681,
+      "fadedFaces": 26550,
+      "matches": 10261,
+      "earth": 0
+    },
+    {
+      "id": "cqbt",
+      "detail": "far",
+      "columns": 24,
+      "blended": 24,
+      "solidFaces": 0,
+      "fadedFaces": 0,
+      "matches": 0,
+      "earth": 0
+    }
+  ]
+}

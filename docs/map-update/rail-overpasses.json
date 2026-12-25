@@ -1,0 +1,2115 @@
+{
+  "summary": {
+    "lines": 39,
+    "contacts": 101,
+    "junction": 41,
+    "below": 22,
+    "above": 38,
+    "bridges": 37,
+    "upperDecks": 23,
+    "lowerDecks": 14,
+    "approaches": 1,
+    "piers": 713,
+    "turnouts": 5,
+    "turnoutColumns": 15,
+    "excluded": 540
+  },
+  "report": [
+    {
+      "id": "dl3",
+      "ways": [
+        232559461
+      ],
+      "name": "开发区分岔高架",
+      "contacts": [
+        27019.9
+      ],
+      "style": "metro",
+      "level": "above",
+      "columns": 24,
+      "longest": 33,
+      "offset": 0.07,
+      "height": 8,
+      "measurements": 320
+    },
+    {
+      "id": "dl12",
+      "ways": [
+        404548103
+      ],
+      "name": "铁山站外出入段线",
+      "contacts": [
+        36419.3
+      ],
+      "style": "metro",
+      "level": "above",
+      "columns": 21,
+      "longest": 33,
+      "offset": 0.01,
+      "height": 8.54,
+      "measurements": 106
+    },
+    {
+      "id": "dl13",
+      "ways": [
+        153184014,
+        1528125464
+      ],
+      "name": "沈大高速线",
+      "contacts": [
+        24984.8,
+        24990
+      ],
+      "style": "highspeed",
+      "level": "above",
+      "columns": 25,
+      "longest": 39,
+      "offset": 0.08,
+      "height": 9.4,
+      "measurements": 240
+    },
+    {
+      "id": "dl13",
+      "ways": [
+        1528125452,
+        232353069
+      ],
+      "name": "沈大高速线",
+      "contacts": [
+        37112,
+        37118.1
+      ],
+      "style": "highspeed",
+      "level": "above",
+      "columns": 26,
+      "longest": 36,
+      "offset": 0.03,
+      "height": 10.07,
+      "measurements": 264
+    },
+    {
+      "id": "sy3",
+      "ways": [
+        807843617
+      ],
+      "name": "开发二十二号路铁路桥",
+      "contacts": [
+        4196.4
+      ],
+      "style": "rail",
+      "level": "below",
+      "columns": 7,
+      "longest": 33,
+      "offset": 0.15,
+      "height": 7.54,
+      "measurements": 70
+    },
+    {
+      "id": "qd11",
+      "ways": [
+        757423447
+      ],
+      "name": "海洋大学出入段线",
+      "contacts": [
+        7427.6
+      ],
+      "style": "metro",
+      "level": "above",
+      "columns": 18,
+      "longest": 36,
+      "offset": 0.49,
+      "height": 7.71,
+      "measurements": 256
+    },
+    {
+      "id": "qd13",
+      "ways": [
+        1358268624
+      ],
+      "name": "张家楼铁路专用线",
+      "contacts": [
+        35256.1
+      ],
+      "style": "rail",
+      "level": "above",
+      "columns": 26,
+      "longest": 36,
+      "offset": 0.18,
+      "height": 9.28,
+      "measurements": 74
+    },
+    {
+      "id": "qd13",
+      "ways": [
+        1225540220,
+        624301940
+      ],
+      "name": "董家口线",
+      "contacts": [
+        66312.5,
+        66323.9
+      ],
+      "style": "rail",
+      "level": "above",
+      "columns": 20,
+      "longest": 36,
+      "offset": 0.09,
+      "height": 9.74,
+      "measurements": 360
+    },
+    {
+      "id": "qd13",
+      "ways": [
+        660307153,
+        1552067719
+      ],
+      "name": "古镇口出入段线",
+      "contacts": [
+        43546.5,
+        43591.4
+      ],
+      "style": "metro",
+      "level": "below",
+      "columns": 15,
+      "longest": 36,
+      "offset": 0.2,
+      "height": 7.16,
+      "measurements": 1944
+    },
+    {
+      "id": "cq1",
+      "ways": [
+        1046092146,
+        1046092142
+      ],
+      "name": "赖家桥出入段线",
+      "contacts": [
+        28692.1,
+        28702.3
+      ],
+      "style": "metro",
+      "level": "below",
+      "columns": 19,
+      "longest": 36,
+      "offset": 1.16,
+      "height": 7.8,
+      "measurements": 1710
+    },
+    {
+      "id": "cq2",
+      "ways": [
+        1134456894,
+        907042297
+      ],
+      "name": "曾家岩大桥轨道 10 号线",
+      "contacts": [
+        3275.2,
+        3280.6
+      ],
+      "style": "shared",
+      "level": "above",
+      "columns": 7,
+      "longest": 69,
+      "offset": 1.03,
+      "height": 9.55,
+      "measurements": 224
+    },
+    {
+      "id": "cq2",
+      "ways": [
+        174721848,
+        1055889732
+      ],
+      "name": "渝澳大桥轨道 3 号线",
+      "contacts": [
+        4454.9,
+        4458.6
+      ],
+      "style": "river",
+      "level": "above",
+      "columns": 12,
+      "longest": 66,
+      "offset": 1.81,
+      "height": 34.04,
+      "measurements": 172
+    },
+    {
+      "id": "cq2",
+      "ways": [
+        551304482
+      ],
+      "name": "白居寺出入段线",
+      "contacts": [
+        25724.5
+      ],
+      "style": "beam",
+      "level": "below",
+      "columns": 12,
+      "longest": 24,
+      "offset": 2.9,
+      "height": 6.01,
+      "measurements": 432
+    },
+    {
+      "id": "cq2",
+      "ways": [
+        815644102
+      ],
+      "name": "大堰出入段线",
+      "contacts": [
+        13031.8
+      ],
+      "style": "beam",
+      "level": "below",
+      "columns": 16,
+      "longest": 27,
+      "offset": 0.15,
+      "height": 6.2,
+      "measurements": 80
+    },
+    {
+      "id": "cq3",
+      "ways": [
+        551320853
+      ],
+      "name": "鱼胡路出入段线",
+      "contacts": [
+        3877.8
+      ],
+      "style": "beam",
+      "level": "above",
+      "columns": 21,
+      "longest": 30,
+      "offset": 1.62,
+      "height": 8.4,
+      "measurements": 184
+    },
+    {
+      "id": "cq3",
+      "ways": [
+        825814199,
+        825814197
+      ],
+      "name": "牛角沱下层 2 号线",
+      "contacts": [
+        26199.2,
+        26203
+      ],
+      "style": "beam",
+      "level": "below",
+      "columns": 12,
+      "longest": 27,
+      "offset": 2.56,
+      "height": 10.48,
+      "measurements": 184
+    },
+    {
+      "id": "cq3b",
+      "ways": [
+        1112341013,
+        773885623
+      ],
+      "name": "观月路出入段线",
+      "contacts": [
+        7320,
+        7345.9
+      ],
+      "style": "beam",
+      "level": "above",
+      "columns": 28,
+      "longest": 27,
+      "offset": 0.84,
+      "height": 8.08,
+      "measurements": 1726
+    },
+    {
+      "id": "cq4",
+      "ways": [
+        155824720
+      ],
+      "name": "太平冲铁路侧线",
+      "contacts": [
+        34257.6
+      ],
+      "style": "rail",
+      "level": "above",
+      "columns": 5,
+      "longest": 36,
+      "offset": 1.01,
+      "height": 8.13,
+      "measurements": 82
+    },
+    {
+      "id": "cq4",
+      "ways": [
+        1085235065,
+        782651542
+      ],
+      "name": "唐家沱出入段线",
+      "contacts": [
+        33957.3,
+        33990.5
+      ],
+      "style": "metro",
+      "level": "above",
+      "columns": 35,
+      "longest": 33,
+      "offset": 0.52,
+      "height": 8.96,
+      "measurements": 984
+    },
+    {
+      "id": "cq4",
+      "ways": [
+        1465791895
+      ],
+      "name": "鱼嘴渝怀线桥",
+      "contacts": [
+        21446.1
+      ],
+      "style": "rail",
+      "level": "below",
+      "columns": 4,
+      "longest": 33,
+      "offset": 2.11,
+      "height": 10.79,
+      "measurements": 92
+    },
+    {
+      "id": "cq4",
+      "ways": [
+        103279712
+      ],
+      "name": "鱼嘴渝怀线复线桥",
+      "contacts": [
+        21507.2
+      ],
+      "style": "rail",
+      "level": "below",
+      "columns": 7,
+      "longest": 33,
+      "offset": 2.4,
+      "height": 6.93,
+      "measurements": 98
+    },
+    {
+      "id": "cq4",
+      "ways": [
+        537153677
+      ],
+      "name": "果园港专用右线",
+      "contacts": [
+        21688.2
+      ],
+      "style": "rail",
+      "level": "below",
+      "columns": 21,
+      "longest": 36,
+      "offset": 1.66,
+      "height": 7.27,
+      "measurements": 76
+    },
+    {
+      "id": "cq5",
+      "ways": [
+        734140924
+      ],
+      "name": "华岩中心出入段线",
+      "contacts": [
+        46158.2
+      ],
+      "style": "metro",
+      "level": "above",
+      "columns": 26,
+      "longest": 39,
+      "offset": 0.99,
+      "height": 8.87,
+      "measurements": 172
+    },
+    {
+      "id": "cq5",
+      "ways": [
+        1084266250
+      ],
+      "name": "江跳线联络线",
+      "contacts": [
+        47434.3
+      ],
+      "style": "metro",
+      "level": "above",
+      "columns": 21,
+      "longest": 36,
+      "offset": 0.02,
+      "height": 8.77,
+      "measurements": 360
+    },
+    {
+      "id": "cq6",
+      "ways": [
+        1217809642
+      ],
+      "name": "刘家坪分岔高架",
+      "contacts": [
+        4352.5
+      ],
+      "style": "metro",
+      "level": "above",
+      "columns": 30,
+      "longest": 36,
+      "offset": 0.88,
+      "height": 10.62,
+      "measurements": 254
+    },
+    {
+      "id": "cq6",
+      "ways": [
+        1217809641
+      ],
+      "name": "刘家坪东站支线返程引桥",
+      "contacts": [],
+      "style": "metro",
+      "level": "parallel",
+      "columns": 30,
+      "longest": 36,
+      "separation": 4.91,
+      "measurements": 325
+    },
+    {
+      "id": "cq6",
+      "ways": [
+        555489352
+      ],
+      "name": "刘家坪洞口出入段线",
+      "contacts": [
+        5393.1
+      ],
+      "style": "metro",
+      "level": "above",
+      "columns": 14,
+      "longest": 36,
+      "offset": 0,
+      "height": 8.68,
+      "measurements": 262
+    },
+    {
+      "id": "cq6",
+      "ways": [
+        775956474,
+        343423451
+      ],
+      "name": "兴胡线",
+      "contacts": [
+        31563.4,
+        31567.6
+      ],
+      "style": "rail",
+      "level": "above",
+      "columns": 24,
+      "longest": 36,
+      "offset": 1.84,
+      "height": 9.63,
+      "measurements": 226
+    },
+    {
+      "id": "cq6",
+      "ways": [
+        343423435,
+        1455938251
+      ],
+      "name": "沪蓉线",
+      "contacts": [
+        31583,
+        31587.8
+      ],
+      "style": "rail",
+      "level": "above",
+      "columns": 24,
+      "longest": 36,
+      "offset": 1.8,
+      "height": 10.22,
+      "measurements": 236
+    },
+    {
+      "id": "cq6",
+      "ways": [
+        533137476,
+        1214452156
+      ],
+      "name": "龙凤溪出入段线",
+      "contacts": [
+        53101.2,
+        53114
+      ],
+      "style": "metro",
+      "level": "above",
+      "columns": 16,
+      "longest": 33,
+      "offset": 0.34,
+      "height": 8.46,
+      "measurements": 302
+    },
+    {
+      "id": "cq6b",
+      "ways": [
+        327734433,
+        1214305382
+      ],
+      "name": "刘家坪下层 6 号线",
+      "contacts": [
+        452.2,
+        471.1
+      ],
+      "style": "metro",
+      "level": "below",
+      "columns": 29,
+      "longest": 36,
+      "offset": 1.08,
+      "height": 8.29,
+      "measurements": 402
+    },
+    {
+      "id": "cq10",
+      "ways": [
+        1492886020,
+        844060861
+      ],
+      "name": "渝熊线",
+      "contacts": [
+        25636.1,
+        25643.1
+      ],
+      "style": "rail",
+      "level": "above",
+      "columns": 15,
+      "longest": 33,
+      "offset": 0.93,
+      "height": 9.34,
+      "measurements": 272
+    },
+    {
+      "id": "cq10",
+      "ways": [
+        815816609,
+        815816610
+      ],
+      "name": "曾家岩下层 2 号线",
+      "contacts": [
+        8622.8,
+        8626.7
+      ],
+      "style": "beam",
+      "level": "below",
+      "columns": 18,
+      "longest": 30,
+      "offset": 1.04,
+      "height": 5.61,
+      "measurements": 176
+    },
+    {
+      "id": "cq18",
+      "ways": [
+        1153733526,
+        1153733523
+      ],
+      "name": "金鳌山出入段线",
+      "contacts": [
+        4690.8,
+        4738.9
+      ],
+      "style": "metro",
+      "level": "below",
+      "columns": 11,
+      "longest": 33,
+      "offset": 1.69,
+      "height": 7.31,
+      "measurements": 2210
+    },
+    {
+      "id": "cqloop",
+      "ways": [
+        658867537,
+        825292321
+      ],
+      "name": "四公里出入段线",
+      "contacts": [
+        30226.7,
+        30251.2,
+        30489.3,
+        30495.4
+      ],
+      "style": "metro",
+      "level": "above",
+      "columns": 24,
+      "longest": 33,
+      "offset": 1.14,
+      "height": 7.86,
+      "measurements": 1620
+    },
+    {
+      "id": "cqjt",
+      "ways": [
+        1558133286,
+        1216737080
+      ],
+      "name": "渝昆高速线",
+      "contacts": [
+        22146.1,
+        22153.8
+      ],
+      "style": "highspeed",
+      "level": "above",
+      "columns": 26,
+      "longest": 36,
+      "offset": 1.62,
+      "height": 10.23,
+      "measurements": 264
+    },
+    {
+      "id": "cqjt",
+      "ways": [
+        650261793,
+        1340039727
+      ],
+      "name": "跳磴渝贵线桥",
+      "contacts": [
+        696.5,
+        702.5
+      ],
+      "style": "rail",
+      "level": "below",
+      "columns": 9,
+      "longest": 39,
+      "offset": 0.9,
+      "height": 7.52,
+      "measurements": 244
+    },
+    {
+      "id": "cqjt",
+      "ways": [
+        672001304,
+        1451055365
+      ],
+      "name": "石林寺兴珞线桥",
+      "contacts": [
+        6538,
+        6541.8
+      ],
+      "style": "rail",
+      "level": "below",
+      "columns": 15,
+      "longest": 36,
+      "offset": 1.16,
+      "height": 7.32,
+      "measurements": 216
+    }
+  ],
+  "lines": [
+    {
+      "id": "dl3",
+      "contacts": [
+        {
+          "angle": 4.41,
+          "at": 22238.1,
+          "mid": 67.64,
+          "nodes": [
+            1658989793
+          ],
+          "rail": 225078407,
+          "separation": 0.28,
+          "way": 241123373,
+          "kind": "subway",
+          "service": "crossover",
+          "relation": "junction"
+        },
+        {
+          "angle": 7.32,
+          "at": 22238.6,
+          "mid": 278.69,
+          "nodes": [
+            1658989793
+          ],
+          "rail": 225078408,
+          "separation": 0.23,
+          "way": 188216330,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "junction"
+        },
+        {
+          "angle": 13.87,
+          "at": 27019.9,
+          "mid": 254.98,
+          "nodes": [],
+          "rail": 232559462,
+          "separation": null,
+          "way": 232559461,
+          "kind": "subway",
+          "name": "大连地铁3号线",
+          "relation": "above"
+        }
+      ]
+    },
+    {
+      "id": "dl12",
+      "contacts": [
+        {
+          "angle": 8.32,
+          "at": 18594.8,
+          "mid": 0.92,
+          "nodes": [
+            13910993741
+          ],
+          "rail": 1155357710,
+          "separation": 0.92,
+          "way": 1155357711,
+          "kind": "subway",
+          "service": "siding",
+          "relation": "junction"
+        },
+        {
+          "angle": 5.86,
+          "at": 18628.4,
+          "mid": 4.61,
+          "nodes": [
+            10744563168
+          ],
+          "rail": 814415263,
+          "separation": 4.61,
+          "way": 1155357688,
+          "kind": "subway",
+          "service": "siding",
+          "name": "大连地铁12号线",
+          "relation": "junction"
+        },
+        {
+          "angle": 4.34,
+          "at": 18920,
+          "mid": 5.07,
+          "nodes": [
+            10744563158
+          ],
+          "rail": 814415263,
+          "separation": 5.07,
+          "way": 1155357687,
+          "kind": "subway",
+          "service": "spur",
+          "relation": "junction"
+        },
+        {
+          "angle": 6.12,
+          "at": 28022.8,
+          "mid": 41.5,
+          "nodes": [
+            4068281637
+          ],
+          "rail": 814415263,
+          "separation": 1.77,
+          "way": 1155357715,
+          "kind": "subway",
+          "service": "spur",
+          "relation": "junction"
+        },
+        {
+          "angle": 20.62,
+          "at": 36419.3,
+          "mid": 403.31,
+          "nodes": [
+            5343741048
+          ],
+          "rail": 369623989,
+          "returnRail": true,
+          "separation": 326.73,
+          "way": 404548103,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "above"
+        }
+      ]
+    },
+    {
+      "id": "dl13",
+      "contacts": [
+        {
+          "angle": 69.38,
+          "at": 24984.8,
+          "mid": 826.66,
+          "nodes": [],
+          "rail": 933668257,
+          "separation": null,
+          "way": 153184014,
+          "kind": "rail",
+          "name": "沈大高速线",
+          "relation": "above"
+        },
+        {
+          "angle": 69.48,
+          "at": 24990,
+          "mid": 1208.17,
+          "nodes": [],
+          "rail": 933668257,
+          "separation": null,
+          "way": 1528125464,
+          "kind": "rail",
+          "name": "沈大高速线",
+          "relation": "above"
+        },
+        {
+          "angle": 59.83,
+          "at": 37112,
+          "mid": 2481.27,
+          "nodes": [],
+          "rail": 933664988,
+          "separation": null,
+          "way": 1528125452,
+          "kind": "rail",
+          "name": "沈大高速线",
+          "relation": "above"
+        },
+        {
+          "angle": 60.12,
+          "at": 37118.1,
+          "mid": 2477.01,
+          "nodes": [],
+          "rail": 933664988,
+          "separation": null,
+          "way": 232353069,
+          "kind": "rail",
+          "name": "沈大高速线",
+          "relation": "above"
+        }
+      ]
+    },
+    {
+      "id": "sy3",
+      "contacts": [
+        {
+          "angle": 81.68,
+          "at": 4196.4,
+          "mid": 13.22,
+          "nodes": [],
+          "rail": 1526422271,
+          "separation": null,
+          "way": 807843617,
+          "kind": "rail",
+          "relation": "below"
+        }
+      ]
+    },
+    {
+      "id": "qd11",
+      "contacts": [
+        {
+          "angle": 7.15,
+          "at": 6411,
+          "mid": 1.27,
+          "nodes": [
+            7073278809
+          ],
+          "rail": 583560495,
+          "separation": 1.27,
+          "way": 757423447,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "junction"
+        },
+        {
+          "angle": 12.89,
+          "at": 7427.6,
+          "mid": 1018.64,
+          "nodes": [],
+          "rail": 757423449,
+          "separation": null,
+          "way": 757423447,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "above"
+        },
+        {
+          "angle": 6.71,
+          "at": 18483.8,
+          "mid": 175.99,
+          "nodes": [
+            13827041801,
+            13827041804
+          ],
+          "rail": 583560497,
+          "separation": 1.18,
+          "way": 1513404726,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "junction"
+        },
+        {
+          "angle": 7.03,
+          "at": 18578.1,
+          "mid": 56.41,
+          "nodes": [
+            13827023000
+          ],
+          "rail": 583560497,
+          "separation": 0.02,
+          "way": 1513404725,
+          "kind": "subway",
+          "service": "crossover",
+          "relation": "junction"
+        },
+        {
+          "angle": 7.87,
+          "at": 37022,
+          "mid": 1.23,
+          "nodes": [
+            13628962540
+          ],
+          "rail": 525096788,
+          "separation": 1.23,
+          "way": 1486752556,
+          "kind": "subway",
+          "service": "crossover",
+          "relation": "junction"
+        },
+        {
+          "angle": 6.92,
+          "at": 44026.8,
+          "mid": 87.83,
+          "nodes": [
+            13627019963
+          ],
+          "rail": 525096792,
+          "separation": 0.87,
+          "way": 1486527811,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "junction"
+        },
+        {
+          "angle": 7.07,
+          "at": 44285.7,
+          "mid": 40.6,
+          "nodes": [
+            13627019959
+          ],
+          "rail": 525096792,
+          "separation": 0,
+          "way": 1486527809,
+          "kind": "subway",
+          "service": "crossover",
+          "relation": "junction"
+        },
+        {
+          "angle": 5.89,
+          "at": 49640.9,
+          "mid": 0,
+          "nodes": [
+            13628994921
+          ],
+          "rail": 525096792,
+          "separation": 0,
+          "way": 1486752562,
+          "kind": "subway",
+          "service": "crossover",
+          "relation": "junction"
+        },
+        {
+          "angle": 7.17,
+          "at": 49743.7,
+          "mid": 63.16,
+          "nodes": [
+            5579086065
+          ],
+          "rail": 525096792,
+          "separation": 0.68,
+          "way": 1486752560,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "junction"
+        }
+      ]
+    },
+    {
+      "id": "qd13",
+      "contacts": [
+        {
+          "angle": 74.96,
+          "at": 35256.1,
+          "mid": 405.89,
+          "nodes": [],
+          "rail": 968752582,
+          "separation": null,
+          "way": 1358268624,
+          "kind": "rail",
+          "service": "spur",
+          "relation": "above"
+        },
+        {
+          "angle": 8.51,
+          "at": 36963.8,
+          "mid": 0.39,
+          "nodes": [
+            6092375953
+          ],
+          "rail": 968752582,
+          "separation": 0.39,
+          "way": 649097435,
+          "kind": "subway",
+          "service": "crossover",
+          "relation": "junction"
+        },
+        {
+          "angle": 6.31,
+          "at": 43058.1,
+          "mid": 0,
+          "nodes": [
+            5898654706
+          ],
+          "rail": 968752582,
+          "separation": 0.01,
+          "way": 624654560,
+          "kind": "subway",
+          "service": "siding",
+          "relation": "junction"
+        },
+        {
+          "angle": 7.89,
+          "at": 43546.5,
+          "mid": 362.57,
+          "nodes": [],
+          "rail": 968752583,
+          "separation": null,
+          "way": 660307153,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "below"
+        },
+        {
+          "angle": 7.87,
+          "at": 43591.4,
+          "mid": 484.47,
+          "nodes": [],
+          "rail": 968752583,
+          "separation": null,
+          "way": 1552067719,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "below"
+        },
+        {
+          "angle": 62.84,
+          "at": 66312.5,
+          "mid": 84.77,
+          "nodes": [],
+          "rail": 624654513,
+          "separation": null,
+          "way": 1225540220,
+          "kind": "rail",
+          "name": "董家口线",
+          "relation": "above"
+        },
+        {
+          "angle": 62.83,
+          "at": 66323.9,
+          "mid": 91.47,
+          "nodes": [],
+          "rail": 624654513,
+          "separation": null,
+          "way": 624301940,
+          "kind": "rail",
+          "name": "董家口线",
+          "relation": "above"
+        },
+        {
+          "angle": 4.02,
+          "at": 69404.3,
+          "mid": 8.78,
+          "nodes": [
+            9419928072,
+            9419928073
+          ],
+          "rail": 624654513,
+          "separation": 0.72,
+          "way": 1021350157,
+          "kind": "subway",
+          "service": "crossover",
+          "relation": "junction"
+        }
+      ]
+    },
+    {
+      "id": "cq1",
+      "contacts": [
+        {
+          "angle": 23.2,
+          "at": 28692.1,
+          "mid": 312.61,
+          "nodes": [],
+          "rail": 464114705,
+          "separation": null,
+          "way": 1046092146,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "below"
+        },
+        {
+          "angle": 21.37,
+          "at": 28702.3,
+          "mid": 301.54,
+          "nodes": [],
+          "rail": 464114705,
+          "separation": null,
+          "way": 1046092142,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "below"
+        },
+        {
+          "angle": 6.65,
+          "at": 29095.6,
+          "mid": 0.09,
+          "nodes": [
+            9620231695
+          ],
+          "rail": 464114705,
+          "separation": 0.09,
+          "way": 1046092147,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "junction"
+        },
+        {
+          "angle": 7.67,
+          "at": 37854,
+          "mid": 38.87,
+          "nodes": [
+            9620231633
+          ],
+          "rail": 464114705,
+          "separation": 0.07,
+          "way": 1046092136,
+          "kind": "subway",
+          "service": "crossover",
+          "relation": "junction"
+        },
+        {
+          "angle": 7.6,
+          "at": 37892.7,
+          "mid": 0,
+          "nodes": [
+            9620231634
+          ],
+          "rail": 464114705,
+          "separation": 0,
+          "way": 1046092137,
+          "kind": "subway",
+          "service": "crossover",
+          "relation": "junction"
+        }
+      ]
+    },
+    {
+      "id": "cq2",
+      "contacts": [
+        {
+          "angle": 85.46,
+          "at": 3275.2,
+          "mid": 91.4,
+          "nodes": [],
+          "rail": 815816609,
+          "separation": null,
+          "way": 1134456894,
+          "kind": "subway",
+          "name": "10号线",
+          "relation": "above"
+        },
+        {
+          "angle": 85.33,
+          "at": 3280.6,
+          "mid": 452.01,
+          "nodes": [],
+          "rail": 815816609,
+          "separation": null,
+          "way": 907042297,
+          "kind": "subway",
+          "name": "10号线",
+          "relation": "above"
+        },
+        {
+          "angle": 78.12,
+          "at": 4454.9,
+          "mid": 68.3,
+          "nodes": [],
+          "rail": 825814197,
+          "separation": null,
+          "way": 174721848,
+          "kind": "monorail",
+          "name": "3号线",
+          "relation": "above"
+        },
+        {
+          "angle": 77.67,
+          "at": 4458.6,
+          "mid": 788.93,
+          "nodes": [],
+          "rail": 825814197,
+          "separation": null,
+          "way": 1055889732,
+          "kind": "monorail",
+          "name": "3号线",
+          "relation": "above"
+        },
+        {
+          "angle": 10.04,
+          "at": 19115.9,
+          "mid": 0.63,
+          "nodes": [
+            7686492219
+          ],
+          "rail": 851455390,
+          "separation": 0.63,
+          "way": 823316023,
+          "kind": "monorail",
+          "service": "crossover",
+          "relation": "junction"
+        },
+        {
+          "angle": 12.62,
+          "at": 19504,
+          "mid": 0.04,
+          "nodes": [
+            7686492201
+          ],
+          "rail": 851455390,
+          "separation": 0.04,
+          "way": 1495715620,
+          "kind": "disused",
+          "service": "crossover",
+          "relation": "junction"
+        },
+        {
+          "angle": 21.8,
+          "at": 25724.5,
+          "mid": 263.49,
+          "nodes": [],
+          "rail": 851455390,
+          "separation": null,
+          "way": 551304482,
+          "kind": "monorail",
+          "service": "yard",
+          "relation": "below"
+        },
+        {
+          "angle": 13.82,
+          "at": 13031.8,
+          "mid": 160.53,
+          "nodes": [],
+          "rail": 780635574,
+          "returnRail": true,
+          "separation": null,
+          "way": 815644102,
+          "kind": "monorail",
+          "service": "yard",
+          "relation": "below"
+        }
+      ]
+    },
+    {
+      "id": "cq3",
+      "contacts": [
+        {
+          "angle": 14.03,
+          "at": 3642,
+          "mid": 47.05,
+          "nodes": [
+            10175628690
+          ],
+          "rail": 972467226,
+          "separation": 0.41,
+          "way": 1112267843,
+          "kind": "monorail",
+          "service": "yard",
+          "relation": "junction"
+        },
+        {
+          "angle": 23.35,
+          "at": 3877.8,
+          "mid": 224.85,
+          "nodes": [],
+          "rail": 972467226,
+          "separation": null,
+          "way": 551320853,
+          "kind": "monorail",
+          "service": "yard",
+          "relation": "above"
+        },
+        {
+          "angle": 77.19,
+          "at": 26199.2,
+          "mid": 790.29,
+          "nodes": [],
+          "rail": 174721848,
+          "separation": null,
+          "way": 825814199,
+          "kind": "monorail",
+          "name": "2号线",
+          "relation": "below"
+        },
+        {
+          "angle": 78.14,
+          "at": 26203,
+          "mid": 146.53,
+          "nodes": [],
+          "rail": 174721848,
+          "separation": null,
+          "way": 825814197,
+          "kind": "monorail",
+          "name": "2号线",
+          "relation": "below"
+        },
+        {
+          "angle": 15.98,
+          "at": 47269.8,
+          "mid": 0.22,
+          "nodes": [
+            10176244762
+          ],
+          "rail": 1112325316,
+          "separation": 0.22,
+          "way": 1112325309,
+          "kind": "monorail",
+          "service": "yard",
+          "relation": "junction"
+        }
+      ]
+    },
+    {
+      "id": "cq3b",
+      "contacts": [
+        {
+          "angle": 16.49,
+          "at": 7320,
+          "mid": 971.38,
+          "nodes": [],
+          "rail": 1112341016,
+          "separation": null,
+          "way": 1112341013,
+          "kind": "monorail",
+          "service": "yard",
+          "relation": "above"
+        },
+        {
+          "angle": 10.73,
+          "at": 7345.9,
+          "mid": 990.33,
+          "nodes": [],
+          "rail": 1112341016,
+          "separation": null,
+          "way": 773885623,
+          "kind": "monorail",
+          "service": "yard",
+          "relation": "above"
+        },
+        {
+          "angle": 9.43,
+          "at": 7641.7,
+          "mid": 28.99,
+          "nodes": [
+            11273459281
+          ],
+          "rail": 1112341016,
+          "separation": 0.02,
+          "way": 1216671856,
+          "kind": "monorail",
+          "service": "yard",
+          "relation": "junction"
+        }
+      ]
+    },
+    {
+      "id": "cq4",
+      "contacts": [
+        {
+          "angle": 49.75,
+          "at": 21446.1,
+          "mid": 139.18,
+          "nodes": [],
+          "rail": 946637338,
+          "separation": null,
+          "way": 1465791895,
+          "kind": "rail",
+          "name": "渝怀线",
+          "relation": "below"
+        },
+        {
+          "angle": 49.54,
+          "at": 21507.2,
+          "mid": 269.72,
+          "nodes": [],
+          "rail": 946637338,
+          "separation": null,
+          "way": 103279712,
+          "kind": "rail",
+          "name": "渝怀线",
+          "relation": "below"
+        },
+        {
+          "angle": 65.36,
+          "at": 21688.2,
+          "mid": 387.22,
+          "nodes": [],
+          "rail": 946637338,
+          "separation": null,
+          "way": 537153677,
+          "kind": "rail",
+          "name": "果园港专用右线",
+          "relation": "below"
+        },
+        {
+          "angle": 6,
+          "at": 26453.3,
+          "mid": 0.11,
+          "nodes": [
+            13585814110
+          ],
+          "rail": 946637338,
+          "separation": 0.11,
+          "way": 1481232497,
+          "kind": "subway",
+          "service": "crossover",
+          "relation": "junction"
+        },
+        {
+          "angle": 84.98,
+          "at": 34257.6,
+          "mid": 74.92,
+          "nodes": [],
+          "rail": 782651541,
+          "separation": null,
+          "way": 155824720,
+          "kind": "rail",
+          "service": "siding",
+          "relation": "above"
+        },
+        {
+          "angle": 5.3,
+          "at": 33957.3,
+          "mid": 270.16,
+          "nodes": [],
+          "rail": 1501212070,
+          "returnRail": true,
+          "separation": null,
+          "way": 1085235065,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "above"
+        },
+        {
+          "angle": 2.52,
+          "at": 33990.5,
+          "mid": 234.64,
+          "nodes": [],
+          "rail": 1501212070,
+          "returnRail": true,
+          "separation": null,
+          "way": 782651542,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "above"
+        }
+      ]
+    },
+    {
+      "id": "cq5",
+      "contacts": [
+        {
+          "angle": 5.89,
+          "at": 45677.4,
+          "mid": 0.07,
+          "nodes": [
+            7706564351
+          ],
+          "rail": 588955643,
+          "separation": 0.07,
+          "way": 904000872,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "junction"
+        },
+        {
+          "angle": 23.85,
+          "at": 46158.2,
+          "mid": 1565.25,
+          "nodes": [],
+          "rail": 588955643,
+          "separation": null,
+          "way": 734140924,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "above"
+        },
+        {
+          "angle": 11.26,
+          "at": 47434.3,
+          "mid": 334.47,
+          "nodes": [],
+          "rail": 588955643,
+          "separation": null,
+          "way": 1084266250,
+          "kind": "subway",
+          "service": "yard",
+          "name": "江跳线",
+          "relation": "above"
+        },
+        {
+          "angle": 7.1,
+          "at": 47653.2,
+          "mid": 117.48,
+          "nodes": [
+            9938459435
+          ],
+          "rail": 1412902066,
+          "separation": 0.02,
+          "way": 1084266251,
+          "kind": "subway",
+          "service": "crossover",
+          "relation": "junction"
+        }
+      ]
+    },
+    {
+      "id": "cq6",
+      "contacts": [
+        {
+          "angle": 16.58,
+          "at": 4352.5,
+          "mid": 534.76,
+          "nodes": [],
+          "rail": 1214305382,
+          "separation": null,
+          "way": 1217809642,
+          "kind": "subway",
+          "name": "6号线",
+          "relation": "above"
+        },
+        {
+          "angle": 6.19,
+          "at": 4916.1,
+          "mid": 0.05,
+          "nodes": [
+            13970176096
+          ],
+          "rail": 1214305382,
+          "separation": 0.05,
+          "way": 1532962862,
+          "kind": "subway",
+          "service": "crossover",
+          "relation": "junction"
+        },
+        {
+          "angle": 6.58,
+          "at": 5001,
+          "mid": 0.07,
+          "nodes": [
+            11250778221
+          ],
+          "rail": 1214305382,
+          "separation": 0.07,
+          "way": 1214317550,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "junction"
+        },
+        {
+          "angle": 6.34,
+          "at": 30593.9,
+          "mid": 0.06,
+          "nodes": [
+            11252183687
+          ],
+          "rail": 205631486,
+          "separation": 0.06,
+          "way": 1533046378,
+          "kind": "subway",
+          "service": "crossover",
+          "relation": "junction"
+        },
+        {
+          "angle": 70.43,
+          "at": 31563.4,
+          "mid": 866.06,
+          "nodes": [],
+          "rail": 205631486,
+          "separation": null,
+          "way": 775956474,
+          "kind": "rail",
+          "name": "兴胡线",
+          "relation": "above"
+        },
+        {
+          "angle": 70.45,
+          "at": 31567.6,
+          "mid": 43.37,
+          "nodes": [],
+          "rail": 205631486,
+          "separation": null,
+          "way": 343423451,
+          "kind": "rail",
+          "name": "兴胡线",
+          "relation": "above"
+        },
+        {
+          "angle": 69.85,
+          "at": 31583,
+          "mid": 2284.83,
+          "nodes": [],
+          "rail": 205631486,
+          "separation": null,
+          "way": 343423435,
+          "kind": "rail",
+          "name": "沪蓉线",
+          "relation": "above"
+        },
+        {
+          "angle": 69.85,
+          "at": 31587.8,
+          "mid": 2286.84,
+          "nodes": [],
+          "rail": 205631486,
+          "separation": null,
+          "way": 1455938251,
+          "kind": "rail",
+          "name": "沪蓉线",
+          "relation": "above"
+        },
+        {
+          "angle": 6.27,
+          "at": 53522.7,
+          "mid": 90.53,
+          "nodes": [
+            5172762619
+          ],
+          "rail": 533137527,
+          "separation": 0.05,
+          "way": 1214452147,
+          "kind": "subway",
+          "service": "crossover",
+          "relation": "junction"
+        },
+        {
+          "angle": 7.08,
+          "at": 5393.1,
+          "mid": 117.05,
+          "nodes": [],
+          "rail": 327734433,
+          "returnRail": true,
+          "separation": null,
+          "way": 555489352,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "above"
+        },
+        {
+          "angle": 20.49,
+          "at": 53101.2,
+          "mid": 207.99,
+          "nodes": [],
+          "rail": 1214452162,
+          "returnRail": true,
+          "separation": null,
+          "way": 533137476,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "above"
+        },
+        {
+          "angle": 20.44,
+          "at": 53114,
+          "mid": 362.93,
+          "nodes": [],
+          "rail": 1214452162,
+          "returnRail": true,
+          "separation": null,
+          "way": 1214452156,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "above"
+        }
+      ]
+    },
+    {
+      "id": "cq6b",
+      "contacts": [
+        {
+          "angle": 16.39,
+          "at": 452.2,
+          "mid": 1033.83,
+          "nodes": [],
+          "rail": 1217809642,
+          "separation": null,
+          "way": 327734433,
+          "kind": "subway",
+          "name": "6号线",
+          "relation": "below"
+        },
+        {
+          "angle": 16.27,
+          "at": 471.1,
+          "mid": 1042.67,
+          "nodes": [],
+          "rail": 1217809642,
+          "separation": null,
+          "way": 1214305382,
+          "kind": "subway",
+          "name": "6号线",
+          "relation": "below"
+        }
+      ]
+    },
+    {
+      "id": "cq10",
+      "contacts": [
+        {
+          "angle": 6.38,
+          "at": 5296.3,
+          "mid": 45.13,
+          "nodes": [
+            13956664204
+          ],
+          "rail": 1134456893,
+          "separation": 0.06,
+          "way": 1531302037,
+          "kind": "subway",
+          "service": "siding",
+          "relation": "junction"
+        },
+        {
+          "angle": 85.7,
+          "at": 8622.8,
+          "mid": 1026.76,
+          "nodes": [],
+          "rail": 1134456894,
+          "separation": null,
+          "way": 815816610,
+          "kind": "monorail",
+          "name": "2号线",
+          "relation": "below"
+        },
+        {
+          "angle": 85.43,
+          "at": 8626.7,
+          "mid": 2088.26,
+          "nodes": [],
+          "rail": 1134456894,
+          "separation": null,
+          "way": 815816609,
+          "kind": "monorail",
+          "name": "2号线",
+          "relation": "below"
+        },
+        {
+          "angle": 67.81,
+          "at": 25636.1,
+          "mid": 107.8,
+          "nodes": [],
+          "rail": 550675022,
+          "separation": null,
+          "way": 1492886020,
+          "kind": "rail",
+          "name": "渝熊线",
+          "relation": "above"
+        },
+        {
+          "angle": 66.99,
+          "at": 25643.1,
+          "mid": 789.1,
+          "nodes": [],
+          "rail": 550675022,
+          "separation": null,
+          "way": 844060861,
+          "kind": "rail",
+          "name": "渝熊线",
+          "relation": "above"
+        }
+      ]
+    },
+    {
+      "id": "cq15",
+      "contacts": [
+        {
+          "angle": 5.24,
+          "at": 47652.7,
+          "mid": 0,
+          "nodes": [
+            13680988163
+          ],
+          "rail": 1492985165,
+          "separation": 0.03,
+          "way": 1492985166,
+          "kind": "subway",
+          "service": "siding",
+          "relation": "junction"
+        }
+      ]
+    },
+    {
+      "id": "cq18",
+      "contacts": [
+        {
+          "angle": 5.07,
+          "at": 4690.8,
+          "mid": 1098.44,
+          "nodes": [],
+          "rail": 1153733528,
+          "separation": null,
+          "way": 1153733526,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "below"
+        },
+        {
+          "angle": 5.56,
+          "at": 4738.9,
+          "mid": 1048.59,
+          "nodes": [],
+          "rail": 1153733528,
+          "separation": null,
+          "way": 1153733523,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "below"
+        },
+        {
+          "angle": 6.44,
+          "at": 6062.4,
+          "mid": 0,
+          "nodes": [
+            10729743586
+          ],
+          "rail": 1153733522,
+          "separation": 0.01,
+          "way": 1266617942,
+          "kind": "subway",
+          "service": "siding",
+          "relation": "junction"
+        },
+        {
+          "angle": 6.45,
+          "at": 15215.6,
+          "mid": 0.04,
+          "nodes": [
+            13668189214
+          ],
+          "rail": 1164326366,
+          "separation": 0.04,
+          "way": 1491375862,
+          "kind": "subway",
+          "service": "crossover",
+          "relation": "junction"
+        }
+      ]
+    },
+    {
+      "id": "cqloop",
+      "contacts": [
+        {
+          "angle": 11.53,
+          "at": 30226.7,
+          "mid": 468.29,
+          "nodes": [],
+          "rail": 782676527,
+          "separation": null,
+          "way": 658867537,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "above"
+        },
+        {
+          "angle": 11.15,
+          "at": 30251.2,
+          "mid": 91.75,
+          "nodes": [],
+          "rail": 782676527,
+          "separation": null,
+          "way": 825292321,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "above"
+        },
+        {
+          "angle": 55.72,
+          "at": 30489.3,
+          "mid": 336.83,
+          "nodes": [],
+          "rail": 782676527,
+          "separation": null,
+          "way": 825292321,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "above"
+        },
+        {
+          "angle": 55.55,
+          "at": 30495.4,
+          "mid": 191.9,
+          "nodes": [],
+          "rail": 782676527,
+          "separation": null,
+          "way": 658867537,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "above"
+        }
+      ]
+    },
+    {
+      "id": "cqjt",
+      "contacts": [
+        {
+          "angle": 85.37,
+          "at": 696.5,
+          "mid": 309.55,
+          "nodes": [],
+          "rail": 1412902069,
+          "separation": null,
+          "way": 650261793,
+          "kind": "rail",
+          "name": "渝贵线",
+          "relation": "below"
+        },
+        {
+          "angle": 84.4,
+          "at": 702.5,
+          "mid": 309.01,
+          "nodes": [],
+          "rail": 1412902069,
+          "separation": null,
+          "way": 1340039727,
+          "kind": "rail",
+          "name": "渝贵线",
+          "relation": "below"
+        },
+        {
+          "angle": 6.38,
+          "at": 871.2,
+          "mid": 0.05,
+          "nodes": [
+            9938459494
+          ],
+          "rail": 1412902069,
+          "separation": 0.05,
+          "way": 1536997011,
+          "kind": "subway",
+          "service": "crossover",
+          "relation": "junction"
+        },
+        {
+          "angle": 80.76,
+          "at": 6538,
+          "mid": 771.67,
+          "nodes": [],
+          "rail": 1084547116,
+          "separation": null,
+          "way": 672001304,
+          "kind": "rail",
+          "name": "兴珞线",
+          "relation": "below"
+        },
+        {
+          "angle": 80.88,
+          "at": 6541.8,
+          "mid": 433.5,
+          "nodes": [],
+          "rail": 1084547116,
+          "separation": null,
+          "way": 1451055365,
+          "kind": "rail",
+          "name": "兴珞线",
+          "relation": "below"
+        },
+        {
+          "angle": 6.42,
+          "at": 12561.1,
+          "mid": 0.02,
+          "nodes": [
+            6875076470
+          ],
+          "rail": 734116041,
+          "separation": 0.02,
+          "way": 1084547166,
+          "kind": "subway",
+          "service": "crossover",
+          "relation": "junction"
+        },
+        {
+          "angle": 77.46,
+          "at": 22146.1,
+          "mid": 745.63,
+          "nodes": [],
+          "rail": 946752666,
+          "separation": null,
+          "way": 1558133286,
+          "kind": "rail",
+          "name": "渝昆高速线",
+          "relation": "above"
+        },
+        {
+          "angle": 77.43,
+          "at": 22153.8,
+          "mid": 747.32,
+          "nodes": [],
+          "rail": 946752666,
+          "separation": null,
+          "way": 1216737080,
+          "kind": "rail",
+          "name": "渝昆高速线",
+          "relation": "above"
+        },
+        {
+          "angle": 5.19,
+          "at": 22253.7,
+          "mid": 0.54,
+          "nodes": [
+            9941731135
+          ],
+          "rail": 946752666,
+          "separation": 0.54,
+          "way": 1084990207,
+          "kind": "subway",
+          "service": "yard",
+          "name": "双福车辆段出入段线",
+          "relation": "junction"
+        },
+        {
+          "angle": 6.54,
+          "at": 26195.6,
+          "mid": 0,
+          "nodes": [
+            9941726957
+          ],
+          "rail": 946752662,
+          "separation": 0.01,
+          "way": 1084990199,
+          "kind": "subway",
+          "service": "siding",
+          "relation": "junction"
+        }
+      ]
+    },
+    {
+      "id": "cqbt",
+      "contacts": [
+        {
+          "angle": 4.93,
+          "at": 104.8,
+          "mid": 123.14,
+          "nodes": [
+            13572090737
+          ],
+          "rail": 1346368400,
+          "separation": 0.12,
+          "way": 1479539706,
+          "kind": "subway",
+          "service": "yard",
+          "relation": "junction"
+        }
+      ]
+    }
+  ]
+}

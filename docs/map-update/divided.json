@@ -1,0 +1,47 @@
+[
+  {
+    "id": "cq6",
+    "from": 5290,
+    "to": 5610,
+    "faces": 21864,
+    "shrubs": 291,
+    "probes": 1280,
+    "collisions": 208494,
+    "supports": 8,
+    "columns": 8,
+    "widest": 21.2,
+    "maximumDrift": 0,
+    "shortest": 19.1974,
+    "longest": 19.2001
+  },
+  {
+    "id": "cq18",
+    "from": 3250,
+    "to": 4484,
+    "faces": 22560,
+    "shrubs": 2061,
+    "probes": 4936,
+    "collisions": 112200,
+    "supports": 64,
+    "columns": 74,
+    "widest": 41.34,
+    "maximumDrift": 0,
+    "shortest": 19.1969,
+    "longest": 19.2022
+  },
+  {
+    "id": "cqbt",
+    "from": 0,
+    "to": 1910,
+    "faces": 12712,
+    "shrubs": 850,
+    "probes": 7640,
+    "collisions": 61991,
+    "supports": 103,
+    "columns": 103,
+    "widest": 72.51,
+    "maximumDrift": 0,
+    "shortest": 19.1962,
+    "longest": 19.2003
+  }
+]

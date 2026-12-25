@@ -1,0 +1,362 @@
+{
+  "entry": "http://127.0.0.1:5188/",
+  "checkedUTC": "2026-12-19T03:07:51.818Z",
+  "environment": {
+    "runtime": "Bun 1.4.5",
+    "renderer": "Chrome / WebGL 2",
+    "platform": "macOS",
+    "phone": "桌面 Chrome 模拟窄屏与触摸"
+  },
+  "build": {
+    "entry": "dist/assets/index-BklEfiyg.js",
+    "sha256": "9cf65e1dfba5f0328ae3352e1b16b202ec36a1f39b94fc0a7932f32816cafd7d",
+    "resources": 8466,
+    "bytes": 5923198752
+  },
+  "tests": {
+    "passed": 78,
+    "failed": 0,
+    "assertions": 67709
+  },
+  "notes": [
+    "四趟整线试跑、车外观察及程序版本为最终发布版。车漆对比、车型与运动切换为本次修复后调整电车时钟插值前的实测。",
+    "画面亮斑以 RGB 三个通道均超过 110 为判断依据。只在车头两翼取样。",
+    "站台检查量取人物根节点，不能代表衣物网格或鞋底之间的实际距离。",
+    "近处车流用相邻帧的车型、色值和位置匹配，范围在观察者周围 115 米内。帧间隔达到 170 毫秒的帧对不参与匹配，帧率统计保留所有主画面帧。",
+    "整线试跑只核对行车和到站，流畅度另在单窗口车外观察下记录。"
+  ],
+  "front": {
+    "materials": [
+      {
+        "id": "sy9",
+        "file": "world/coachwork/sy9-front.webp",
+        "sha256": "a28d212a9dc74d6d6a341c4f0c86d8fe65223a6a0eba61c61567832a487f1d11"
+      },
+      {
+        "id": "dl5",
+        "file": "world/coachwork/dl5-front.webp",
+        "sha256": "679774eda1c25683aa934a6b5e5c605968551d0cbc5860d14a6edb5c63971a83"
+      },
+      {
+        "id": "cq6",
+        "file": "world/coachwork/cq6-front.webp",
+        "sha256": "d7280463f0b05aef61f5c986389dcba8b667432f9169762a5e7b0919149d077e"
+      },
+      {
+        "id": "sy1",
+        "file": "world/coachwork/sy1-front.webp",
+        "sha256": "a64d32c4adb1a0dcc98f746bec93b3b904880b8dfdfb0249ab1f14f9ebe8149a"
+      }
+    ],
+    "paint": [
+      {
+        "stage": "旧版",
+        "distance": 0,
+        "samples": 2562,
+        "bright": 106,
+        "blue": 2562,
+        "edge": 53.02,
+        "redMark": 0,
+        "whiteDigits": 0
+      },
+      {
+        "stage": "旧版",
+        "distance": 540,
+        "samples": 2562,
+        "bright": 108,
+        "blue": 2293,
+        "edge": 84.88,
+        "redMark": 0,
+        "whiteDigits": 0
+      },
+      {
+        "stage": "0914 修复版",
+        "distance": 0,
+        "samples": 2562,
+        "bright": 0,
+        "blue": 2562,
+        "edge": 8.07,
+        "redMark": 131,
+        "whiteDigits": 57
+      },
+      {
+        "stage": "0914 修复版",
+        "distance": 540,
+        "samples": 2562,
+        "bright": 0,
+        "blue": 2562,
+        "edge": 14.58,
+        "redMark": 177,
+        "whiteDigits": 55
+      }
+    ],
+    "reflection": [
+      {
+        "distance": 0,
+        "hash": 1157160170,
+        "brightness": 73.09461805555556,
+        "width": 432,
+        "direct": 1,
+        "wet": 0,
+        "snow": 0,
+        "daylight": 0,
+        "platform": 1,
+        "exposure": 0,
+        "travel": 0
+      },
+      {
+        "distance": 540,
+        "hash": 71948780,
+        "brightness": 51.51403356481482,
+        "width": 432,
+        "direct": 1,
+        "wet": 0,
+        "snow": 0,
+        "daylight": 0,
+        "platform": 0,
+        "exposure": 0,
+        "travel": 0
+      }
+    ]
+  },
+  "viewer": {
+    "lines": 39,
+    "views": 36,
+    "frames": 1152,
+    "empty": 0,
+    "black": 0,
+    "pulses": 0
+  },
+  "tram": {
+    "schedule": [
+      {
+        "line": "dl201",
+        "direction": "华乐广场",
+        "stations": 16,
+        "check": "车外视角，8 倍速自动驾驶",
+        "maxStopErrorMeters": 0,
+        "elapsedSeconds": 164
+      },
+      {
+        "line": "dl201",
+        "direction": "兴工街",
+        "stations": 16,
+        "check": "车外视角，8 倍速自动驾驶",
+        "maxStopErrorMeters": 0,
+        "elapsedSeconds": 172
+      },
+      {
+        "line": "dl202",
+        "direction": "小平岛前",
+        "stations": 18,
+        "check": "车外视角，8 倍速自动驾驶",
+        "maxStopErrorMeters": 0,
+        "elapsedSeconds": 185
+      },
+      {
+        "line": "dl202",
+        "direction": "兴工街",
+        "stations": 18,
+        "check": "车外视角，8 倍速自动驾驶",
+        "maxStopErrorMeters": 0,
+        "elapsedSeconds": 184
+      }
+    ],
+    "observations": [
+      {
+        "mode": "tram202",
+        "position": 1493.417900645539,
+        "stopped": false,
+        "frames": 1001,
+        "checked": 19983,
+        "lost": 0,
+        "appeared": 0,
+        "largestMove": 0.5795492370092784,
+        "skipped": 0,
+        "fps": 59,
+        "p95": 20,
+        "longest": 144
+      },
+      {
+        "mode": "tram201",
+        "position": 5392,
+        "stopped": true,
+        "frames": 1475,
+        "checked": 29953,
+        "lost": 0,
+        "appeared": 0,
+        "largestMove": 1.0719978251053246,
+        "skipped": 1,
+        "fps": 58,
+        "p95": 21,
+        "longest": 277
+      },
+      {
+        "mode": "sy9",
+        "position": 652.6243224164882,
+        "stopped": false,
+        "frames": 398,
+        "checked": 0,
+        "lost": 0,
+        "appeared": 0,
+        "largestMove": 0,
+        "skipped": 0,
+        "fps": 60,
+        "p95": 18,
+        "longest": 38
+      }
+    ],
+    "comparison": [
+      {
+        "version": "插值调整前",
+        "mode": "tram202",
+        "largestMove": 2.189272554263664,
+        "p95": 20,
+        "skipped": 0,
+        "checked": 19791,
+        "lost": 0,
+        "appeared": 0,
+        "fps": 58,
+        "longest": 169
+      },
+      {
+        "version": "插值调整前",
+        "mode": "tram201",
+        "largestMove": 3.2272440714892765,
+        "p95": 21,
+        "skipped": 1,
+        "checked": 29941,
+        "lost": 0,
+        "appeared": 0,
+        "fps": 58,
+        "longest": 259
+      },
+      {
+        "version": "插值调整后",
+        "mode": "tram202",
+        "largestMove": 0.6478094195650538,
+        "p95": 20,
+        "skipped": 0,
+        "checked": 19869,
+        "lost": 0,
+        "appeared": 0,
+        "fps": 58,
+        "longest": 161
+      },
+      {
+        "version": "插值调整后",
+        "mode": "tram201",
+        "largestMove": 0.8800778300617896,
+        "p95": 21,
+        "skipped": 1,
+        "checked": 30217,
+        "lost": 0,
+        "appeared": 0,
+        "fps": 59,
+        "longest": 184
+      }
+    ],
+    "platform": [
+      {
+        "line": "dl201",
+        "stop": "民主广场",
+        "expected": 3,
+        "waiting": 3,
+        "samples": 201,
+        "drift": 2.0869570209666077e-12,
+        "street": 9,
+        "traffic": 25,
+        "closest": 0.62068199999859,
+        "sign": 0.7310786531831103,
+        "shelter": 0.7969999999997013,
+        "opened": true,
+        "boarded": true,
+        "closed": true,
+        "position": 5428.6842965626165
+      },
+      {
+        "line": "dl201",
+        "stop": "胜利桥",
+        "expected": 4,
+        "waiting": 4,
+        "samples": 288,
+        "drift": 1.9056873404328797e-12,
+        "street": 9,
+        "traffic": 25,
+        "closest": 0.620681999998479,
+        "sign": 0.7316542022503703,
+        "shelter": 0.7969999999996595,
+        "opened": true,
+        "boarded": true,
+        "closed": true,
+        "position": 4342.641759077707
+      },
+      {
+        "line": "dl202",
+        "stop": "中国华录",
+        "expected": 3,
+        "waiting": 3,
+        "samples": 225,
+        "drift": 5.824819412559275e-12,
+        "street": 5,
+        "traffic": 25,
+        "closest": 0.6206819999973623,
+        "sign": 0.7311726488496924,
+        "shelter": 0.9139999999994641,
+        "opened": true,
+        "boarded": true,
+        "closed": true,
+        "position": 10752.319074600202
+      },
+      {
+        "line": "dl202",
+        "stop": "星海公园",
+        "expected": 4,
+        "waiting": 4,
+        "samples": 296,
+        "drift": 1.9433347882354677e-12,
+        "street": 6,
+        "traffic": 25,
+        "closest": 0.6206819999987223,
+        "sign": 0.7310008111155628,
+        "shelter": 0.9139999999997119,
+        "opened": true,
+        "boarded": true,
+        "closed": true,
+        "position": 7018.3129496634
+      }
+    ],
+    "queues": [
+      {
+        "id": "dl201",
+        "positions": 577912,
+        "stops": 256,
+        "rosters": 8,
+        "closest": 0.6206819999970321,
+        "shelter": 0.7969999999987998,
+        "sign": 0.7310062548131836
+      },
+      {
+        "id": "dl202",
+        "positions": 728374,
+        "stops": 288,
+        "rosters": 8,
+        "closest": 0.6206819999952131,
+        "shelter": 0.9139999999987998,
+        "sign": 0.7310713827351204
+      }
+    ],
+    "vehicles": {
+      "frames": 6144,
+      "samples": 559634,
+      "overlaps": 0
+    },
+    "streets": {
+      "routes": 1065,
+      "walkingSamples": 300158,
+      "matched": 2580100,
+      "bridgeCrossings": 155,
+      "sideRoadMatches": 926538
+    }
+  }
+}

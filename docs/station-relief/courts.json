@@ -1,0 +1,54 @@
+[
+  {
+    "site": "dl201",
+    "supports": 7,
+    "wallSections": 10,
+    "towers": 10,
+    "roofGardens": 108,
+    "measured": 378,
+    "roadPoints": 4254,
+    "lowestRoadClearance": 4.859,
+    "lowestEmbedment": 0.3806,
+    "maxVertexGap": 0.000031,
+    "rampEnds": 2
+  },
+  {
+    "site": 430,
+    "supports": 7,
+    "wallSections": 7,
+    "towers": 10,
+    "roofGardens": 108,
+    "measured": 376,
+    "roadPoints": 1078,
+    "lowestRoadClearance": 7.384,
+    "lowestEmbedment": 0.3818,
+    "maxVertexGap": 0.000032,
+    "rampEnds": 2
+  },
+  {
+    "site": 431,
+    "supports": 7,
+    "wallSections": 7,
+    "towers": 10,
+    "roofGardens": 108,
+    "measured": 378,
+    "roadPoints": 1790,
+    "lowestRoadClearance": 7.49,
+    "lowestEmbedment": 0.3829,
+    "maxVertexGap": 0.000015,
+    "rampEnds": 2
+  },
+  {
+    "site": 432,
+    "supports": 7,
+    "wallSections": 7,
+    "towers": 10,
+    "roofGardens": 108,
+    "measured": 378,
+    "roadPoints": 1192,
+    "lowestRoadClearance": 7.385,
+    "lowestEmbedment": 0.3806,
+    "maxVertexGap": 0.00003,
+    "rampEnds": 2
+  }
+]

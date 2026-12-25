@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ecf4fa">
+  <title>站间试驾 · 地铁出发！ MetroGo!</title>
+  <link rel="icon" href="/brand/departure.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/world/bridges.css">
+  <script type="module" src="/world/bridges.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/"><img src="/brand/departure.svg" width="32" height="32" alt="">地铁出发！</a>
+    <nav class="page-links" aria-label="页面导航">
+      <a href="/world/station-relief.html">站旁地形</a>
+      <a href="/world/bridge-audit.html">全线核查</a>
+      <a class="back" href="/">返回驾驶室</a>
+    </nav>
+  </header>
+  <main>
+    <section class="banner" aria-labelledby="heading">
+      <div>
+        <h1 id="heading">站间试驾</h1>
+        <p>选相邻两站往返试开。<span class="touch">点「车外」看桥下车流，拉动手柄接管驾驶。</span><span class="keyboard">按 <kbd>3</kbd> 看车外，按 <kbd>A</kbd> 接管驾驶。</span></p>
+        <a href="/?practice=heishijiao">大连 202 路 · 黑石礁 → 学苑广场</a>
+      </div>
+    </section>
+    <div id="loading" role="status">正在读取本地线路…</div>
+    <section class="chooser" aria-label="线路选择" hidden>
+      <nav aria-label="选择城市" id="cities"></nav>
+      <div class="filters">
+        <label class="picker">线路<select id="line" aria-label="选择线路"></select></label>
+        <label class="search">查找<input id="station" type="search" placeholder="车站、桥名或河名" autocomplete="off"></label>
+        <div class="kinds">
+          <label class="toggle"><input id="bridges" type="checkbox">驶上高架</label>
+          <label class="toggle"><input id="under" type="checkbox">桥下穿行</label>
+        </div>
+      </div>
+      <div class="summary">
+        <strong id="summary" role="status"></strong>
+        <div class="key"><i></i>高架<i></i>地面<i></i>隧道</div>
+      </div>
+      <ol id="rows" aria-label="站间试驾区间"></ol>
+      <div class="empty" hidden><span>本线没有符合条件的区间。</span><button id="reset">显示本线全部区间</button></div>
+    </section>
+    <details id="methodology">
+      <summary>高架里程怎么算？</summary>
+      <p id="method"></p>
+      <p>「驶上高架」看列车走过的桥。展开桥名，点「跨线」看上下两层铁路，点「看桥」体验跨河或上下高架。重庆的大桥会先展示主跨，再拉近到列车旁。「桥下穿行」从前窗看横跨轨道的桥。桥在始发车头后方时，会从上一站驶近。</p>
+      <p>色带按游戏测绘里程绘制。高架长度把同一站间的不同桥段加在一起，标明的起止位置从线路起点算起。运营站距、地图和实拍可能存在偏差，数值仅供模拟驾驶参考。</p>
+      <p>大连 13 号线钓五线短桥参考百度街景和卫星影像。连鑫路下穿处根据卫星影像模拟成短桥，具体构造尚未确认。</p>
+      <p>大连 3 号线大连湾至金马路间约 423 米只有上下层标记，影像更像路堤。小窑湾至金石滩间的季节性河道暂不能辨别是涵洞还是短桥，两处均保留原路基。重庆碧津往江北机场 T2 航站楼一侧的平行高架属于空港支线。</p>
+      <p>开阔地段也可能走路堤或路堑。重庆环线海峡路按两端路堑、站内有顶盖的地面站处理。15 号线廖家溪过江后有一段路堤。桥梁造型、支撑位置和上下层的高度按游戏地形拟合。</p>
+      <p>想看两条轨道怎样分开，可以在重庆 18 号线查找「金鳌山双洞口」，或在璧铜线查找「璧山高架与路堑」。大连 202 路有一处短桥仅在正向地图上标出，两股轨道在游戏中都保留这座桥。</p>
+      <p id="source"></p>
+    </details>
+  </main>
+</body>
+</html>

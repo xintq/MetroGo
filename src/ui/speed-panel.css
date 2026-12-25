@@ -1,0 +1,91 @@
+/* 左侧仪表的机位按键是一圈独立扇面。所有尺寸跟随安装面板，限速牌留在右侧。 */
+.speed-housing {
+  container:meter / size;
+  position:relative;
+  --rise:clamp(10px,min(14cqh,12cqw),49px);
+  --cap:clamp(32px,min(23.5cqh,17cqw),66px);
+  --inset:clamp(4px,3.8cqh,10px);
+  --face:radial-gradient(ellipse at 42% 52%,#1b3853,#071625 78%);
+  background:var(--face);
+}
+#camera-fan {
+  position:absolute;z-index:2;
+  top:var(--inset);left:50%;transform:translateX(-50%);
+  width:min(calc(100% - 14px),458px);height:calc(var(--cap) + var(--rise) + var(--number-strip));
+  --number-strip:clamp(13px,4.7cqw,17px);
+  padding-top:var(--number-strip);padding-bottom:var(--rise);
+  filter:drop-shadow(0 2px 1px #000b);pointer-events:none;
+}
+.view-key {
+  position:absolute;display:block;touch-action:manipulation;
+  color:#e4f2ff;pointer-events:auto;
+}
+.view-key .sector {position:absolute;width:100%;height:100%;inset:0;pointer-events:none}
+.view-key .sector path {fill:#1e374e;stroke:#7692ac;stroke-width:2;transition:fill .16s}
+.view-key[aria-pressed="true"] {color:#fff;text-shadow:0 1px 2px #064693}
+.view-key[aria-pressed="true"] .sector path {fill:#096ddb;stroke:#81caff;stroke-width:3}
+.view-key:hover .sector path {fill:#155795}
+.view-key[aria-pressed="true"]:hover .sector path {fill:#167fee}
+.view-key:focus-visible {outline:none}
+.view-key:focus-visible .sector path {stroke:#ffdd7c;stroke-width:5}
+.view-key>span {position:absolute;display:grid;place-items:center;gap:var(--key-gap);transform:translate(-50%,-50%);pointer-events:none}
+.view-key>span svg {width:var(--symbol);height:var(--symbol)}
+.view-number {
+  display:grid;place-items:center;position:absolute;transform:translateX(-50%);
+  color:#bcd3e6;pointer-events:none;padding:0;min-width:0;height:calc(var(--number-strip) - 2px);
+  width:calc(var(--number-strip) + 3px);border-radius:4px;
+  font:700 max(12px,calc(var(--number-strip) - 3px))/1 var(--number);
+  background:#0a1a28;box-shadow:inset 0 1px 2px #06121d,0 1px #8ea1ac59;
+}
+.view-key[hidden]+.view-number {display:none}
+.view-key[aria-pressed=true]+.view-number {color:#81dfff;box-shadow:inset 0 1px 3px #010f1b,0 1px #4ba9e7}
+.view-key b {font-weight:620;font-size:var(--key-type);line-height:1.04}
+.meter-face {
+  position:absolute;inset:calc(var(--inset) + var(--cap) + clamp(13px,4.7cqw,17px) + 1px) 0 0;
+  display:flex;align-items:center;justify-content:center;container:meters / size;
+}
+.dial {
+  position:absolute;left:45%;top:50%;transform:translate(-50%,-50%);
+  height:min(100%,65cqw);aspect-ratio:220/204;container-type:size;
+}
+.readout {top:34%}
+.readout strong {font-size:32cqh;line-height:.96}
+.readout small {font-size:clamp(9px,8cqh,17px)}
+.drive-state {bottom:4.7%;left:50%;right:auto;transform:translateX(-50%);width:max-content;font-size:clamp(10px,8.65cqh,17px);line-height:1.15;white-space:nowrap;gap:5px}
+.drive-state:before {width:6px;height:6px}
+.speed-limit {
+  position:absolute;top:51%;left:85%;transform:translate(-50%,-50%);
+  display:grid;justify-items:center;gap:4px;
+  font-size:clamp(10px,4.2cqw,15px);font-weight:550;color:#afc8e1;
+}
+.speed-limit div {
+  display:grid;place-items:center;width:clamp(28px,min(16.2cqw,36cqh),65px);aspect-ratio:1;
+  border:clamp(2px,1.52cqw,6px) solid #fb5254;border-radius:50%;
+  background:#fbfdff;color:#132338;font:700 clamp(14px,min(7.5cqw,16cqh),30px)/1 var(--number);
+  box-shadow:0 0 0 2px #bbc2d511,0 1px 8px #0009;
+}
+@container meters (max-width:222px) {
+  .speed-limit {left:87.6%}
+  .speed-limit span {display:none}
+  .dial {left:43.7%;height:min(100%,68cqw)}
+}
+@container meters (max-height:105px) {
+  .drive-state {bottom:2.5%;font-size:10px}
+  .readout small {font-size:8px}
+  .dial-scale text {font-size:14px}
+}
+@container meters (max-width:165px) {
+  .dial {left:46%;height:min(100%,78cqw)}
+  .speed-limit {top:76%;left:88%}
+  .speed-limit div {width:25px;border-width:2px;font-size:13px}
+}
+@media (max-width:700px) and (min-height:501px), (max-aspect-ratio:3/4) {
+  .speed-housing {display:contents}
+  .view-number {font-size:13px}
+  #camera-fan {
+    grid-area:views;position:relative;inset:auto;transform:none;
+    --number-strip:15px;
+    justify-self:center;width:min(100%,464px);height:100%;padding-bottom:8px;
+  }
+  .meter-face {grid-area:speed;position:relative;inset:auto;background:var(--face);border-radius:11px;box-shadow:var(--bezel)}
+}

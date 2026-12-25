@@ -1,0 +1,60 @@
+/* 进站阶段由颜色、动词和对应的实体按钮同时提示。 */
+.guide[data-cue="run"] {font-variant-numeric:tabular-nums}
+.guide[data-cue="run"] svg {color:#81d5fe}
+.guide[data-cue="prepare"],.guide[data-cue="coast"],.guide[data-cue="ease"] {
+  color:#342408;
+  border-color:#fff1b6;
+  background:#ffdf80;
+  font-weight:690;
+}
+.guide[data-cue="prepare"] svg,.guide[data-cue="coast"] svg,.guide[data-cue="ease"] svg {color:inherit}
+
+.guide[data-cue="brake"],.guide[data-cue="danger"] {background:#be431c;color:#fff;border-color:#ffc894;font-weight:700}
+.guide[data-cue="brake"] button,.guide[data-cue="danger"] button {color:#852d0c;background:#fff3dd}
+.guide[data-cue="danger"] {background:#a81f26}
+.guide[data-cue="stopping"] {background:#0b4d65ed;border-color:#a2e8ff}
+.guide[data-cue="stopping"] svg {color:#8bf1dc}
+#game[data-suggest="coast"] .detent-labels .coast {outline:3px solid #ffdc67;outline-offset:3px;box-shadow:0 0 15px #ffd53f80}
+#game[data-suggest="brake"] .detent-labels .brake,#game[data-suggest="emergency"] [data-action="emergency"] {outline:3px solid #ffb668;outline-offset:2px;box-shadow:0 0 15px #ff5b26b8}
+.guide:is([data-cue="coast"],[data-cue="ease"]) button {background:#614512;color:white}
+#rain-glass {position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.wiper-pivot {width:var(--wipe-width,50%);position:absolute;inset-block:0;pointer-events:none}
+.wiper-pivot.right {left:50%}
+.wiper-pivot.left {right:50%;transform:scaleX(-1)}
+.wiper {display:block;width:100%;height:100%;overflow:visible}
+.wiper-arm {transform-origin:0 0;transform:rotate(calc(-1 * var(--sweep,0deg)))}
+.wiper-pivot.left .wiper-arm {transform:rotate(calc(-1 * var(--sweep-left,0deg)))}
+.setting-row:has([data-option="weather"]) .segments {flex-wrap:wrap;justify-content:flex-end}
+.setting-row [data-option="weather"] {padding:0 10px;font-size:14px}
+
+@media(max-width:700px) {
+  .setting-row:has([data-option="weather"]) .segments {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+  .setting-row:has([data-option="weather"]) .segments button {font-size:12px;padding:0 7px}
+}
+
+.weather-hint {margin:2px 0 7px;font-size:13px;font-weight:450;line-height:1.55;color:#50697c}
+@media (max-width:560px) {
+  .setting-row:has([data-option="season"]) .segments button {font-size:13px;padding:0 10px}
+  .weather-hint {font-size:12px}
+}
+.departure.smoke {
+  pointer-events:none;position:absolute;top:max(14px,env(safe-area-inset-top));left:var(--edge);
+  height:auto;z-index:2;display:grid;gap:4px;padding:12px 16px;border-radius:13px;
+  max-width:min(330px,44vw);background:rgba(11,38,61,.81);color:#e5f5ff;
+  font-size:14px;line-height:1.45;font-weight:510;
+}
+.departure strong {display:flex;align-items:center;gap:6px;color:#fff;font-size:16px;margin-bottom:2px}
+.departure svg {flex:none;color:#94e1fc}
+@media (max-width:980px),(max-height:590px) {
+  .departure.smoke {top:max(9px,env(safe-area-inset-top));font-size:12px;padding:7px 10px;gap:2px}
+  .departure strong {font-size:14px}
+}
+@media (max-width:700px),(max-height:420px) {
+  .departure.smoke {max-width:49vw;border-radius:9px;font-size:11px;line-height:1.25;padding:6px 8px;gap:1px}
+  .departure strong {font-size:12px;gap:3px;flex-wrap:wrap}
+  .departure strong svg {height:13px;width:13px}
+}
+@media (max-width:430px) {
+  .departure.smoke {max-width:49vw}
+  .departure strong svg:first-child {display:none}
+}

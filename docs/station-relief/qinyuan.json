@@ -1,0 +1,76 @@
+{
+  "dl201": {
+    "removed": 20,
+    "supports": 7,
+    "homes": 10,
+    "gardens": 108,
+    "ramps": [
+      {
+        "road": 1318,
+        "way": 1356081791,
+        "top": 36.96,
+        "peak": 0.1197
+      },
+      {
+        "road": 1319,
+        "way": 1356081792,
+        "top": 34.6,
+        "peak": 0.0216
+      }
+    ]
+  },
+  "430": {
+    "removed": 3,
+    "supports": 7,
+    "homes": 10,
+    "gardens": 108,
+    "ramps": [
+      {
+        "way": 1356081807,
+        "segments": 12,
+        "piers": 1
+      },
+      {
+        "way": 1356081808,
+        "segments": 9,
+        "piers": 1
+      }
+    ]
+  },
+  "431": {
+    "removed": 20,
+    "supports": 7,
+    "homes": 10,
+    "gardens": 108,
+    "ramps": [
+      {
+        "way": 1356081807,
+        "segments": 12,
+        "piers": 1
+      },
+      {
+        "way": 1356081808,
+        "segments": 9,
+        "piers": 1
+      }
+    ]
+  },
+  "432": {
+    "removed": 8,
+    "supports": 7,
+    "homes": 10,
+    "gardens": 108,
+    "ramps": [
+      {
+        "way": 1356081807,
+        "segments": 12,
+        "piers": 1
+      },
+      {
+        "way": 1356081808,
+        "segments": 9,
+        "piers": 1
+      }
+    ]
+  }
+}

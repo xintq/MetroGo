@@ -1,0 +1,413 @@
+{
+  "totals": {
+    "plots": 21336,
+    "samples": 763446,
+    "over80cm": 252,
+    "wallsOver80cm": 123,
+    "wallsOver2m": 7
+  },
+  "perLine": [
+    {
+      "line": "dl3b",
+      "plots": 656,
+      "samples": 25661,
+      "over80cm": 2,
+      "wallsOver80cm": 1,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "dl3",
+      "plots": 1291,
+      "samples": 49467,
+      "over80cm": 12,
+      "wallsOver80cm": 3,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "dl12",
+      "plots": 348,
+      "samples": 11352,
+      "over80cm": 9,
+      "wallsOver80cm": 2,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "dl13",
+      "plots": 498,
+      "samples": 19860,
+      "over80cm": 0,
+      "wallsOver80cm": 0,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "sy3",
+      "plots": 305,
+      "samples": 14339,
+      "over80cm": 0,
+      "wallsOver80cm": 0,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "qd8",
+      "plots": 60,
+      "samples": 3861,
+      "over80cm": 0,
+      "wallsOver80cm": 0,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "qd11",
+      "plots": 1143,
+      "samples": 41442,
+      "over80cm": 6,
+      "wallsOver80cm": 2,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "qd13",
+      "plots": 642,
+      "samples": 30513,
+      "over80cm": 0,
+      "wallsOver80cm": 0,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "dl201",
+      "plots": 2555,
+      "samples": 90850,
+      "over80cm": 48,
+      "wallsOver80cm": 23,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "dl202",
+      "plots": 2247,
+      "samples": 76624,
+      "over80cm": 22,
+      "wallsOver80cm": 13,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "cq1",
+      "plots": 1216,
+      "samples": 35888,
+      "over80cm": 1,
+      "wallsOver80cm": 1,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "cq2",
+      "plots": 2674,
+      "samples": 91171,
+      "over80cm": 70,
+      "wallsOver80cm": 33,
+      "wallsOver2m": 6
+    },
+    {
+      "line": "cq3",
+      "plots": 3475,
+      "samples": 128068,
+      "over80cm": 55,
+      "wallsOver80cm": 28,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "cq3b",
+      "plots": 408,
+      "samples": 19019,
+      "over80cm": 2,
+      "wallsOver80cm": 2,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "cq4",
+      "plots": 179,
+      "samples": 7818,
+      "over80cm": 0,
+      "wallsOver80cm": 0,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "cq5",
+      "plots": 490,
+      "samples": 18719,
+      "over80cm": 3,
+      "wallsOver80cm": 2,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "cq6",
+      "plots": 443,
+      "samples": 15112,
+      "over80cm": 3,
+      "wallsOver80cm": 2,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "cq6b",
+      "plots": 286,
+      "samples": 7108,
+      "over80cm": 3,
+      "wallsOver80cm": 2,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "cq9",
+      "plots": 176,
+      "samples": 7805,
+      "over80cm": 2,
+      "wallsOver80cm": 2,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "cq10",
+      "plots": 180,
+      "samples": 6359,
+      "over80cm": 8,
+      "wallsOver80cm": 2,
+      "wallsOver2m": 1
+    },
+    {
+      "line": "cq15",
+      "plots": 50,
+      "samples": 2975,
+      "over80cm": 0,
+      "wallsOver80cm": 0,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "cq18",
+      "plots": 315,
+      "samples": 11194,
+      "over80cm": 1,
+      "wallsOver80cm": 1,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "cqgb",
+      "plots": 7,
+      "samples": 196,
+      "over80cm": 0,
+      "wallsOver80cm": 0,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "cqloop",
+      "plots": 353,
+      "samples": 13612,
+      "over80cm": 5,
+      "wallsOver80cm": 4,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "cqjt",
+      "plots": 595,
+      "samples": 18108,
+      "over80cm": 0,
+      "wallsOver80cm": 0,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "cqbt",
+      "plots": 744,
+      "samples": 16325,
+      "over80cm": 0,
+      "wallsOver80cm": 0,
+      "wallsOver2m": 0
+    }
+  ],
+  "review": [
+    {
+      "line": "cq2",
+      "station": "曾家岩",
+      "tile": "26081-13564",
+      "index": 7,
+      "xy": [
+        -2565.41,
+        -1177.4
+      ],
+      "base": 236.53,
+      "outsideRise": [
+        0.38,
+        3.4,
+        6.37
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "曾家岩",
+      "tile": "26081-13564",
+      "index": 7,
+      "xy": [
+        -2565.43,
+        -1180.62
+      ],
+      "base": 236.53,
+      "outsideRise": [
+        0.25,
+        3.16,
+        6.09
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "曾家岩",
+      "tile": "26081-13564",
+      "index": 7,
+      "xy": [
+        -2565.45,
+        -1183.84
+      ],
+      "base": 236.53,
+      "outsideRise": [
+        0.05,
+        2.76,
+        5.52
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "李子坝",
+      "tile": "26081-13565",
+      "index": 19,
+      "xy": [
+        -3120.78,
+        192.63
+      ],
+      "base": 301.23,
+      "outsideRise": [
+        -0.13,
+        2.32,
+        4.82
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "牛角沱",
+      "tile": "26081-13565",
+      "index": 85,
+      "xy": [
+        -3048.32,
+        -575.72
+      ],
+      "base": 211.88,
+      "outsideRise": [
+        -0.75,
+        2.77,
+        5.09
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "李子坝",
+      "tile": "26081-13565",
+      "index": 107,
+      "xy": [
+        -3282.62,
+        -146.52
+      ],
+      "base": 227.03,
+      "outsideRise": [
+        0.15,
+        2.02,
+        4.03
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "李子坝",
+      "tile": "26081-13565",
+      "index": 251,
+      "xy": [
+        -3385.54,
+        267.32
+      ],
+      "base": 296.16,
+      "outsideRise": [
+        0.48,
+        3.83,
+        5.81
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "曾家岩",
+      "tile": "26082-13564",
+      "index": 71,
+      "xy": [
+        -2282.67,
+        -1314.42
+      ],
+      "base": 208.0,
+      "outsideRise": [
+        -0.21,
+        2.48,
+        5.68
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "曾家岩",
+      "tile": "26082-13564",
+      "index": 71,
+      "xy": [
+        -2286.33,
+        -1314.01
+      ],
+      "base": 208.0,
+      "outsideRise": [
+        0.17,
+        2.64,
+        5.15
+      ]
+    },
+    {
+      "line": "cq10",
+      "station": "曾家岩",
+      "tile": "26082-13564",
+      "index": 65,
+      "xy": [
+        -729.91,
+        -6871.33
+      ],
+      "base": 208.17,
+      "outsideRise": [
+        -0.21,
+        2.23,
+        4.53
+      ]
+    },
+    {
+      "line": "cq10",
+      "station": "曾家岩",
+      "tile": "26082-13564",
+      "index": 65,
+      "xy": [
+        -733.57,
+        -6870.92
+      ],
+      "base": 208.17,
+      "outsideRise": [
+        -0.22,
+        3.87,
+        8.52
+      ]
+    },
+    {
+      "line": "cq10",
+      "station": "曾家岩",
+      "tile": "26082-13564",
+      "index": 65,
+      "xy": [
+        -737.23,
+        -6870.51
+      ],
+      "base": 208.17,
+      "outsideRise": [
+        0.46,
+        4.4,
+        8.41
+      ]
+    }
+  ]
+}

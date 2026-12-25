@@ -1,0 +1,165 @@
+{
+  "cq1": [
+    {"road":734,"name":"杨双路","way":1564776548,"points":[758,773],"track":[18218,18344],"clearance":-6.83},
+    {"road":737,"name":"杨双路","way":1564776546,"points":[19,45],"track":[18218,18344],"clearance":-6.83}
+  ],
+  "cq10": [
+    {"road":2249,"name":"渝航大道","way":497715682,"points":[177,182],"track":[26652,26682],"clearance":-6.83},
+    {"road":946,"name":"","way":945620574,"points":[173,177],"track":[26790,26806],"clearance":-6.83}
+  ],
+  "cq15": [
+    {"road":11,"name":"","way":1010973744,"points":[36,48],"track":[45064,45126],"clearance":-6.83},
+    {"road":1709,"name":"礼学路","way":672172656,"points":[200,205],"track":[45064,45126],"clearance":-6.83},
+    {"road":1710,"name":"礼学路","way":877902176,"points":[150,155],"track":[45064,45126],"clearance":-6.83}
+  ],
+  "cq18": [
+    {"road":292,"name":"","way":1140678269,"points":[14,18],"track":[8384,8394],"clearance":-6.83},
+    {"road":273,"name":"","way":1122588541,"points":[187,192],"track":[8412,8440],"clearance":-6.83},
+    {"road":273,"name":"","way":1122588541,"points":[200,202],"track":[8472,8630],"clearance":-6.83},
+    {"road":728,"name":"","way":1023306109,"points":[66,96],"track":[8472,8630],"clearance":7.37},
+    {"road":729,"name":"","way":1023306108,"points":[52,65],"track":[8472,8630],"clearance":7.37}
+  ],
+  "cq2": [
+    {"road":1991,"name":"长江二路","way":1529319069,"points":[169,176],"track":[8078,8108],"clearance":7.37},
+    {"road":1602,"name":"长江二路","way":78389283,"points":[141,147],"track":[8146,8180],"clearance":7.37,"anchor":[-555429,189100]},
+    {"road":1991,"name":"长江二路","way":177522445,"points":[157,163],"track":[8146,8180],"clearance":7.37,"anchor":[-554318,192342]}
+  ],
+  "cq3": [
+    {"road":553,"name":"","way":689868780,"points":[17,21],"track":[20764,20816],"clearance":-7.93},
+    {"road":3360,"name":"响水路","way":1545514979,"points":[11,15],"track":[20764,20816],"clearance":-7.93},
+    {"road":3715,"name":"南坪南路","way":1453589473,"points":[0,11],"track":[20882,20954],"clearance":7.37},
+    {"road":412,"name":"","way":176684526,"points":[2,8],"track":[23082,23232],"clearance":7.37},
+    {"road":1428,"name":"","way":1540758222,"points":[0,20],"track":[23082,23232],"clearance":7.37},
+    {"road":2869,"name":"菜园坝长江大桥","way":187934495,"points":[11,20],"track":[23082,23232],"clearance":7.37},
+    {"road":10,"name":"建新南路","way":40541135,"points":[23,90],"track":[27058,27410],"clearance":7.37,"minimum":222.4},
+    {"road":221,"name":"","way":804814184,"points":[0,2],"track":[27058,27410],"clearance":7.37},
+    {"road":223,"name":"","way":804814183,"points":[0,2],"track":[27058,27410],"clearance":7.37},
+    {"road":224,"name":"","way":804814188,"points":[0,1],"track":[27058,27410],"clearance":7.37},
+    {"road":225,"name":"","way":176034706,"points":[0,53],"track":[27058,27410],"clearance":7.37},
+    {"road":226,"name":"","way":458579987,"points":[6,11],"track":[27058,27410],"clearance":7.37},
+    {"road":227,"name":"","way":458579978,"points":[0,7],"track":[27058,27410],"clearance":7.37},
+    {"road":1355,"name":"","way":804814189,"points":[1,3],"track":[27058,27410],"clearance":7.37},
+    {"road":1501,"name":"建新南路","way":49773294,"points":[112,115],"track":[27058,27410],"clearance":7.37},
+    {"road":3081,"name":"御龙路","way":537174566,"points":[0,6],"track":[27058,27410],"clearance":7.37},
+    {"road":3162,"name":"新溉大道","way":671255603,"points":[6,26],"track":[31936,32028],"clearance":7.37},
+    {"road":3162,"name":"新溉大道","way":671255603,"points":[35,42],"track":[32080,32118],"clearance":7.37},
+    {"road":172,"name":"","way":1032436959,"points":[5,9],"track":[32136,32202],"clearance":7.37},
+    {"road":180,"name":"","way":1032436958,"points":[8,11],"track":[32136,32202],"clearance":7.37},
+    {"road":2693,"name":"民安大道","way":1548195390,"points":[46,50],"track":[32136,32202],"clearance":7.37},
+    {"road":2694,"name":"民安大道","way":152097666,"points":[47,51],"track":[32136,32202],"clearance":7.37},
+    {"road":393,"name":"","way":671260988,"points":[1,7],"track":[36872,36932],"clearance":7.37},
+    {"road":3242,"name":"金童路","way":671260990,"points":[11,16],"track":[36872,36932],"clearance":7.37},
+    {"road":3243,"name":"金童路","way":671260979,"points":[646,653],"track":[36872,36932],"clearance":7.37},
+    {"road":3095,"name":"金童路","way":309829077,"points":[9,16],"track":[36964,37014],"clearance":7.37},
+    {"road":3096,"name":"金童路","way":838255602,"points":[94,101],"track":[36964,37014],"clearance":7.37},
+    {"road":2584,"name":"金渝大道","way":1541324721,"points":[231,233],"track":[40996,41004],"clearance":-7.93},
+    {"road":443,"name":"","way":137838442,"points":[113,114],"track":[41056,41242],"clearance":-7.93},
+    {"road":2584,"name":"金渝大道","way":1541324721,"points":[193,222],"track":[41056,41242],"clearance":-7.93},
+    {"road":2585,"name":"金渝大道","way":1541324739,"points":[257,269],"track":[41056,41242],"clearance":-7.93},
+    {"road":463,"name":"","way":137838814,"points":[13,24],"track":[41546,41590],"clearance":-6.83},
+    {"road":2594,"name":"金开大道","way":137838972,"points":[1,55],"track":[41628,41898],"clearance":-7.48},
+    {"road":2915,"name":"湖津支路","way":1008797468,"points":[49,53],"track":[41628,41898],"clearance":-6.83},
+    {"road":2916,"name":"湖津支路","way":246974582,"points":[0,11],"track":[41628,41898],"clearance":-6.83}
+  ],
+  "cq3b": [
+    {"road":670,"name":"港汇路","way":1534979859,"points":[70,74],"track":[2660,2676],"clearance":-6.83},
+    {"road":201,"name":"空港大道","way":1530643444,"points":[30,63],"track":[2700,2862],"clearance":-6.83},
+    {"road":662,"name":"泰福路","way":1357207140,"points":[0,2],"track":[2700,2862],"clearance":-6.83},
+    {"road":74,"name":"","way":1107992265,"points":[13,16],"track":[3388,3740],"clearance":-6.83},
+    {"road":207,"name":"空港大道","way":1530643441,"points":[2,72],"track":[3388,3740],"clearance":-6.83},
+    {"road":645,"name":"长翔二支路","way":1107992272,"points":[70,71],"track":[3388,3740],"clearance":-6.83}
+  ],
+  "cq4": [
+    {"road":717,"name":"两江大道","way":1395002042,"points":[0,22],"track":[5780,6124],"clearance":-6.83},
+    {"road":1145,"name":"双河大道","way":537153693,"points":[190,194],"track":[5780,6124],"clearance":-6.83},
+    {"road":1146,"name":"双河大道","way":537153706,"points":[0,4],"track":[5780,6124],"clearance":-6.83},
+    {"road":1304,"name":"两江大道","way":827015334,"points":[93,131],"track":[5780,6124],"clearance":-6.83},
+    {"road":1514,"name":"两江大道","way":1395002038,"points":[73,119],"track":[5780,6124],"clearance":7.37},
+    {"road":785,"name":"海尔路","way":1292380830,"points":[214,228],"track":[33124,33218],"clearance":7.37},
+    {"road":782,"name":"海尔路","way":138338597,"points":[235,279],"track":[36232,36456],"clearance":7.37},
+    {"road":433,"name":"","way":306023584,"points":[94,143],"track":[40912,41216],"clearance":7.37}
+  ],
+  "cq5": [
+    {"road":3097,"name":"秋成大道","way":733221488,"points":[218,239],"track":[1260,1364],"clearance":7.37},
+    {"road":1580,"name":"余松路","way":830255733,"points":[112,160],"track":[25194,25440],"clearance":7.37},
+    {"road":3478,"name":"","way":1107355067,"points":[6,19],"track":[26776,26836],"clearance":7.37},
+    {"road":1461,"name":"华龙大道","way":533400302,"points":[32,70],"track":[40898,41092],"clearance":-6.83}
+  ],
+  "cq6": [
+    {"road":633,"name":"","way":1299808551,"points":[0,8],"track":[2956,3308],"clearance":-6.83},
+    {"road":2088,"name":"通江大道","way":1292285061,"points":[371,379],"track":[2956,3308],"clearance":-6.83},
+    {"road":2557,"name":"水云路","way":1530866573,"points":[0,4],"track":[2956,3308],"clearance":-6.83},
+    {"road":2616,"name":"通江大道","way":342688233,"points":[0,45],"track":[2956,3308],"clearance":-6.83},
+    {"road":3292,"name":"通汇路","way":1530866555,"points":[0,5],"track":[2956,3308],"clearance":-6.83},
+    {"road":3293,"name":"通汇路","way":1228573024,"points":[51,52],"track":[2956,3308],"clearance":-6.83},
+    {"road":3294,"name":"通江大道","way":1232997110,"points":[104,141],"track":[2956,3308],"clearance":-6.83},
+    {"road":3304,"name":"通江大道","way":1292285062,"points":[0,6],"track":[2956,3308],"clearance":-6.83},
+    {"road":3364,"name":"通江大道","way":1414751427,"points":[0,2],"track":[2956,3308],"clearance":-6.83},
+    {"road":3365,"name":"通江大道","way":1414751428,"points":[0,25],"track":[2956,3308],"clearance":-6.83},
+    {"road":542,"name":"","way":533423648,"points":[0,5],"track":[11516,11758],"clearance":7.37},
+    {"road":815,"name":"涂山路","way":533423640,"points":[142,147],"track":[11516,11758],"clearance":7.37},
+    {"road":816,"name":"涂山路","way":1526703964,"points":[191,197],"track":[11516,11758],"clearance":7.37},
+    {"road":1308,"name":"","way":810049723,"points":[0,2],"track":[11516,11758],"clearance":7.37},
+    {"road":2562,"name":"东水门大桥","way":1192534698,"points":[0,46],"track":[11516,11758],"clearance":7.37},
+    {"road":2563,"name":"东水门大桥","way":296969869,"points":[0,46],"track":[11516,11758],"clearance":7.37},
+    {"road":1303,"name":"","way":866088557,"points":[0,2],"track":[12514,12776],"clearance":-7.33},
+    {"road":2667,"name":"朝天门隧道","way":407993746,"points":[16,22],"track":[12514,12776],"clearance":-7.33},
+    {"road":2670,"name":"朝天门隧道","way":407993744,"points":[1,6],"track":[12514,12776],"clearance":-7.33},
+    {"road":2795,"name":"东水门大桥","way":804790927,"points":[144,177],"track":[12514,12776],"clearance":7.37},
+    {"road":47,"name":"","way":121908193,"points":[128,133],"track":[53714,53724],"clearance":7.37},
+    {"road":836,"name":"","way":533137417,"points":[175,178],"track":[53868,53888],"clearance":7.37},
+    {"road":841,"name":"","way":710438668,"points":[11,14],"track":[53868,53888],"clearance":7.37},
+    {"road":845,"name":"","way":710438669,"points":[5,7],"track":[53868,53888],"clearance":7.37}
+  ],
+  "cq6b": [
+    {"road":14,"name":"","way":1416225761,"points":[15,21],"track":[2110,2134],"clearance":-6.83}
+  ],
+  "cq9": [
+    {"road":2796,"name":"祥澜路","way":1104843924,"points":[53,57],"track":[19018,19034],"clearance":7.37},
+    {"road":776,"name":"","way":1097248910,"points":[145,152],"track":[38770,38812],"clearance":7.37},
+    {"road":2572,"name":"悦港大道","way":733221467,"points":[212,216],"track":[38770,38812],"clearance":7.37},
+    {"road":2573,"name":"悦港大道","way":733221494,"points":[231,235],"track":[38770,38812],"clearance":7.37}
+  ],
+  "cqgb": [
+    {"road":579,"name":"云生大道","way":1080303010,"points":[0,67],"track":[2128,2466],"clearance":7.37},
+    {"road":21,"name":"","way":733221496,"points":[193,198],"track":[2598,2882],"clearance":7.37},
+    {"road":147,"name":"","way":733221444,"points":[62,67],"track":[2598,2882],"clearance":7.37},
+    {"road":579,"name":"云生大道","way":1080303010,"points":[90,147],"track":[2598,2882],"clearance":7.37,"descent":[103,138,0.023]},
+    {"road":907,"name":"万宝大道","way":1140763366,"points":[37,42],"track":[2598,2882],"clearance":7.92},
+    {"road":908,"name":"万宝大道","way":1140763365,"points":[48,53],"track":[2598,2882],"clearance":7.92},
+    {"road":581,"name":"云生大道","way":367507493,"points":[160,242],"track":[4246,4664],"clearance":-6.83}
+  ],
+  "cqjt": [
+    {"road":288,"name":"","way":1485150434,"points":[4,9],"track":[23576,23612],"clearance":-6.83},
+    {"road":629,"name":"107省道","way":147946570,"points":[380,392],"track":[23576,23612],"clearance":-6.83},
+    {"road":631,"name":"南北大道","way":372707869,"points":[8,18],"track":[23644,23688],"clearance":-6.83}
+  ],
+  "cqloop": [
+    {"road":497,"name":"","way":137435036,"points":[44,46],"track":[19844,20180],"clearance":7.37},
+    {"road":502,"name":"","way":819801623,"points":[5,17],"track":[19844,20180],"clearance":8.21},
+    {"road":2364,"name":"五红路","way":137432989,"points":[24,63],"track":[19844,20180],"clearance":7.37},
+    {"road":2365,"name":"五红路","way":137406458,"points":[0,63],"track":[19844,20180],"clearance":7.37},
+    {"road":3123,"name":"谦泰路","way":810851427,"points":[41,45],"track":[21584,21936],"clearance":7.37},
+    {"road":2019,"name":"海峡路","way":64046677,"points":[11,42],"track":[33152,33304],"clearance":7.37},
+    {"road":2834,"name":"桃源路","way":402684642,"points":[128,132],"track":[33392,33412],"clearance":-6.83},
+    {"road":2835,"name":"桃源路","way":1537468972,"points":[117,121],"track":[33392,33412],"clearance":-6.83},
+    {"road":338,"name":"","way":804484146,"points":[59,65],"track":[34016,34078],"clearance":-6.83},
+    {"road":358,"name":"","way":804484144,"points":[9,13],"track":[34016,34078],"clearance":-6.83},
+    {"road":2135,"name":"丹龙路","way":804484155,"points":[2,5],"track":[34016,34078],"clearance":-6.83},
+    {"road":2136,"name":"丹龙路","way":804484152,"points":[430,434],"track":[34016,34078],"clearance":-6.83}
+  ],
+  "dl13": [
+    {"road":449,"name":"爱大线","way":654992194,"points":[19,23],"track":[41850,41868],"clearance":7.37}
+  ],
+  "dl3": [
+    {"road":2752,"name":"金一街","way":233266803,"points":[71,73],"track":[7052,7064],"clearance":7.37}
+  ],
+  "qd8": [
+    {"road":138,"name":"","way":1479839621,"points":[51,55],"track":[10154,10168],"clearance":7.37},
+    {"road":118,"name":"","way":739804340,"points":[61,65],"track":[10194,10204],"clearance":7.37}
+  ],
+  "sy3": [
+    {"road":124,"name":"沈阳绕城高速","way":143845732,"points":[18,22],"track":[16462,16504],"clearance":-6.83},
+    {"road":126,"name":"沈阳绕城高速","way":63426083,"points":[108,111],"track":[16462,16504],"clearance":-6.83}
+  ]
+}

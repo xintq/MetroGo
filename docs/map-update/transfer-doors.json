@@ -1,0 +1,68 @@
+[
+  {
+    "name": "刘家坪",
+    "lineId": "cq6",
+    "from": 3,
+    "to": 4,
+    "faces": 4,
+    "sign": "右侧开门",
+    "leaves": 48,
+    "fixed": 144,
+    "travel": 0.8628285649707187
+  },
+  {
+    "name": "刘家坪",
+    "lineId": "cq6",
+    "from": 3,
+    "to": 2,
+    "faces": 4,
+    "sign": "右侧开门",
+    "leaves": 48,
+    "fixed": 144,
+    "travel": 0.8603898913287613
+  },
+  {
+    "name": "刘家坪",
+    "lineId": "cq6b",
+    "from": 0,
+    "to": 1,
+    "faces": 4,
+    "sign": "左侧开门",
+    "leaves": 48,
+    "fixed": 144,
+    "travel": 0.8639275452299823
+  },
+  {
+    "name": "刘家坪",
+    "lineId": "cq6b",
+    "from": 1,
+    "to": 0,
+    "faces": 4,
+    "sign": "左侧开门",
+    "leaves": 48,
+    "fixed": 144,
+    "travel": 0.8630809809438192
+  },
+  {
+    "name": "金鳌山",
+    "lineId": "cq18",
+    "from": 2,
+    "to": 1,
+    "faces": 2,
+    "sign": "左侧开门",
+    "leaves": 48,
+    "fixed": 48,
+    "travel": 0.8624357051123183
+  },
+  {
+    "name": "金鳌山",
+    "lineId": "cq18",
+    "from": 2,
+    "to": 3,
+    "faces": 2,
+    "sign": "左侧开门",
+    "leaves": 48,
+    "fixed": 48,
+    "travel": 0.8608433623274057
+  }
+]

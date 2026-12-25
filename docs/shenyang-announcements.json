@@ -1,0 +1,184 @@
+[
+  {
+    "station": "江东街",
+    "estimatedStopSeconds": 122.55,
+    "firstMatch": "江东街",
+    "ratioToSecond": 2.19,
+    "announcementSeconds": 103.55
+  },
+  {
+    "station": "富民街",
+    "estimatedStopSeconds": 223.5,
+    "firstMatch": "富民街",
+    "ratioToSecond": 2.05,
+    "announcementSeconds": 203.18
+  },
+  {
+    "station": "文富路",
+    "estimatedStopSeconds": 310.95,
+    "firstMatch": "文富路",
+    "ratioToSecond": 1.96,
+    "announcementSeconds": 290.98
+  },
+  {
+    "station": "南塔",
+    "estimatedStopSeconds": 407.9,
+    "firstMatch": "南塔",
+    "ratioToSecond": 2.36,
+    "announcementSeconds": 387.16
+  },
+  {
+    "station": "中科院金属所",
+    "estimatedStopSeconds": 481.9,
+    "firstMatch": "中科院金属所",
+    "ratioToSecond": 2.02,
+    "announcementSeconds": 462.79
+  },
+  {
+    "station": "工业展览馆",
+    "estimatedStopSeconds": 561.8,
+    "firstMatch": "工业展览馆",
+    "ratioToSecond": 2.41,
+    "announcementSeconds": 542.51
+  },
+  {
+    "station": "三好街",
+    "estimatedStopSeconds": 666.65,
+    "firstMatch": "三好街",
+    "ratioToSecond": 2.47,
+    "announcementSeconds": 647.85
+  },
+  {
+    "station": "方型广场",
+    "estimatedStopSeconds": 760.9,
+    "firstMatch": "方型广场",
+    "ratioToSecond": 2.49,
+    "announcementSeconds": 739.83
+  },
+  {
+    "station": "嘉兴街",
+    "estimatedStopSeconds": 828.55,
+    "firstMatch": "嘉兴街",
+    "ratioToSecond": 2.37,
+    "announcementSeconds": 808.69
+  },
+  {
+    "station": "南八马路",
+    "estimatedStopSeconds": 926.55,
+    "firstMatch": "南八马路",
+    "ratioToSecond": 2.44,
+    "announcementSeconds": 907.26
+  },
+  {
+    "station": "砂阳",
+    "estimatedStopSeconds": 1024,
+    "firstMatch": "砂阳",
+    "ratioToSecond": 2.35,
+    "announcementSeconds": 1005.22
+  },
+  {
+    "station": "凌空",
+    "estimatedStopSeconds": 1135.5,
+    "firstMatch": "凌空",
+    "ratioToSecond": 2.25,
+    "announcementSeconds": 1116.02
+  },
+  {
+    "station": "南李官",
+    "estimatedStopSeconds": 1289,
+    "firstMatch": "南李官",
+    "ratioToSecond": 1.52,
+    "announcementSeconds": 1269.83
+  },
+  {
+    "station": "大通湖街",
+    "estimatedStopSeconds": 1405.6,
+    "firstMatch": "大通湖街",
+    "ratioToSecond": 1.34,
+    "announcementSeconds": null
+  },
+  {
+    "station": "南阳湖街",
+    "estimatedStopSeconds": 1530.05,
+    "firstMatch": "南阳湖街",
+    "ratioToSecond": 2.01,
+    "announcementSeconds": 1510.0
+  },
+  {
+    "station": "千岛湖街",
+    "estimatedStopSeconds": 1625,
+    "firstMatch": "千岛湖街",
+    "ratioToSecond": 2.31,
+    "announcementSeconds": 1604.89
+  },
+  {
+    "station": "甘官",
+    "estimatedStopSeconds": 1780.5,
+    "firstMatch": "甘官",
+    "ratioToSecond": 2.5,
+    "announcementSeconds": 1760.74
+  },
+  {
+    "station": "余良",
+    "estimatedStopSeconds": 1935.3,
+    "firstMatch": "余良",
+    "ratioToSecond": 2.45,
+    "announcementSeconds": 1915.66
+  },
+  {
+    "station": "宁官",
+    "estimatedStopSeconds": 2021.65,
+    "firstMatch": "宁官",
+    "ratioToSecond": 2.37,
+    "announcementSeconds": 2002.02
+  },
+  {
+    "station": "工业大学",
+    "estimatedStopSeconds": 2165.95,
+    "firstMatch": "工业大学",
+    "ratioToSecond": 2.65,
+    "announcementSeconds": 2145.4
+  },
+  {
+    "station": "翟家",
+    "estimatedStopSeconds": 2352.4,
+    "firstMatch": "翟家",
+    "ratioToSecond": 2.92,
+    "announcementSeconds": 2329.78
+  },
+  {
+    "station": "细河悠谷",
+    "estimatedStopSeconds": 2540.05,
+    "firstMatch": "细河悠谷",
+    "ratioToSecond": 1.79,
+    "announcementSeconds": 2521.54
+  },
+  {
+    "station": "中德大街",
+    "estimatedStopSeconds": 2726.1,
+    "firstMatch": "中德大街",
+    "ratioToSecond": 2.25,
+    "announcementSeconds": 2707.03
+  },
+  {
+    "station": "马贝",
+    "estimatedStopSeconds": 2856.05,
+    "firstMatch": "马贝",
+    "ratioToSecond": 1.94,
+    "announcementSeconds": 2837.44
+  },
+  {
+    "station": "铁西汽车工厂",
+    "estimatedStopSeconds": 3030.2,
+    "firstMatch": "铁西汽车工厂",
+    "ratioToSecond": 2.61,
+    "announcementSeconds": 3011.54
+  },
+  {
+    "station": "李达",
+    "estimatedStopSeconds": 3174.1,
+    "firstMatch": "李达",
+    "ratioToSecond": 2.42,
+    "announcementSeconds": 3154.48
+  }
+]

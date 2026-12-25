@@ -1,0 +1,270 @@
+{
+  "lines": 26,
+  "faces": 13562117,
+  "pairs": 108746,
+  "intrusions": 0,
+  "wallPairs": 33157307,
+  "wallConflicts": 0,
+  "records": {
+    "cq1": {
+      "faces": 361065,
+      "pairs": 1760,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 893663,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "cq10": {
+      "faces": 848602,
+      "pairs": 7013,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 2110330,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "cq15": {
+      "faces": 766775,
+      "pairs": 6170,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 1979858,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "cq18": {
+      "faces": 353154,
+      "pairs": 3660,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 857034,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "cq2": {
+      "faces": 739168,
+      "pairs": 7409,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 1853326,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "cq3": {
+      "faces": 1091848,
+      "pairs": 11037,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 2811184,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "cq3b": {
+      "faces": 204171,
+      "pairs": 1031,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 527774,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "cq4": {
+      "faces": 664721,
+      "pairs": 7055,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 1663451,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "cq5": {
+      "faces": 1100661,
+      "pairs": 9306,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 2763126,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "cq6": {
+      "faces": 1084720,
+      "pairs": 10481,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 2790262,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "cq6b": {
+      "faces": 130486,
+      "pairs": 877,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 340665,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "cq9": {
+      "faces": 923434,
+      "pairs": 8129,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 2297616,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "cqbt": {
+      "faces": 242813,
+      "pairs": 915,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 605534,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "cqgb": {
+      "faces": 419895,
+      "pairs": 6065,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 1030676,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "cqjt": {
+      "faces": 342024,
+      "pairs": 1242,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 850017,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "cqloop": {
+      "faces": 931609,
+      "pairs": 13344,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 2339612,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "dl12": {
+      "faces": 336669,
+      "pairs": 240,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 801699,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "dl13": {
+      "faces": 259495,
+      "pairs": 2392,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 516711,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "dl201": {
+      "faces": 294383,
+      "pairs": 1169,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 746322,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "dl202": {
+      "faces": 330983,
+      "pairs": 1221,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 828393,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "dl3": {
+      "faces": 863604,
+      "pairs": 5815,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 1969089,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "dl3b": {
+      "faces": 178983,
+      "pairs": 406,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 439666,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "qd11": {
+      "faces": 446432,
+      "pairs": 180,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 1003632,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "qd13": {
+      "faces": 344663,
+      "pairs": 75,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 665984,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "qd8": {
+      "faces": 144411,
+      "pairs": 1745,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 227598,
+      "wallConflicts": 0,
+      "wallSamples": []
+    },
+    "sy3": {
+      "faces": 157348,
+      "pairs": 9,
+      "intrusions": 0,
+      "area": 0,
+      "samples": [],
+      "wallPairs": 244085,
+      "wallConflicts": 0,
+      "wallSamples": []
+    }
+  }
+}

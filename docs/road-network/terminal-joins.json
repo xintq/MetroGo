@@ -1,0 +1,98 @@
+{
+  "dl201+0": {
+    "area": 818.54,
+    "faces": 928,
+    "grade": 0.053753,
+    "clearance": {
+      "asphalt": 0.00995,
+      "terrain": 0.07873
+    },
+    "curbs": 97,
+    "laneSpacing": 3.562
+  },
+  "dl201-0": {
+    "area": 819.41,
+    "faces": 935,
+    "grade": 0.057904,
+    "clearance": {
+      "asphalt": 0.00966,
+      "terrain": 0.1411
+    },
+    "curbs": 115,
+    "laneSpacing": 3.557
+  },
+  "dl201+1": {
+    "area": 735.53,
+    "faces": 798,
+    "grade": 0.141488,
+    "clearance": {
+      "asphalt": 0.00976,
+      "terrain": 0.40176
+    },
+    "curbs": 33,
+    "laneSpacing": 12.799
+  },
+  "dl201-1": {
+    "area": 732.55,
+    "faces": 791,
+    "grade": 0.140633,
+    "clearance": {
+      "asphalt": 0.00979,
+      "terrain": 0.22341
+    },
+    "curbs": 26,
+    "laneSpacing": 12.798
+  },
+  "dl201": {
+    "trees": 3,
+    "curbs": 44
+  },
+  "dl202+0": {
+    "area": 731.24,
+    "faces": 811,
+    "grade": 0.062323,
+    "clearance": {
+      "asphalt": 0.01115,
+      "terrain": 0.23123
+    },
+    "curbs": 53,
+    "laneSpacing": 20.17
+  },
+  "dl202-0": {
+    "area": 731.24,
+    "faces": 813,
+    "grade": 0.062323,
+    "clearance": {
+      "asphalt": 0.01115,
+      "terrain": 0.23123
+    },
+    "curbs": 53,
+    "laneSpacing": 20.17
+  },
+  "dl202+1": {
+    "area": 1605.45,
+    "faces": 1585,
+    "grade": 0.071769,
+    "clearance": {
+      "asphalt": 0.00964,
+      "terrain": 0.27028
+    },
+    "curbs": 175,
+    "laneSpacing": 4.71
+  },
+  "dl202-1": {
+    "area": 1605.45,
+    "faces": 1565,
+    "grade": 0.069238,
+    "clearance": {
+      "asphalt": 0.01001,
+      "terrain": 0.27028
+    },
+    "curbs": 175,
+    "laneSpacing": 4.71
+  },
+  "dl202": {
+    "trees": 11,
+    "curbs": 16
+  }
+}

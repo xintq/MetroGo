@@ -1,0 +1,809 @@
+{
+  "views": [
+    "车外",
+    "车厢",
+    "站台",
+    "驾驶室"
+  ],
+  "reports": [
+    {
+      "line": "dl1",
+      "train": "DL0101",
+      "images": [
+        "dl1-depot-front",
+        "sy2-door",
+        "sy2-window"
+      ],
+      "waist": "#148448",
+      "header": null,
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "dl2",
+      "train": "DL0201",
+      "images": [
+        "dl2-front",
+        "dl2-door",
+        "dl2-window"
+      ],
+      "waist": "#138fc1",
+      "header": null,
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "dl3",
+      "train": "DL0301",
+      "images": [
+        "dl3-front",
+        "dl3-door",
+        "dl3-window"
+      ],
+      "waist": "#d43b2c",
+      "header": null,
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "dl3b",
+      "train": "DL3301",
+      "images": [
+        "dl3-front",
+        "dl3-door",
+        "dl3-window"
+      ],
+      "waist": "#d43b2c",
+      "header": null,
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "dl5",
+      "train": "DL0501",
+      "images": [
+        "dl5-front",
+        "sy2-door",
+        "sy2-window"
+      ],
+      "waist": "#c92534",
+      "header": null,
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "dl12",
+      "train": "DL1201",
+      "images": [
+        "dl12-front",
+        "dl12-door",
+        "dl12-window"
+      ],
+      "waist": "#40398b",
+      "header": "#343581",
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "dl13",
+      "train": "DL1301",
+      "images": [
+        "dl13-front",
+        "dl13-door",
+        "dl13-window"
+      ],
+      "waist": "#dab32e",
+      "header": null,
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "dl201",
+      "train": "DL20101",
+      "images": [
+        "dl201-front",
+        "dl201-door",
+        "dl201-window"
+      ],
+      "waist": "#b7670e",
+      "header": "#bd843c",
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        2
+      ]
+    },
+    {
+      "line": "dl202",
+      "train": "DL20201",
+      "images": [
+        "dl202-front"
+      ],
+      "waist": "#1687ce",
+      "header": "#1687ce",
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "line": "sy1",
+      "train": "SY0101",
+      "images": [
+        "sy1-front",
+        "sy2-door",
+        "sy2-window"
+      ],
+      "waist": "#dd2532",
+      "header": "#dd2532",
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "sy2",
+      "train": "SY0202",
+      "images": [
+        "sy2-front",
+        "sy2-door",
+        "sy2-window"
+      ],
+      "waist": "#f38b19",
+      "header": null,
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "sy3",
+      "train": "SY0301",
+      "images": [
+        "sy3-front",
+        "sy2-door",
+        "sy2-window"
+      ],
+      "waist": null,
+      "header": null,
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "sy4",
+      "train": "SY0401",
+      "images": [
+        "sy4-front",
+        "sy2-door",
+        "sy2-window"
+      ],
+      "waist": "#693690",
+      "header": null,
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "sy9",
+      "train": "SY0901",
+      "images": [
+        "sy9-front",
+        "sy2-door",
+        "sy2-window"
+      ],
+      "waist": "#1862b4",
+      "header": null,
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "sy10",
+      "train": "SY1001",
+      "images": [
+        "sy10-front",
+        "sy2-door",
+        "sy2-window"
+      ],
+      "waist": "#84b93e",
+      "header": null,
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "qd1",
+      "train": "QD0101",
+      "images": [
+        "qd1-front",
+        "qd8-door",
+        "qd8-window"
+      ],
+      "waist": "#f1bc34",
+      "header": null,
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "qd2",
+      "train": "QD0201",
+      "images": [
+        "qd2-front",
+        "qd8-door",
+        "qd8-window"
+      ],
+      "waist": "#c31e39",
+      "header": null,
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "qd3",
+      "train": "QD0301",
+      "images": [
+        "qd3-front",
+        "qd3-door",
+        "qd3-window"
+      ],
+      "waist": "#d4641b",
+      "header": "#639dcc",
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "qd4",
+      "train": "QD0401",
+      "images": [
+        "qd4-front",
+        "qd4-door",
+        "qd4-window"
+      ],
+      "waist": "#72c8ac",
+      "header": null,
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "qd6",
+      "train": "QD0601",
+      "images": [
+        "qd6-front",
+        "qd6-door",
+        "qd6-window"
+      ],
+      "waist": null,
+      "header": null,
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "qd8",
+      "train": "QD0801",
+      "images": [
+        "qd8-front",
+        "qd8-door",
+        "qd8-window"
+      ],
+      "waist": "#c44977",
+      "header": "#d5829e",
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "qd11",
+      "train": "QD1102",
+      "images": [
+        "qd11-front",
+        "qd11-door",
+        "qd11-window"
+      ],
+      "waist": null,
+      "header": "#839fc0",
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "qd13",
+      "train": "QD1301",
+      "images": [
+        "qd13-front",
+        "qd13-door",
+        "qd13-window"
+      ],
+      "waist": "#309895",
+      "header": null,
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "cq1",
+      "train": "CQ0101",
+      "images": [
+        "cq1-front",
+        "sy2-door",
+        "sy2-window"
+      ],
+      "waist": "#f2495d",
+      "header": null,
+      "edge": null,
+      "pattern": "dots",
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "cq2",
+      "train": "CQ0201",
+      "images": [
+        "cq2-front",
+        "cq2-door",
+        "cq2-window"
+      ],
+      "waist": "#168a33",
+      "header": "#168a33",
+      "edge": "#985e3c",
+      "pattern": "ripple",
+      "perSide": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "line": "cq3",
+      "train": "CQ0301",
+      "images": [
+        "cq3-front",
+        "cq2-door",
+        "cq2-window"
+      ],
+      "waist": "#154897",
+      "header": "#16458b",
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "line": "cq3b",
+      "train": "CQ3301",
+      "images": [
+        "cq3-front",
+        "cq2-door",
+        "cq2-window"
+      ],
+      "waist": "#154897",
+      "header": "#16458b",
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "line": "cq4",
+      "train": "CQ0401",
+      "images": [
+        "cq4-front",
+        "qd4-door",
+        "qd4-window"
+      ],
+      "waist": "#e98a26",
+      "header": null,
+      "edge": "#ab531f",
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "cq5",
+      "train": "CQ0501",
+      "images": [
+        "cq5-front",
+        "qd4-door",
+        "qd4-window"
+      ],
+      "waist": "#1895c9",
+      "header": null,
+      "edge": "#87c9e2",
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "cq6",
+      "train": "CQ0601",
+      "images": [
+        "cq6-front",
+        "sy2-door",
+        "sy2-window"
+      ],
+      "waist": "#e75d89",
+      "header": null,
+      "edge": null,
+      "pattern": "dots",
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "cq6b",
+      "train": "CQ6601",
+      "images": [
+        "cq6-front",
+        "sy2-door",
+        "sy2-window"
+      ],
+      "waist": "#e75d89",
+      "header": null,
+      "edge": null,
+      "pattern": "dots",
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "cq9",
+      "train": "CQ0901",
+      "images": [
+        "cq9-front",
+        "qd4-door",
+        "qd4-window"
+      ],
+      "waist": "#962751",
+      "header": null,
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "cq10",
+      "train": "CQ1001",
+      "images": [
+        "cq10-front",
+        "qd4-door",
+        "qd4-window"
+      ],
+      "waist": "#6a4198",
+      "header": null,
+      "edge": "#ae94c9",
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "cq15",
+      "train": "CQ1501",
+      "images": [
+        "cq15-front",
+        "qd6-door",
+        "qd6-window"
+      ],
+      "waist": "#224e7b",
+      "header": null,
+      "edge": "#54a4cb",
+      "pattern": "swoosh",
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "cq18",
+      "train": "CQ1801",
+      "images": [
+        "cq18-front",
+        "qd4-door",
+        "qd4-window"
+      ],
+      "waist": "#0cbcbd",
+      "header": "#0eafb3",
+      "edge": "#0eafb3",
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "cqgb",
+      "train": "CQ6001",
+      "images": [
+        "cq6-front",
+        "sy2-door",
+        "sy2-window"
+      ],
+      "waist": "#e75d89",
+      "header": null,
+      "edge": null,
+      "pattern": "dots",
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "cqloop",
+      "train": "CQ0001",
+      "images": [
+        "cqloop-front",
+        "qd4-door",
+        "qd4-window"
+      ],
+      "waist": "#aa993d",
+      "header": null,
+      "edge": "#e7c609",
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "cqjt",
+      "train": "CQ8001",
+      "images": [
+        "cqjt-front",
+        "qd6-door",
+        "qd6-window"
+      ],
+      "waist": "#926049",
+      "header": null,
+      "edge": null,
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "cqbt",
+      "train": "CQ8101",
+      "images": [
+        "cqbt-front",
+        "qd6-door",
+        "qd6-window"
+      ],
+      "waist": "#5074ae",
+      "header": null,
+      "edge": "#69afcd",
+      "pattern": null,
+      "perSide": [
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  ]
+}

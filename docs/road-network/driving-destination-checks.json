@@ -1,0 +1,800 @@
+{
+  "scanned": 26,
+  "totals": {
+    "walkClearance": 40,
+    "corridorFaces": 11172,
+    "streetPaths": 22,
+    "streetPathFaces": 604,
+    "grounds": 47,
+    "parking": 32,
+    "sports": 15,
+    "groundFaces": 10224,
+    "access": 18,
+    "accessFaces": 344,
+    "bays": 1608,
+    "parallel": 208,
+    "parked": 260,
+    "goals": 10
+  },
+  "maximum": {
+    "curbMeters": 0.088156,
+    "walk": 0.150029,
+    "basketball": 0.025475,
+    "parking": 0.181014,
+    "soccer": 0.02407,
+    "volleyball": 0.022981,
+    "tennis": 0.02438
+  },
+  "details": {
+    "cq1": {
+      "counts": {
+        "walkClearance": 3,
+        "corridorFaces": 82,
+        "streetPaths": 2,
+        "streetPathFaces": 48,
+        "grounds": 1,
+        "parking": 0,
+        "sports": 1,
+        "groundFaces": 14,
+        "access": 1,
+        "accessFaces": 20
+      },
+      "maximum": {
+        "curbMeters": 0.065153,
+        "walk": 0.147497,
+        "basketball": 0.023185
+      },
+      "links": [
+        {
+          "way": 1244597860,
+          "kind": "street",
+          "endpoints": [
+            -28327.863,
+            -4812.585,
+            -28350.599,
+            -4819.252
+          ],
+          "meters": 0.00058,
+          "peak": 0.06624
+        },
+        {
+          "way": 1245007777,
+          "kind": "basketball",
+          "destination": 1269045614,
+          "endpoints": [
+            -28113.221,
+            -4781.502,
+            -28099.03,
+            -4776.13
+          ],
+          "meters": 0.002192,
+          "peak": 0.127503
+        },
+        {
+          "way": 1268385814,
+          "kind": "street",
+          "endpoints": [
+            -27625.86,
+            -4614.853,
+            -27625.129,
+            -4615.661
+          ],
+          "meters": 0.065153,
+          "peak": 0.147497
+        }
+      ]
+    },
+    "cq10": {
+      "counts": {
+        "walkClearance": 1,
+        "corridorFaces": 15,
+        "streetPaths": 1,
+        "streetPathFaces": 15
+      },
+      "maximum": {
+        "curbMeters": 0.088156,
+        "walk": 0.147114
+      },
+      "links": [
+        {
+          "way": 847120061,
+          "kind": "street",
+          "endpoints": [
+            -1202.33,
+            -7517.91,
+            -1200.527,
+            -7521.497
+          ],
+          "meters": 0.088156,
+          "peak": 0.147114
+        }
+      ]
+    },
+    "cq2": {
+      "counts": {
+        "walkClearance": 3,
+        "corridorFaces": 497,
+        "streetPaths": 2,
+        "streetPathFaces": 56,
+        "grounds": 3,
+        "parking": 2,
+        "sports": 1,
+        "groundFaces": 420,
+        "bays": 36,
+        "parallel": 12,
+        "parked": 11,
+        "access": 1,
+        "accessFaces": 21
+      },
+      "maximum": {
+        "curbMeters": 0.071381,
+        "walk": 0.141983,
+        "parking": 0.170776,
+        "basketball": 0.023063
+      },
+      "links": [
+        {
+          "way": 846585577,
+          "kind": "street",
+          "endpoints": [
+            -1470.203,
+            -789.845,
+            -1488.995,
+            -819.531
+          ],
+          "meters": 0.000371,
+          "peak": 0.141432
+        },
+        {
+          "way": 1040430873,
+          "kind": "street",
+          "endpoints": [
+            -9069.459,
+            9029.638,
+            -9071.82,
+            9024.904
+          ],
+          "meters": 0.000069,
+          "peak": 0.141983
+        },
+        {
+          "way": 630291534,
+          "kind": "parking",
+          "destination": 1442743353,
+          "endpoints": [
+            -6365.92,
+            19634.675,
+            -6365.005,
+            19632.155
+          ],
+          "meters": 0.071381,
+          "peak": 0.138457
+        }
+      ]
+    },
+    "cq3": {
+      "counts": {
+        "walkClearance": 1,
+        "corridorFaces": 3332,
+        "grounds": 12,
+        "parking": 11,
+        "sports": 1,
+        "groundFaces": 3311,
+        "bays": 682,
+        "parallel": 74,
+        "parked": 99,
+        "access": 1,
+        "accessFaces": 21
+      },
+      "maximum": {
+        "parking": 0.17301,
+        "basketball": 0.022863,
+        "walk": 0.138499,
+        "curbMeters": 0.07137
+      },
+      "links": [
+        {
+          "way": 630291534,
+          "kind": "parking",
+          "destination": 1442743353,
+          "endpoints": [
+            44.84,
+            -192.405,
+            45.755,
+            -194.925
+          ],
+          "meters": 0.07137,
+          "peak": 0.138499
+        }
+      ]
+    },
+    "cq3b": {
+      "counts": {
+        "walkClearance": 0,
+        "corridorFaces": 2523,
+        "grounds": 5,
+        "parking": 5,
+        "sports": 0,
+        "groundFaces": 2523,
+        "bays": 399,
+        "parallel": 57,
+        "parked": 53
+      },
+      "maximum": {
+        "parking": 0.168625
+      },
+      "links": []
+    },
+    "cq6": {
+      "counts": {
+        "walkClearance": 1,
+        "corridorFaces": 110,
+        "streetPaths": 1,
+        "streetPathFaces": 16,
+        "grounds": 1,
+        "parking": 1,
+        "sports": 0,
+        "groundFaces": 94,
+        "bays": 8,
+        "parallel": 8,
+        "parked": 0
+      },
+      "maximum": {
+        "curbMeters": 0.00107,
+        "walk": 0.078159,
+        "parking": 0.148733
+      },
+      "links": [
+        {
+          "way": 1350384972,
+          "kind": "street",
+          "endpoints": [
+            -15786.258,
+            -17991.216,
+            -15779.54,
+            -17991.81
+          ],
+          "meters": 0.00107,
+          "peak": 0.078159
+        }
+      ]
+    },
+    "cqjt": {
+      "counts": {
+        "walkClearance": 1,
+        "corridorFaces": 56,
+        "grounds": 1,
+        "parking": 0,
+        "sports": 1,
+        "groundFaces": 44,
+        "goals": 2,
+        "access": 1,
+        "accessFaces": 12
+      },
+      "maximum": {
+        "soccer": 0.011398,
+        "walk": 0.023145,
+        "curbMeters": 0.000459
+      },
+      "links": [
+        {
+          "way": 90883963,
+          "kind": "soccer",
+          "destination": 90883954,
+          "endpoints": [
+            -8643.257,
+            1724.4,
+            -8664.418,
+            1726.317
+          ],
+          "meters": 0.000459,
+          "peak": 0.023145
+        }
+      ]
+    },
+    "cqloop": {
+      "counts": {
+        "walkClearance": 1,
+        "corridorFaces": 17,
+        "streetPaths": 1,
+        "streetPathFaces": 17
+      },
+      "maximum": {
+        "curbMeters": 0.000913,
+        "walk": 0.042755
+      },
+      "links": [
+        {
+          "way": 860214923,
+          "kind": "street",
+          "endpoints": [
+            9447.729,
+            1247.592,
+            9429.38,
+            1253.737
+          ],
+          "meters": 0.000913,
+          "peak": 0.042755
+        }
+      ]
+    },
+    "dl201": {
+      "counts": {
+        "walkClearance": 4,
+        "corridorFaces": 1519,
+        "grounds": 3,
+        "parking": 3,
+        "sports": 0,
+        "groundFaces": 1345,
+        "bays": 69,
+        "parallel": 57,
+        "parked": 17,
+        "streetPaths": 3,
+        "streetPathFaces": 148,
+        "access": 1,
+        "accessFaces": 26
+      },
+      "maximum": {
+        "parking": 0.181014,
+        "curbMeters": 0.000769,
+        "walk": 0.148748
+      },
+      "links": [
+        {
+          "way": 38826527,
+          "kind": "street",
+          "endpoints": [
+            3953.74,
+            -1074.408,
+            3870.808,
+            -1115.794
+          ],
+          "meters": 0.000018,
+          "peak": 0.034167
+        },
+        {
+          "way": 38826527,
+          "kind": "street",
+          "endpoints": [
+            3865.049,
+            -1118.668,
+            3806.783,
+            -1147.728
+          ],
+          "meters": 0.000114,
+          "peak": 0.029168
+        },
+        {
+          "way": 1496795067,
+          "kind": "street",
+          "endpoints": [
+            4294.642,
+            -1103.851,
+            4315.971,
+            -1071.516
+          ],
+          "meters": 0.000769,
+          "peak": 0.148748
+        },
+        {
+          "way": 842914391,
+          "kind": "parking",
+          "destination": 820375733,
+          "endpoints": [
+            3564.545,
+            145.707,
+            3560.662,
+            146.455
+          ],
+          "meters": 0.000502,
+          "peak": 0.066822
+        }
+      ]
+    },
+    "dl202": {
+      "counts": {
+        "walkClearance": 21,
+        "corridorFaces": 1986,
+        "grounds": 15,
+        "parking": 6,
+        "sports": 9,
+        "groundFaces": 1505,
+        "bays": 220,
+        "parallel": 0,
+        "parked": 44,
+        "streetPaths": 10,
+        "streetPathFaces": 257,
+        "goals": 8,
+        "access": 11,
+        "accessFaces": 224
+      },
+      "maximum": {
+        "parking": 0.141361,
+        "curbMeters": 0.070589,
+        "walk": 0.150029,
+        "soccer": 0.02407,
+        "volleyball": 0.022981,
+        "basketball": 0.025475,
+        "tennis": 0.02438
+      },
+      "links": [
+        {
+          "way": 485058278,
+          "kind": "street",
+          "endpoints": [
+            -290.715,
+            1828.822,
+            -291.725,
+            1797.668
+          ],
+          "meters": 0.000157,
+          "peak": 0.068071
+        },
+        {
+          "way": 485058278,
+          "kind": "street",
+          "endpoints": [
+            -291.904,
+            1793.677,
+            -293.845,
+            1759.857
+          ],
+          "meters": 0.013538,
+          "peak": 0.036211
+        },
+        {
+          "way": 485058278,
+          "kind": "street",
+          "endpoints": [
+            -294.1,
+            1755.868,
+            -294.87,
+            1744.908
+          ],
+          "meters": 0.020946,
+          "peak": 0.147266
+        },
+        {
+          "way": 485058278,
+          "kind": "street",
+          "endpoints": [
+            -295.108,
+            1740.923,
+            -296.502,
+            1712.577
+          ],
+          "meters": 0.000252,
+          "peak": 0.055577
+        },
+        {
+          "way": 989299062,
+          "kind": "soccer",
+          "destination": 989299063,
+          "endpoints": [
+            -6939.157,
+            8154.264,
+            -6936.28,
+            8169.97
+          ],
+          "meters": 0.003889,
+          "peak": 0.150029
+        },
+        {
+          "way": 989299066,
+          "kind": "soccer",
+          "destination": 989299067,
+          "endpoints": [
+            -6931.198,
+            8123.572,
+            -6936.494,
+            8120.222
+          ],
+          "meters": 0.001043,
+          "peak": 0.056189
+        },
+        {
+          "way": 405134899,
+          "kind": "street",
+          "endpoints": [
+            -5330.058,
+            6549.05,
+            -5339.713,
+            6564.423
+          ],
+          "meters": 0.000626,
+          "peak": 0.143517
+        },
+        {
+          "way": 925497434,
+          "kind": "parking",
+          "destination": -925497434,
+          "endpoints": [
+            -3983.948,
+            4620.034,
+            -3973.144,
+            4612.924
+          ],
+          "meters": 0.0017,
+          "peak": 0.118515
+        },
+        {
+          "way": 813835970,
+          "kind": "street",
+          "endpoints": [
+            -2914.11,
+            4925.386,
+            -2903.871,
+            4931.394
+          ],
+          "meters": 0.00085,
+          "peak": 0.140885
+        },
+        {
+          "way": 843771840,
+          "kind": "street",
+          "endpoints": [
+            -3011.027,
+            4897.061,
+            -3014.368,
+            4896.788
+          ],
+          "meters": 0.070589,
+          "peak": 0.147217
+        },
+        {
+          "way": 33203733,
+          "kind": "volleyball",
+          "destination": 155722800,
+          "endpoints": [
+            -3341.304,
+            4258.47,
+            -3346.87,
+            4258.94
+          ],
+          "meters": 0.000091,
+          "peak": 0.023267
+        },
+        {
+          "way": 918075446,
+          "kind": "street",
+          "endpoints": [
+            -2708.935,
+            4551.345,
+            -2737.214,
+            4573.169
+          ],
+          "meters": 0.000214,
+          "peak": 0.012808
+        },
+        {
+          "way": 909818423,
+          "kind": "basketball",
+          "destination": 997174396,
+          "endpoints": [
+            -849.865,
+            3478.186,
+            -839.853,
+            3475.75
+          ],
+          "meters": 0.010405,
+          "peak": 0.047833
+        },
+        {
+          "way": 628984782,
+          "kind": "basketball",
+          "destination": 909818443,
+          "endpoints": [
+            -681.816,
+            3284.477,
+            -670.96,
+            3296.63
+          ],
+          "meters": 0.000346,
+          "peak": 0.106986
+        },
+        {
+          "way": 628984589,
+          "kind": "basketball",
+          "destination": 909818443,
+          "endpoints": [
+            -690.825,
+            3338.473,
+            -674.039,
+            3329.693
+          ],
+          "meters": 0.001458,
+          "peak": 0.064976
+        },
+        {
+          "way": 483142242,
+          "kind": "tennis",
+          "destination": 1076297184,
+          "endpoints": [
+            -462.31,
+            1972.064,
+            -465.06,
+            1958.07
+          ],
+          "meters": 0.00252,
+          "peak": 0.075651
+        },
+        {
+          "way": 483142241,
+          "kind": "tennis",
+          "destination": 1076297184,
+          "endpoints": [
+            -478.745,
+            1972.744,
+            -475.74,
+            1957.83
+          ],
+          "meters": 0.001346,
+          "peak": 0.063598
+        },
+        {
+          "way": 485058278,
+          "kind": "street",
+          "endpoints": [
+            -290.809,
+            1952.371,
+            -290.551,
+            1909.547
+          ],
+          "meters": 0.000236,
+          "peak": 0.037816
+        },
+        {
+          "way": 485058278,
+          "kind": "street",
+          "endpoints": [
+            -290.543,
+            1905.549,
+            -290.647,
+            1832.814
+          ],
+          "meters": 0.000016,
+          "peak": 0.028198
+        },
+        {
+          "way": 923234664,
+          "kind": "parking",
+          "destination": 680095331,
+          "endpoints": [
+            -2422.785,
+            4915.934,
+            -2420.007,
+            4913.469
+          ],
+          "meters": 0.003726,
+          "peak": 0.067947
+        },
+        {
+          "way": 484310887,
+          "kind": "soccer",
+          "destination": 1076297182,
+          "endpoints": [
+            -804.715,
+            2107.477,
+            -811.513,
+            2097.601
+          ],
+          "meters": 0.001193,
+          "peak": 0.069473
+        }
+      ]
+    },
+    "dl3": {
+      "counts": {
+        "walkClearance": 2,
+        "corridorFaces": 854,
+        "grounds": 3,
+        "parking": 3,
+        "sports": 0,
+        "groundFaces": 807,
+        "bays": 138,
+        "parallel": 0,
+        "parked": 24,
+        "streetPaths": 2,
+        "streetPathFaces": 47
+      },
+      "maximum": {
+        "parking": 0.135222,
+        "curbMeters": 0.000776,
+        "walk": 0.055929
+      },
+      "links": [
+        {
+          "way": 720711869,
+          "kind": "street",
+          "endpoints": [
+            30720.464,
+            -16702.747,
+            30708.042,
+            -16693.898
+          ],
+          "meters": 0.000628,
+          "peak": 0.04992
+        },
+        {
+          "way": 720711871,
+          "kind": "street",
+          "endpoints": [
+            30713.04,
+            -16771.006,
+            30694.06,
+            -16765.173
+          ],
+          "meters": 0.000776,
+          "peak": 0.055929
+        }
+      ]
+    },
+    "dl3b": {
+      "counts": {
+        "walkClearance": 1,
+        "corridorFaces": 91,
+        "grounds": 1,
+        "parking": 1,
+        "sports": 0,
+        "groundFaces": 82,
+        "bays": 56,
+        "parallel": 0,
+        "parked": 12,
+        "access": 1,
+        "accessFaces": 9
+      },
+      "maximum": {
+        "parking": 0.044491,
+        "walk": 0.034919,
+        "curbMeters": 0.000561
+      },
+      "links": [
+        {
+          "way": 1280901269,
+          "kind": "parking",
+          "destination": 1280901270,
+          "endpoints": [
+            -1607.672,
+            3560.327,
+            -1607.247,
+            3567.197
+          ],
+          "meters": 0.000561,
+          "peak": 0.034919
+        }
+      ]
+    },
+    "qd11": {
+      "counts": {
+        "walkClearance": 1,
+        "corridorFaces": 90,
+        "grounds": 2,
+        "parking": 0,
+        "sports": 2,
+        "groundFaces": 79,
+        "access": 1,
+        "accessFaces": 11
+      },
+      "maximum": {
+        "basketball": 0.023513,
+        "walk": 0.14939,
+        "curbMeters": 0.014287
+      },
+      "links": [
+        {
+          "way": 557397774,
+          "kind": "basketball",
+          "destination": 557397778,
+          "endpoints": [
+            4960.546,
+            -9525.286,
+            4960.661,
+            -9526.483
+          ],
+          "meters": 0.014287,
+          "peak": 0.14939
+        }
+      ]
+    }
+  }
+}

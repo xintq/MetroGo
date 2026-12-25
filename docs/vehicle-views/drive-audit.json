@@ -1,0 +1,1394 @@
+{
+  "entry": "http://127.0.0.1:5188/",
+  "checkedUTC": "2026-12-19T05:03:44.568Z",
+  "build": {
+    "entry": "dist/assets/index-Di2l8uEv.js",
+    "sha256": "7f5f828fa3094084cc0ccc9a479b8c394f8e6ff25b6f677e7ba8e56896a7799e",
+    "resources": 8470,
+    "bytes": 5927541864,
+    "files": 16,
+    "audioRanges": 82,
+    "videoRanges": 15
+  },
+  "tests": {
+    "passed": 79,
+    "failed": 0,
+    "assertions": 67822,
+    "files": 14
+  },
+  "environment": {
+    "platform": "macOS",
+    "runtime": "Bun 1.4.5",
+    "renderer": "Chrome / WebGL 2",
+    "touch": "桌面 Chrome 模拟窄屏与触摸"
+  },
+  "notes": [
+    "到站不计始发站。四个方向同时进行自动驾驶逻辑验证，行车性能单独打开每个场景测量。自动停车会修正对位误差。",
+    "机动车按同一组模型重复取样。每帧对照两个方向，以车型、RGB 颜色和 5 米内最近的未配对位置匹配。115 米范围内，电车街跟踪完全显现的汽车，支路跟踪至少显现九成的汽车。所有相邻主画面帧均参与。",
+    "站台位置取人物根节点，鞋底使用混合动画后的顶点。只检查已进入站台的动作。位置、高差和移动量单位为米。",
+    "occlusion 在 202 路往兴工街 6354 至 6391 米附近投影钢轨，单独去除本车来区分正常遮挡和路面覆盖。",
+    "coldComparison 的 before 使用本轮最初的客户端，after 是当前发布客户端。场景顺序一致，客流与天气种子固定，首屏显示后再采样四秒。首屏用第一项脚本请求至实际绘制的耗时。",
+    "meetingComparison 对照开启倒影预编译前后两版。每个机位使用独立 Chrome 页面，主画面首次绘制后采样 9.25 秒，模拟触屏用 390×844、像素密度 1，桌面用 1366×856。预览与发布的客户端逐字节相同。",
+    "controls、exterior、platform、change、motion 及会车反射的 after 数据均来自本机正式网页。示例图片在倒影预编译调整前拍摄，画面内容和布局保持一致。"
+  ],
+  "images": [
+    {
+      "file": "xinghai.jpg",
+      "sha256": "76bcb555cc8530784b42071c02d6d66a046b857d0616f2c5ba889fab2825ccfd",
+      "size": 140101
+    },
+    {
+      "file": "shengli.jpg",
+      "sha256": "8fe122f34130017a5e1bd36b6bfd6e7ddbe8ea6e5dedd7d352d986f5c9018b83",
+      "size": 138256
+    }
+  ],
+  "earlier": {
+    "bundle": "index-Cn2I9Kyk.js",
+    "sha256": "9f8aaa5637e6b47dae95040797e32ec29f649edff8bf5973fec08eab2671a88f"
+  },
+  "audit": {
+    "traffic": {
+      "routes": 26,
+      "frames": 144636,
+      "vehicles": 10960794,
+      "overlaps": 0,
+      "trams": [
+        {
+          "line": "dl201",
+          "frames": 2592,
+          "vehicles": 190516,
+          "overlaps": 0,
+          "near": 51196,
+          "nearOverlaps": 0
+        },
+        {
+          "line": "dl202",
+          "frames": 3552,
+          "vehicles": 369645,
+          "overlaps": 0,
+          "near": 107245,
+          "nearOverlaps": 0
+        }
+      ],
+      "tramVehicles": 560161
+    },
+    "street": {
+      "frames": 46276,
+      "matches": 2586205,
+      "crossings": 148,
+      "stepMeters": 1,
+      "stepSeconds": 0.1,
+      "sideMatches": 926534,
+      "walks": 1065,
+      "samples": 298257,
+      "openings": 337
+    },
+    "rails": {
+      "joints": 2024,
+      "sections": 51364,
+      "maxGaugeErrorMeters": 0.0005762790818006902,
+      "maxStationShiftMeters": 0.0012451411784331244
+    },
+    "wheels": {
+      "samples": 4073856,
+      "clearanceSamples": 3245616,
+      "minGapMeters": -0.0015175157028899378,
+      "maxGapMeters": 0.003461606174669285,
+      "platformMinMeters": 0.6569994423092007
+    },
+    "optionalData": [
+      {
+        "id": "dl201",
+        "omitted": "tram-shade",
+        "cars": 29,
+        "streets": 24,
+        "shadeMaps": 6,
+        "meters": 17.887153338037024,
+        "alert": "建筑阴影校验失败",
+        "errors": []
+      },
+      {
+        "id": "dl202",
+        "omitted": "tram-verges",
+        "cars": 29,
+        "streets": 30,
+        "shadeMaps": 9,
+        "meters": 17.48027273259504,
+        "alert": "沿街花池未载入",
+        "errors": []
+      }
+    ],
+    "shade": [
+      "dl201 38 块街区，两档画质 12452305 字节，压缩后 2229479 字节",
+      "dl202 48 块街区，两档画质 15729225 字节，压缩后 2088032 字节"
+    ],
+    "plantings": [
+      {
+        "id": "dl201",
+        "tiles": 14,
+        "trees": 37,
+        "shrubs": 169,
+        "beds": 236,
+        "minimumClearance": 0.7237649702061293
+      },
+      {
+        "id": "dl202",
+        "tiles": 17,
+        "trees": 125,
+        "shrubs": 671,
+        "beds": 154,
+        "minimumClearance": 0.7241485842605786
+      }
+    ],
+    "feet": {
+      "models": 26,
+      "checked": 29120,
+      "minGap": 0.0013210813717891012,
+      "maxGap": 0.0015000017092233753,
+      "standingDifference": 0.0001985892928855204
+    },
+    "queues": [
+      {
+        "id": "dl201",
+        "positions": 577912,
+        "stops": 256,
+        "rosters": 8,
+        "closest": 0.6206819999970321,
+        "shelter": 0.7969999999987998,
+        "sign": 0.731006254813185
+      },
+      {
+        "id": "dl202",
+        "positions": 728374,
+        "stops": 288,
+        "rosters": 8,
+        "closest": 0.6206819999933941,
+        "shelter": 0.913999999998345,
+        "sign": 0.7310713827348078
+      }
+    ]
+  },
+  "routes": [
+    {
+      "line": "dl201",
+      "reverse": false,
+      "speedMultiplier": 8,
+      "view": "outside",
+      "season": "summer",
+      "weather": [
+        "clear",
+        "mist",
+        "rain",
+        "overcast",
+        "clouds"
+      ],
+      "arrivals": 16,
+      "tunnelTransitions": 0,
+      "timeSeconds": 162,
+      "stops": [
+        {
+          "name": "振工街",
+          "errorM": 0
+        },
+        {
+          "name": "五一广场",
+          "errorM": 0
+        },
+        {
+          "name": "大同街",
+          "errorM": 0
+        },
+        {
+          "name": "北京街",
+          "errorM": 0
+        },
+        {
+          "name": "市场街",
+          "errorM": 0
+        },
+        {
+          "name": "东关街",
+          "errorM": 0
+        },
+        {
+          "name": "大连火车站",
+          "errorM": 0
+        },
+        {
+          "name": "胜利桥",
+          "errorM": 0
+        },
+        {
+          "name": "民生街",
+          "errorM": 0
+        },
+        {
+          "name": "民主广场",
+          "errorM": 0
+        },
+        {
+          "name": "世纪街",
+          "errorM": 0
+        },
+        {
+          "name": "三八广场",
+          "errorM": 0
+        },
+        {
+          "name": "二七广场",
+          "errorM": 0
+        },
+        {
+          "name": "寺儿沟",
+          "errorM": 0
+        },
+        {
+          "name": "春海街",
+          "errorM": 0
+        },
+        {
+          "name": "华乐广场",
+          "errorM": 0
+        }
+      ]
+    },
+    {
+      "line": "dl201",
+      "reverse": true,
+      "speedMultiplier": 8,
+      "view": "cab",
+      "season": "summer",
+      "weather": [
+        "rain"
+      ],
+      "wipers": {
+        "precipitation": "rain",
+        "outdoors": 304,
+        "sheltered": 0
+      },
+      "arrivals": 16,
+      "tunnelTransitions": 0,
+      "timeSeconds": 179,
+      "stops": [
+        {
+          "name": "春海街",
+          "errorM": 0
+        },
+        {
+          "name": "寺儿沟",
+          "errorM": 0
+        },
+        {
+          "name": "二七广场",
+          "errorM": 0
+        },
+        {
+          "name": "三八广场",
+          "errorM": 0
+        },
+        {
+          "name": "世纪街",
+          "errorM": 0
+        },
+        {
+          "name": "民主广场",
+          "errorM": 0
+        },
+        {
+          "name": "民生街",
+          "errorM": 0
+        },
+        {
+          "name": "胜利桥",
+          "errorM": 0
+        },
+        {
+          "name": "大连火车站",
+          "errorM": 0
+        },
+        {
+          "name": "东关街",
+          "errorM": 0
+        },
+        {
+          "name": "市场街",
+          "errorM": 0
+        },
+        {
+          "name": "北京街",
+          "errorM": 0
+        },
+        {
+          "name": "大同街",
+          "errorM": 0
+        },
+        {
+          "name": "五一广场",
+          "errorM": 0
+        },
+        {
+          "name": "振工街",
+          "errorM": 0
+        },
+        {
+          "name": "兴工街",
+          "errorM": 0
+        }
+      ]
+    },
+    {
+      "line": "dl202",
+      "reverse": false,
+      "speedMultiplier": 8,
+      "view": "outside",
+      "season": "summer",
+      "weather": [
+        "clear",
+        "overcast",
+        "rain",
+        "clouds",
+        "mist"
+      ],
+      "arrivals": 18,
+      "tunnelTransitions": 0,
+      "timeSeconds": 184,
+      "stops": [
+        {
+          "name": "锦辉商城",
+          "errorM": 0
+        },
+        {
+          "name": "解放广场",
+          "errorM": 0
+        },
+        {
+          "name": "功成街",
+          "errorM": 0
+        },
+        {
+          "name": "和平广场",
+          "errorM": 0
+        },
+        {
+          "name": "会展中心",
+          "errorM": 0
+        },
+        {
+          "name": "星海广场",
+          "errorM": 0
+        },
+        {
+          "name": "化物所",
+          "errorM": 0
+        },
+        {
+          "name": "大医二院",
+          "errorM": 0
+        },
+        {
+          "name": "星海公园",
+          "errorM": 0
+        },
+        {
+          "name": "黑石礁",
+          "errorM": 0
+        },
+        {
+          "name": "学苑广场地铁站",
+          "errorM": 0
+        },
+        {
+          "name": "海事大学",
+          "errorM": 0
+        },
+        {
+          "name": "万达广场",
+          "errorM": 0
+        },
+        {
+          "name": "七贤岭地铁站",
+          "errorM": 0
+        },
+        {
+          "name": "中国华录",
+          "errorM": 0
+        },
+        {
+          "name": "七贤岭",
+          "errorM": 0
+        },
+        {
+          "name": "河口",
+          "errorM": 0
+        },
+        {
+          "name": "小平岛前",
+          "errorM": 0
+        }
+      ]
+    },
+    {
+      "line": "dl202",
+      "reverse": true,
+      "speedMultiplier": 8,
+      "view": "cab",
+      "season": "winter",
+      "weather": [
+        "snow"
+      ],
+      "wipers": {
+        "precipitation": "snow",
+        "outdoors": 346,
+        "sheltered": 0
+      },
+      "arrivals": 18,
+      "tunnelTransitions": 0,
+      "timeSeconds": 184,
+      "stops": [
+        {
+          "name": "河口",
+          "errorM": 0
+        },
+        {
+          "name": "七贤岭",
+          "errorM": 0
+        },
+        {
+          "name": "中国华录",
+          "errorM": 0
+        },
+        {
+          "name": "七贤岭地铁站",
+          "errorM": 0
+        },
+        {
+          "name": "万达广场",
+          "errorM": 0
+        },
+        {
+          "name": "海事大学",
+          "errorM": 0
+        },
+        {
+          "name": "学苑广场地铁站",
+          "errorM": 0
+        },
+        {
+          "name": "黑石礁",
+          "errorM": 0
+        },
+        {
+          "name": "星海公园",
+          "errorM": 0
+        },
+        {
+          "name": "大医二院",
+          "errorM": 0
+        },
+        {
+          "name": "化物所",
+          "errorM": 0
+        },
+        {
+          "name": "星海广场",
+          "errorM": 0
+        },
+        {
+          "name": "会展中心",
+          "errorM": 0
+        },
+        {
+          "name": "和平广场",
+          "errorM": 0
+        },
+        {
+          "name": "功成街",
+          "errorM": 0
+        },
+        {
+          "name": "解放广场",
+          "errorM": 0
+        },
+        {
+          "name": "锦辉商城",
+          "errorM": 0
+        },
+        {
+          "name": "兴工街",
+          "errorM": 0
+        }
+      ]
+    }
+  ],
+  "exterior": {
+    "runs": [
+      {
+        "label": "tram202",
+        "position": 1493.2315538352268,
+        "stopped": false,
+        "frames": 1021,
+        "checked": 20259,
+        "lost": 0,
+        "appeared": 0,
+        "largestMove": 0.41311630720908876,
+        "sideChecked": 9559,
+        "sideLargestMove": 0.6200545155585286,
+        "skipped": 0,
+        "longFrames": 0,
+        "fps": 60,
+        "p95": 21,
+        "longest": 53
+      },
+      {
+        "label": "tram201",
+        "position": 5392,
+        "stopped": true,
+        "frames": 1518,
+        "checked": 33101,
+        "lost": 0,
+        "appeared": 0,
+        "largestMove": 0.4132837505206622,
+        "sideChecked": 4116,
+        "sideLargestMove": 0.31466095177562053,
+        "skipped": 0,
+        "longFrames": 0,
+        "fps": 60,
+        "p95": 22,
+        "longest": 59
+      },
+      {
+        "label": "sy9",
+        "position": 651.8399657407052,
+        "stopped": false,
+        "frames": 396,
+        "checked": 0,
+        "lost": 0,
+        "appeared": 0,
+        "largestMove": 0,
+        "sideChecked": 0,
+        "sideLargestMove": 0,
+        "skipped": 0,
+        "longFrames": 0,
+        "fps": 60,
+        "p95": 18,
+        "longest": 32
+      },
+      {
+        "label": "xinghai",
+        "position": 3564.650275088555,
+        "stopped": false,
+        "frames": 631,
+        "checked": 12598,
+        "lost": 0,
+        "appeared": 0,
+        "largestMove": 0.41333735257375775,
+        "sideChecked": 17971,
+        "sideLargestMove": 0.6681830558661208,
+        "skipped": 0,
+        "longFrames": 0,
+        "fps": 60,
+        "p95": 18,
+        "longest": 51
+      },
+      {
+        "label": "shengli",
+        "position": 4306,
+        "stopped": true,
+        "frames": 1449,
+        "checked": 32074,
+        "lost": 0,
+        "appeared": 0,
+        "largestMove": 0.41315663779429235,
+        "sideChecked": 7292,
+        "sideLargestMove": 0.40646105725102727,
+        "skipped": 0,
+        "longFrames": 0,
+        "fps": 60,
+        "p95": 19,
+        "longest": 61
+      }
+    ],
+    "tramFramePairs": 4619,
+    "roadMatches": 98032,
+    "sideMatches": 38938,
+    "skipped": 0,
+    "lost": 0,
+    "appeared": 0
+  },
+  "platform": [
+    {
+      "label": "dl201 民主广场",
+      "expected": 3,
+      "waiting": 3,
+      "samples": 147,
+      "drift": 2.087056053506027e-12,
+      "street": 9,
+      "traffic": 26,
+      "closest": 0.6206819999988502,
+      "pair": [
+        "蒋师傅 3.19 4.81",
+        "刘海峰 3.19 4.19"
+      ],
+      "sign": 0.733093156589756,
+      "shelter": 0.7969999999997466,
+      "opened": true,
+      "boarded": true,
+      "closed": true,
+      "position": 5428.252145232075,
+      "contacts": 3539,
+      "boardingFeet": 560,
+      "minFoot": 0.0011104375919075427,
+      "maxFoot": 0.0015954562453448506
+    },
+    {
+      "label": "dl201 胜利桥",
+      "expected": 4,
+      "waiting": 4,
+      "samples": 216,
+      "drift": 2.3439309520719407e-12,
+      "street": 9,
+      "traffic": 26,
+      "closest": 0.620681999998598,
+      "pair": [
+        "吴航 3.19 7.31",
+        "唐婧 3.19 6.69"
+      ],
+      "sign": 0.7311489208804524,
+      "shelter": 0.7969999999996684,
+      "opened": true,
+      "boarded": true,
+      "closed": true,
+      "position": 4343.148791775917,
+      "contacts": 3848,
+      "boardingFeet": 600,
+      "minFoot": 0.0006216344153211484,
+      "maxFoot": 0.0015150001210015862
+    },
+    {
+      "label": "dl202 中国华录",
+      "expected": 3,
+      "waiting": 3,
+      "samples": 156,
+      "drift": 3.638322808176964e-12,
+      "street": 5,
+      "traffic": 25,
+      "closest": 0.6206819999983453,
+      "pair": [
+        "周老师 3.19 -1.48",
+        "邓奶奶 3.19 -2.10"
+      ],
+      "sign": 0.7310006462968239,
+      "shelter": 0.913999999999465,
+      "opened": true,
+      "boarded": true,
+      "closed": true,
+      "position": 10752.323030679267,
+      "contacts": 4511,
+      "boardingFeet": 474,
+      "minFoot": 0.0012795109252171644,
+      "maxFoot": 0.0016596469889603727
+    },
+    {
+      "label": "dl202 星海公园",
+      "expected": 4,
+      "waiting": 4,
+      "samples": 328,
+      "drift": 1.2866824068945816e-12,
+      "street": 6,
+      "traffic": 25,
+      "closest": 0.620681999998367,
+      "pair": [
+        "何伯伯 3.19 -4.60",
+        "孙静 3.19 -5.22"
+      ],
+      "sign": 0.7334185564900745,
+      "shelter": 0.9139999999996862,
+      "opened": true,
+      "boarded": true,
+      "closed": true,
+      "position": 7019.0900443711325,
+      "contacts": 5360,
+      "boardingFeet": 748,
+      "minFoot": 0.0007891991236769202,
+      "maxFoot": 0.002002148694945416
+    }
+  ],
+  "footSamples": 17258,
+  "boardingSamples": 2382,
+  "change": [
+    {
+      "label": "",
+      "quality": "auto",
+      "delay": 450,
+      "selected": {
+        "id": "DL20201",
+        "begin": 4182.399999976158,
+        "delay": 2475,
+        "cars": 28,
+        "streets": 8,
+        "paint": 4
+      },
+      "takeover": {
+        "id": "DL20101",
+        "begin": 6927.0999999940395,
+        "delay": 2078,
+        "cars": 29,
+        "streets": 8,
+        "paint": 2
+      },
+      "metersDuringSetup": 0,
+      "views": 6
+    },
+    {
+      "label": "",
+      "quality": "low",
+      "delay": 450,
+      "selected": {
+        "id": "DL20201",
+        "begin": 4170.699999988079,
+        "delay": 2084,
+        "cars": 28,
+        "streets": 4,
+        "paint": 4
+      },
+      "takeover": {
+        "id": "DL20101",
+        "begin": 6333.9000000059605,
+        "delay": 1518,
+        "cars": 29,
+        "streets": 6,
+        "paint": 2
+      },
+      "metersDuringSetup": 0,
+      "views": 6
+    }
+  ],
+  "motion": {
+    "scenes": 9,
+    "repeatedViews": 36,
+    "frames": 1152,
+    "empty": 0,
+    "black": 0,
+    "drops": 0,
+    "peak": 10
+  },
+  "controls": {
+    "trains": 39,
+    "viewports": 16,
+    "buttons": 1006,
+    "startup": [
+      "首帧前收到 4 次服务端状态，列车停留在 1780 米",
+      "恢复行驶并按站序停靠蔡大岭，雨刮模式保留，浏览器无报错"
+    ],
+    "keys": [
+      "dl1 主键盘、小键盘 1–6，实拍 7，线路图输入保护及 C 轮换均通过",
+      "dl12 主键盘、小键盘 1–6，实拍 7，线路图输入保护及 C 轮换均通过"
+    ]
+  },
+  "manual": [
+    {
+      "name": "xinghai",
+      "touch": true,
+      "sequence": [
+        {
+          "key": "auto",
+          "automatic": false,
+          "power": 0,
+          "meters": 3436.76
+        },
+        {
+          "key": "brake",
+          "automatic": false,
+          "power": -3,
+          "meters": 3437.49
+        },
+        {
+          "key": "coast",
+          "automatic": false,
+          "power": 0,
+          "meters": 3438.4
+        },
+        {
+          "key": "accelerate",
+          "automatic": false,
+          "power": 3,
+          "meters": 3439.16
+        },
+        {
+          "key": "doors",
+          "automatic": false,
+          "power": 3,
+          "meters": 3439.76
+        },
+        {
+          "key": "emergency",
+          "automatic": false,
+          "power": -4,
+          "meters": 3440.44
+        },
+        {
+          "key": "auto",
+          "automatic": true,
+          "power": 4,
+          "meters": 3441.57
+        }
+      ],
+      "restored": "QD0301",
+      "issues": []
+    },
+    {
+      "name": "shengli",
+      "touch": false,
+      "sequence": [
+        {
+          "key": "a",
+          "automatic": false,
+          "power": 0,
+          "meters": 4168.55
+        },
+        {
+          "key": "s",
+          "automatic": false,
+          "power": -3,
+          "meters": 4168.82
+        },
+        {
+          "key": "x",
+          "automatic": false,
+          "power": 0,
+          "meters": 4169.04
+        },
+        {
+          "key": "w",
+          "automatic": false,
+          "power": 3,
+          "meters": 4169.28
+        },
+        {
+          "key": "d",
+          "automatic": false,
+          "power": 3,
+          "meters": 4169.61
+        },
+        {
+          "key": "Space",
+          "automatic": false,
+          "power": -4,
+          "meters": 4170.08
+        },
+        {
+          "key": "a",
+          "automatic": true,
+          "power": 4,
+          "meters": 4170.72
+        }
+      ],
+      "restored": "QD0301",
+      "issues": []
+    }
+  ],
+  "sound": {
+    "label": "音轨解码和分段电平",
+    "files": 82,
+    "groups": {
+      "next": {
+        "count": 866,
+        "lowestPeakDb": -9.2,
+        "lowestRmsDb": -19.5
+      },
+      "arrival": {
+        "count": 866,
+        "lowestPeakDb": -9.1,
+        "lowestRmsDb": -19.3
+      },
+      "long": {
+        "count": 34,
+        "lowestPeakDb": -7.8,
+        "lowestRmsDb": -18.9
+      },
+      "open": {
+        "count": 39,
+        "lowestPeakDb": -8.5,
+        "lowestRmsDb": -20.2
+      },
+      "close": {
+        "count": 39,
+        "lowestPeakDb": -7.9,
+        "lowestRmsDb": -22
+      },
+      "drive": {
+        "count": 100,
+        "lowestPeakDb": -20.3,
+        "lowestRmsDb": -31.5
+      },
+      "welcome": {
+        "count": 78,
+        "lowestPeakDb": -10.1,
+        "lowestRmsDb": -19.5
+      },
+      "effects": {
+        "count": 14,
+        "lowestPeakDb": -15.7,
+        "lowestRmsDb": -26.1
+      }
+    },
+    "faults": []
+  },
+  "occlusion": [
+    {
+      "view": "outside low",
+      "headProjections": 1271,
+      "normal": 257,
+      "withoutTram": 1271,
+      "withRoads": 1271,
+      "control": 1271
+    },
+    {
+      "view": "front high",
+      "headProjections": 1378,
+      "normal": 1378,
+      "withoutTram": 1378,
+      "withRoads": 1378,
+      "control": 1378
+    },
+    {
+      "view": "outside high",
+      "headProjections": 1271,
+      "normal": 256,
+      "withoutTram": 1271,
+      "withRoads": 1271,
+      "control": 1271
+    }
+  ],
+  "comparisons": [
+    {
+      "line": "dl201",
+      "quality": "high",
+      "beforePrograms": 37,
+      "afterPrograms": 0,
+      "firstSample": -1511111308,
+      "secondSample": -755211491,
+      "reflectionTextureWidth": 432
+    },
+    {
+      "line": "dl202",
+      "quality": "low",
+      "beforePrograms": 35,
+      "afterPrograms": 0,
+      "firstSample": 1912850378,
+      "secondSample": -701285978,
+      "reflectionTextureWidth": 240
+    }
+  ],
+  "meetingComparison": [
+    {
+      "scene": "shengli:auto:touch:front",
+      "before": {
+        "firstResourceToDrawMs": 863,
+        "frames": 556,
+        "medianMs": 16.7,
+        "p95Ms": 20,
+        "p99Ms": 23.8,
+        "maxMs": 198.6,
+        "exceed50Ms": [
+          57.6,
+          198.6
+        ]
+      },
+      "after": {
+        "firstResourceToDrawMs": 832,
+        "frames": 569,
+        "medianMs": 16.7,
+        "p95Ms": 19.7,
+        "p99Ms": 23,
+        "maxMs": 54.1,
+        "exceed50Ms": [
+          52.9,
+          54.1
+        ]
+      }
+    },
+    {
+      "scene": "tram202:low:wide:front",
+      "before": {
+        "firstResourceToDrawMs": 775,
+        "frames": 561,
+        "medianMs": 16.7,
+        "p95Ms": 18.2,
+        "p99Ms": 23.8,
+        "maxMs": 167.7,
+        "exceed50Ms": [
+          167.7
+        ]
+      },
+      "after": {
+        "firstResourceToDrawMs": 752,
+        "frames": 576,
+        "medianMs": 16.7,
+        "p95Ms": 18.1,
+        "p99Ms": 25.7,
+        "maxMs": 49.1,
+        "exceed50Ms": []
+      }
+    }
+  ],
+  "coldComparison": [
+    {
+      "scene": "tram202:auto:wide",
+      "before": {
+        "firstResourceToDrawMs": 430,
+        "frames": 234,
+        "medianMs": 16.9,
+        "p95Ms": 28.2,
+        "p99Ms": 129.3,
+        "maxMs": 259.6,
+        "exceed50Ms": [
+          53.2,
+          56.7,
+          59.4,
+          74.4,
+          82.5,
+          129.3,
+          173.7,
+          259.6
+        ]
+      },
+      "after": {
+        "firstResourceToDrawMs": 1088,
+        "frames": 244,
+        "medianMs": 16.6,
+        "p95Ms": 21.1,
+        "p99Ms": 49.3,
+        "maxMs": 54.5,
+        "exceed50Ms": [
+          54.5
+        ]
+      }
+    },
+    {
+      "scene": "tram201:auto:touch",
+      "before": {
+        "firstResourceToDrawMs": 751,
+        "frames": 236,
+        "medianMs": 17.6,
+        "p95Ms": 30.5,
+        "p99Ms": 64.7,
+        "maxMs": 181,
+        "exceed50Ms": [
+          53.5,
+          64.7,
+          72.1,
+          181
+        ]
+      },
+      "after": {
+        "firstResourceToDrawMs": 971,
+        "frames": 243,
+        "medianMs": 16.8,
+        "p95Ms": 22.5,
+        "p99Ms": 46.4,
+        "maxMs": 58.9,
+        "exceed50Ms": [
+          54,
+          58.9
+        ]
+      }
+    },
+    {
+      "scene": "tram202:low:wide:front",
+      "before": {
+        "firstResourceToDrawMs": 504,
+        "frames": 243,
+        "medianMs": 16.6,
+        "p95Ms": 18.1,
+        "p99Ms": 58.9,
+        "maxMs": 119.2,
+        "exceed50Ms": [
+          51.9,
+          58.9,
+          75.5,
+          119.2
+        ]
+      },
+      "after": {
+        "firstResourceToDrawMs": 771,
+        "frames": 262,
+        "medianMs": 16.7,
+        "p95Ms": 17.4,
+        "p99Ms": 28.4,
+        "maxMs": 38.1,
+        "exceed50Ms": []
+      }
+    },
+    {
+      "scene": "tram201:high:wide:outside:night:rain",
+      "before": {
+        "firstResourceToDrawMs": 636,
+        "frames": 232,
+        "medianMs": 17.1,
+        "p95Ms": 29,
+        "p99Ms": 75.6,
+        "maxMs": 163.9,
+        "exceed50Ms": [
+          75.3,
+          75.6,
+          114.3,
+          163.9
+        ]
+      },
+      "after": {
+        "firstResourceToDrawMs": 979,
+        "frames": 249,
+        "medianMs": 17.4,
+        "p95Ms": 21.8,
+        "p99Ms": 37.6,
+        "maxMs": 46.3,
+        "exceed50Ms": []
+      }
+    },
+    {
+      "scene": "tram202:high:wide:cab:dusk:rain",
+      "before": {
+        "firstResourceToDrawMs": 411,
+        "frames": 230,
+        "medianMs": 16.6,
+        "p95Ms": 30.1,
+        "p99Ms": 67.5,
+        "maxMs": 166.3,
+        "exceed50Ms": [
+          51.6,
+          64.9,
+          67.5,
+          94.8,
+          166.3
+        ]
+      },
+      "after": {
+        "firstResourceToDrawMs": 822,
+        "frames": 251,
+        "medianMs": 16.7,
+        "p95Ms": 17.5,
+        "p99Ms": 35.6,
+        "maxMs": 57,
+        "exceed50Ms": [
+          57
+        ]
+      }
+    },
+    {
+      "scene": "tram201:low:touch:front:day:snow",
+      "before": {
+        "firstResourceToDrawMs": 580,
+        "frames": 244,
+        "medianMs": 16.7,
+        "p95Ms": 18.5,
+        "p99Ms": 36.6,
+        "maxMs": 113.7,
+        "exceed50Ms": [
+          113.7
+        ]
+      },
+      "after": {
+        "firstResourceToDrawMs": 709,
+        "frames": 257,
+        "medianMs": 16.6,
+        "p95Ms": 18.8,
+        "p99Ms": 25.4,
+        "maxMs": 30.5,
+        "exceed50Ms": []
+      }
+    }
+  ],
+  "repeatTiming": [
+    {
+      "label": "tram202",
+      "quality": "auto",
+      "camera": "outside",
+      "day": "sun",
+      "weather": "clear",
+      "viewport": {
+        "width": 1366,
+        "height": 856
+      },
+      "scale": 1,
+      "meeting": false,
+      "ready": 2139,
+      "loaded": 1064,
+      "measured": 4094,
+      "frames": 241,
+      "p50": 16.8,
+      "p95": 20.6,
+      "p99": 38.4,
+      "peak": 61.3,
+      "over50": 2,
+      "reflections": 122,
+      "firstReflection": 0
+    },
+    {
+      "label": "tram201",
+      "quality": "auto",
+      "camera": "outside",
+      "day": "sun",
+      "weather": "clear",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "scale": 3,
+      "meeting": false,
+      "ready": 2071,
+      "loaded": 997,
+      "measured": 4121,
+      "frames": 241,
+      "p50": 17.1,
+      "p95": 22.4,
+      "p99": 33.9,
+      "peak": 74.2,
+      "over50": 2,
+      "reflections": 122,
+      "firstReflection": 0
+    },
+    {
+      "label": "tram202",
+      "quality": "low",
+      "camera": "front",
+      "day": "sun",
+      "weather": "clear",
+      "viewport": {
+        "width": 1366,
+        "height": 856
+      },
+      "scale": 1,
+      "meeting": false,
+      "ready": 1863,
+      "loaded": 770,
+      "measured": 4214,
+      "frames": 254,
+      "p50": 16.7,
+      "p95": 17.4,
+      "p99": 30.6,
+      "peak": 37.2,
+      "over50": 0,
+      "reflections": 0
+    },
+    {
+      "label": "tram201",
+      "quality": "high",
+      "camera": "outside",
+      "day": "night",
+      "weather": "rain",
+      "viewport": {
+        "width": 1366,
+        "height": 856
+      },
+      "scale": 1,
+      "meeting": false,
+      "ready": 2047,
+      "loaded": 972,
+      "measured": 4104,
+      "frames": 245,
+      "p50": 15.7,
+      "p95": 21.9,
+      "p99": 36.9,
+      "peak": 61.6,
+      "over50": 1,
+      "reflections": 123,
+      "firstReflection": 0
+    },
+    {
+      "label": "tram202",
+      "quality": "high",
+      "camera": "cab",
+      "day": "dusk",
+      "weather": "rain",
+      "viewport": {
+        "width": 1366,
+        "height": 856
+      },
+      "scale": 1,
+      "meeting": false,
+      "ready": 1903,
+      "loaded": 856,
+      "measured": 4273,
+      "frames": 256,
+      "p50": 16.7,
+      "p95": 18.6,
+      "p99": 35.4,
+      "peak": 49.8,
+      "over50": 0,
+      "reflections": 0
+    },
+    {
+      "label": "tram201",
+      "quality": "low",
+      "camera": "front",
+      "day": "sun",
+      "weather": "snow",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "scale": 3,
+      "meeting": false,
+      "ready": 1797,
+      "loaded": 709,
+      "measured": 4330,
+      "frames": 260,
+      "p50": 16.7,
+      "p95": 18.6,
+      "p99": 29.1,
+      "peak": 30.4,
+      "over50": 0,
+      "reflections": 0
+    },
+    {
+      "label": "shengli",
+      "quality": "auto",
+      "camera": "front",
+      "day": "sun",
+      "weather": "clear",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "scale": 1,
+      "meeting": true,
+      "ready": 1912,
+      "loaded": 831,
+      "measured": 9547,
+      "frames": 573,
+      "p50": 16.7,
+      "p95": 19.3,
+      "p99": 23.9,
+      "peak": 52.2,
+      "over50": 1,
+      "reflections": 84,
+      "firstReflection": 2413.6
+    },
+    {
+      "label": "tram202",
+      "quality": "low",
+      "camera": "front",
+      "day": "sun",
+      "weather": "clear",
+      "viewport": {
+        "width": 1366,
+        "height": 856
+      },
+      "scale": 1,
+      "meeting": true,
+      "ready": 1840,
+      "loaded": 746,
+      "measured": 9620,
+      "frames": 577,
+      "p50": 16.7,
+      "p95": 18.3,
+      "p99": 24.8,
+      "peak": 49.2,
+      "over50": 0,
+      "reflections": 49,
+      "firstReflection": 6758.8
+    }
+  ]
+}

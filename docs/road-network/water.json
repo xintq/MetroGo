@@ -1,0 +1,510 @@
+{
+  "cq1": {
+    "regions": 7,
+    "pieces": [
+      {
+        "region": 0,
+        "level": 169.73,
+        "faces": 389,
+        "vertices": 1563,
+        "area": 10060.266,
+        "minimum": 20.3365,
+        "closest": [
+          -13153.55,
+          -3511.9
+        ],
+        "low": 0
+      },
+      {
+        "region": 1,
+        "level": 169.23,
+        "faces": 33,
+        "vertices": 135,
+        "area": 292.02,
+        "minimum": 2.62628,
+        "closest": [
+          -12997.861,
+          -1895.283
+        ],
+        "low": 0
+      },
+      {
+        "region": 4,
+        "level": 277.02,
+        "faces": 76,
+        "vertices": 315,
+        "area": 963.854,
+        "minimum": 2.81301,
+        "closest": [
+          -34194.176,
+          -3996.379
+        ],
+        "low": 0
+      }
+    ],
+    "dock": null,
+    "failures": 0
+  },
+  "cq2": {
+    "regions": 4,
+    "pieces": [
+      {
+        "region": 0,
+        "level": 169.23,
+        "faces": 2468,
+        "vertices": 10060,
+        "area": 48490.612,
+        "minimum": 9.419,
+        "closest": [
+          -3427.953,
+          -149.391
+        ],
+        "low": 0
+      },
+      {
+        "region": 3,
+        "level": 173.23,
+        "faces": 648,
+        "vertices": 2597,
+        "area": 11764.534,
+        "minimum": 23.5,
+        "closest": [
+          -6955.375,
+          17539.656
+        ],
+        "low": 0
+      }
+    ],
+    "dock": null,
+    "failures": 0
+  },
+  "cq3": {
+    "regions": 5,
+    "pieces": [
+      {
+        "region": 0,
+        "level": 169.23,
+        "faces": 799,
+        "vertices": 3328,
+        "area": 13922.376,
+        "minimum": 16.333,
+        "closest": [
+          2969.246,
+          -19948.527
+        ],
+        "low": 0
+      },
+      {
+        "region": 1,
+        "level": 309.03,
+        "faces": 23,
+        "vertices": 96,
+        "area": 173.588,
+        "minimum": 1.06664,
+        "closest": [
+          4380.244,
+          -33674.77
+        ],
+        "low": 0
+      },
+      {
+        "region": 2,
+        "level": 169.23,
+        "faces": 1048,
+        "vertices": 4202,
+        "area": 15681.86,
+        "minimum": 5.37547,
+        "closest": [
+          4174.567,
+          -18997.831
+        ],
+        "low": 0
+      },
+      {
+        "region": 3,
+        "level": 172.73,
+        "faces": 89,
+        "vertices": 363,
+        "area": 793.57,
+        "minimum": 10.28579,
+        "closest": [
+          2369.153,
+          -802.053
+        ],
+        "low": 0
+      }
+    ],
+    "dock": null,
+    "failures": 0
+  },
+  "cq4": {
+    "regions": 8,
+    "pieces": [
+      {
+        "region": 1,
+        "level": 169.23,
+        "faces": 929,
+        "vertices": 3722,
+        "area": 13723.592,
+        "minimum": 21.04718,
+        "closest": [
+          -23683.996,
+          17786.107
+        ],
+        "low": 0
+      },
+      {
+        "region": 2,
+        "level": 169.23,
+        "faces": 26,
+        "vertices": 108,
+        "area": 271.623,
+        "minimum": 13.96475,
+        "closest": [
+          -9130.437,
+          18667.446
+        ],
+        "low": 0
+      }
+    ],
+    "dock": {
+      "plateFaces": 49,
+      "pairs": 469,
+      "area": 3334.932,
+      "minimum": 0.05371,
+      "maximum": 0.876172,
+      "buried": 0,
+      "detached": 0
+    },
+    "failures": 0
+  },
+  "cq5": {
+    "regions": 2,
+    "pieces": [
+      {
+        "region": 0,
+        "level": 169.23,
+        "faces": 64,
+        "vertices": 282,
+        "area": 862.322,
+        "minimum": 22.83126,
+        "closest": [
+          -7342.123,
+          22313.887
+        ],
+        "low": 0
+      },
+      {
+        "region": 1,
+        "level": 169.23,
+        "faces": 1029,
+        "vertices": 4282,
+        "area": 13283.676,
+        "minimum": 17.65901,
+        "closest": [
+          -7150.484,
+          22282.039
+        ],
+        "low": 0
+      }
+    ],
+    "dock": null,
+    "failures": 0
+  },
+  "cq6": {
+    "regions": 6,
+    "pieces": [
+      {
+        "region": 0,
+        "level": 169.23,
+        "faces": 665,
+        "vertices": 2670,
+        "area": 13011.454,
+        "minimum": 26.04,
+        "closest": [
+          -6358.906,
+          -8600.652
+        ],
+        "low": 0
+      },
+      {
+        "region": 2,
+        "level": 172.73,
+        "faces": 291,
+        "vertices": 1168,
+        "area": 10237.145,
+        "minimum": 80.26382,
+        "closest": [
+          -15744.843,
+          -23600.021
+        ],
+        "low": 0
+      },
+      {
+        "region": 5,
+        "level": 169.23,
+        "faces": 432,
+        "vertices": 1742,
+        "area": 7504.182,
+        "minimum": 5.03179,
+        "closest": [
+          -6156.886,
+          -9864.019
+        ],
+        "low": 0
+      }
+    ],
+    "dock": null,
+    "failures": 0
+  },
+  "cq9": {
+    "regions": 3,
+    "pieces": [
+      {
+        "region": 0,
+        "level": 169.23,
+        "faces": 64,
+        "vertices": 281,
+        "area": 863.75,
+        "minimum": 22.82964,
+        "closest": [
+          3985.076,
+          -1601.032
+        ],
+        "low": 0
+      },
+      {
+        "region": 1,
+        "level": 169.23,
+        "faces": 1852,
+        "vertices": 7600,
+        "area": 21611.629,
+        "minimum": 17.65901,
+        "closest": [
+          4176.625,
+          -1632.863
+        ],
+        "low": 0
+      },
+      {
+        "region": 2,
+        "level": 169.23,
+        "faces": 763,
+        "vertices": 3069,
+        "area": 16806.583,
+        "minimum": 51.77,
+        "closest": [
+          12990.211,
+          -7465.504
+        ],
+        "low": 0
+      }
+    ],
+    "dock": null,
+    "failures": 0
+  },
+  "cq10": {
+    "regions": 2,
+    "pieces": [
+      {
+        "region": 0,
+        "level": 169.23,
+        "faces": 497,
+        "vertices": 1998,
+        "area": 9019.453,
+        "minimum": 46.07,
+        "closest": [
+          -1660.047,
+          -6395.344
+        ],
+        "low": 0
+      },
+      {
+        "region": 1,
+        "level": 169.23,
+        "faces": 446,
+        "vertices": 1794,
+        "area": 15236.645,
+        "minimum": 57.76238,
+        "closest": [
+          385.942,
+          -5004.137
+        ],
+        "low": 0
+      }
+    ],
+    "dock": null,
+    "failures": 0
+  },
+  "cq15": {
+    "regions": 4,
+    "pieces": [
+      {
+        "region": 0,
+        "level": 171.23,
+        "faces": 288,
+        "vertices": 1156,
+        "area": 5195.867,
+        "minimum": 57.76659,
+        "closest": [
+          -34978.73,
+          3315.468
+        ],
+        "low": 0
+      },
+      {
+        "region": 2,
+        "level": 171.24,
+        "faces": 89,
+        "vertices": 360,
+        "area": 2279.789,
+        "minimum": 20.7774,
+        "closest": [
+          -281.12,
+          -81.608
+        ],
+        "low": 0
+      },
+      {
+        "region": 3,
+        "level": 170.81,
+        "faces": 140,
+        "vertices": 566,
+        "area": 2478.505,
+        "minimum": 11.8365,
+        "closest": [
+          -161.269,
+          1748.045
+        ],
+        "low": 0
+      }
+    ],
+    "dock": null,
+    "failures": 0
+  },
+  "cq18": {
+    "regions": 3,
+    "pieces": [
+      {
+        "region": 0,
+        "level": 171.73,
+        "faces": 683,
+        "vertices": 2736,
+        "area": 12437.917,
+        "minimum": 29.93,
+        "closest": [
+          7716.047,
+          -4265.023
+        ],
+        "low": 0
+      },
+      {
+        "region": 2,
+        "level": 170.23,
+        "faces": 704,
+        "vertices": 2831,
+        "area": 23478.69,
+        "minimum": 13.88,
+        "closest": [
+          9198.492,
+          -9215.652
+        ],
+        "low": 0
+      }
+    ],
+    "dock": null,
+    "failures": 0
+  },
+  "cqgb": {
+    "regions": 2,
+    "pieces": [
+      {
+        "region": 1,
+        "level": 186.66,
+        "faces": 288,
+        "vertices": 1183,
+        "area": 3507.788,
+        "minimum": 16.09407,
+        "closest": [
+          -1081.794,
+          9992.092
+        ],
+        "low": 0
+      }
+    ],
+    "dock": null,
+    "failures": 0
+  },
+  "cqloop": {
+    "regions": 4,
+    "pieces": [
+      {
+        "region": 0,
+        "level": 169.23,
+        "faces": 449,
+        "vertices": 1809,
+        "area": 16081.383,
+        "minimum": 66.19125,
+        "closest": [
+          688.566,
+          -4964.739
+        ],
+        "low": 0
+      },
+      {
+        "region": 1,
+        "level": 169.23,
+        "faces": 492,
+        "vertices": 1978,
+        "area": 11031.675,
+        "minimum": 1.43511,
+        "closest": [
+          8043.946,
+          2327.255
+        ],
+        "low": 0
+      },
+      {
+        "region": 3,
+        "level": 169.23,
+        "faces": 1126,
+        "vertices": 4537,
+        "area": 20020.103,
+        "minimum": 5.03618,
+        "closest": [
+          12083.925,
+          -5190.078
+        ],
+        "low": 0
+      }
+    ],
+    "dock": null,
+    "failures": 0
+  },
+  "cqjt": {
+    "regions": 1,
+    "pieces": [],
+    "dock": null,
+    "failures": 0
+  },
+  "cqbt": {
+    "regions": 7,
+    "pieces": [
+      {
+        "region": 5,
+        "level": 277.41,
+        "faces": 76,
+        "vertices": 315,
+        "area": 962.422,
+        "minimum": 2.465,
+        "closest": [
+          120.773,
+          915.113
+        ],
+        "low": 0
+      }
+    ],
+    "dock": null,
+    "failures": 0
+  }
+}

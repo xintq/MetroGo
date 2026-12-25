@@ -1,0 +1,275 @@
+{
+  "drive": {
+    "maps": 26,
+    "plots": 21336,
+    "samples": 763446,
+    "wallsOver80cm": 123,
+    "wallsOver2m": 7,
+    "review": [
+      {
+        "map": "cq10",
+        "line": "cq10",
+        "station": "曾家岩",
+        "tile": "26082-13564",
+        "index": 65,
+        "xy": [
+          -737.225,
+          -6870.513
+        ],
+        "outsideRise": 4.399,
+        "distanceToWall": 1.3,
+        "wallMargin": 0.344,
+        "nearestOtherWall": 6.23
+      },
+      {
+        "map": "cq2",
+        "line": "cq2",
+        "station": "李子坝",
+        "tile": "26081-13565",
+        "index": 251,
+        "xy": [
+          -3385.535,
+          267.323
+        ],
+        "outsideRise": 3.834,
+        "distanceToWall": 1.3,
+        "wallMargin": 0.202,
+        "nearestOtherWall": 3.08
+      },
+      {
+        "map": "cq2",
+        "line": "cq2",
+        "station": "曾家岩",
+        "tile": "26081-13564",
+        "index": 7,
+        "xy": [
+          -2565.41,
+          -1177.402
+        ],
+        "outsideRise": 3.401,
+        "distanceToWall": 1.3,
+        "wallMargin": 0.232,
+        "nearestOtherWall": 4.48
+      },
+      {
+        "map": "cq2",
+        "line": "cq2",
+        "station": "牛角沱",
+        "tile": "26081-13565",
+        "index": 85,
+        "xy": [
+          -3048.317,
+          -575.719
+        ],
+        "outsideRise": 2.771,
+        "distanceToWall": 1.3,
+        "wallMargin": 1.472,
+        "nearestOtherWall": 5.2
+      },
+      {
+        "map": "cq2",
+        "line": "cq2",
+        "station": "曾家岩",
+        "tile": "26082-13564",
+        "index": 71,
+        "xy": [
+          -2286.325,
+          -1314.013
+        ],
+        "outsideRise": 2.639,
+        "distanceToWall": 1.3,
+        "wallMargin": 0.333,
+        "nearestOtherWall": 6.23
+      },
+      {
+        "map": "cq2",
+        "line": "cq2",
+        "station": "李子坝",
+        "tile": "26081-13565",
+        "index": 19,
+        "xy": [
+          -3120.781,
+          192.632
+        ],
+        "outsideRise": 2.324,
+        "distanceToWall": 1.3,
+        "wallMargin": 0.629,
+        "nearestOtherWall": 4.71
+      },
+      {
+        "map": "cq2",
+        "line": "cq2",
+        "station": "李子坝",
+        "tile": "26081-13565",
+        "index": 107,
+        "xy": [
+          -3282.625,
+          -146.516
+        ],
+        "outsideRise": 2.022,
+        "distanceToWall": 1.3,
+        "wallMargin": 0.211,
+        "nearestOtherWall": 3.16
+      }
+    ]
+  },
+  "aerial": {
+    "maps": 226,
+    "plots": 22503,
+    "samples": 843996,
+    "wallsOver80cm": 57,
+    "wallsOver2m": 10,
+    "review": [
+      {
+        "map": 492,
+        "line": "cq2",
+        "station": "曾家岩",
+        "tile": "14-13041-6782",
+        "index": 64,
+        "xy": [
+          110.475,
+          38.387
+        ],
+        "outsideRise": 3.48,
+        "distanceToWall": 1.3,
+        "wallMargin": 0.308,
+        "nearestOtherWall": 6.23
+      },
+      {
+        "map": 492,
+        "line": "cq2",
+        "station": "曾家岩",
+        "tile": "14-13040-6782",
+        "index": 26,
+        "xy": [
+          -208.347,
+          109.509
+        ],
+        "outsideRise": 3.104,
+        "distanceToWall": 1.3,
+        "wallMargin": 0.249,
+        "nearestOtherWall": 31.89
+      },
+      {
+        "map": 494,
+        "line": "cq2",
+        "station": "李子坝",
+        "tile": "14-13040-6782",
+        "index": 83,
+        "xy": [
+          302.431,
+          -321.817
+        ],
+        "outsideRise": 2.725,
+        "distanceToWall": 1.3,
+        "wallMargin": 0.705,
+        "nearestOtherWall": 3.23
+      },
+      {
+        "map": 492,
+        "line": "cq2",
+        "station": "曾家岩",
+        "tile": "14-13040-6782",
+        "index": 41,
+        "xy": [
+          -116.158,
+          -415.636
+        ],
+        "outsideRise": 2.505,
+        "distanceToWall": 1.3,
+        "wallMargin": 0.21,
+        "nearestOtherWall": 3.89
+      },
+      {
+        "map": 493,
+        "line": "cq2",
+        "station": "牛角沱",
+        "tile": "14-13040-6782",
+        "index": 42,
+        "xy": [
+          -93.887,
+          405.421
+        ],
+        "outsideRise": 2.356,
+        "distanceToWall": 1.3,
+        "wallMargin": 0.528,
+        "nearestOtherWall": 8.44
+      },
+      {
+        "map": 494,
+        "line": "cq2",
+        "station": "李子坝",
+        "tile": "14-13040-6783",
+        "index": 30,
+        "xy": [
+          12.66,
+          292.546
+        ],
+        "outsideRise": 2.322,
+        "distanceToWall": 1.3,
+        "wallMargin": 0.527,
+        "nearestOtherWall": 7.83
+      },
+      {
+        "map": 493,
+        "line": "cq2",
+        "station": "牛角沱",
+        "tile": "14-13040-6782",
+        "index": 151,
+        "xy": [
+          -101.95,
+          411.225
+        ],
+        "outsideRise": 2.277,
+        "distanceToWall": 1.3,
+        "wallMargin": 0.741,
+        "nearestOtherWall": 5.54
+      },
+      {
+        "map": 492,
+        "line": "cq2",
+        "station": "曾家岩",
+        "tile": "14-13040-6782",
+        "index": 27,
+        "xy": [
+          -159.742,
+          87.877
+        ],
+        "outsideRise": 2.176,
+        "distanceToWall": 1.3,
+        "wallMargin": 0.442,
+        "nearestOtherWall": 29.86
+      },
+      {
+        "map": 553,
+        "line": "cq3b",
+        "station": "举人坝",
+        "tile": "14-13046-6770",
+        "index": 29,
+        "xy": [
+          -391.849,
+          -29.308
+        ],
+        "outsideRise": 2.093,
+        "distanceToWall": 1.3,
+        "wallMargin": 0.277,
+        "nearestOtherWall": 18.91
+      },
+      {
+        "map": 492,
+        "line": "cq2",
+        "station": "曾家岩",
+        "tile": "14-13040-6782",
+        "index": 33,
+        "xy": [
+          -362.934,
+          240.005
+        ],
+        "outsideRise": 2.092,
+        "distanceToWall": 1.3,
+        "wallMargin": 0.373,
+        "nearestOtherWall": 4.69
+      }
+    ]
+  }
+}

@@ -1,0 +1,1155 @@
+{
+  "totals": {
+    "plots": 21077,
+    "samples": 750880,
+    "over80cm": 620,
+    "wallsOver80cm": 238,
+    "wallsOver2m": 28
+  },
+  "perLine": [
+    {
+      "line": "dl3b",
+      "plots": 656,
+      "samples": 25661,
+      "over80cm": 13,
+      "wallsOver80cm": 1,
+      "wallsOver2m": 0,
+      "blocks": 1,
+      "guarded": 0
+    },
+    {
+      "line": "dl3",
+      "plots": 1291,
+      "samples": 49469,
+      "over80cm": 24,
+      "wallsOver80cm": 4,
+      "wallsOver2m": 0,
+      "blocks": 4,
+      "guarded": 0
+    },
+    {
+      "line": "dl12",
+      "plots": 348,
+      "samples": 11352,
+      "over80cm": 10,
+      "wallsOver80cm": 2,
+      "wallsOver2m": 1,
+      "blocks": 1,
+      "guarded": 0
+    },
+    {
+      "line": "dl13",
+      "plots": 498,
+      "samples": 19860,
+      "over80cm": 0,
+      "wallsOver80cm": 0,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "sy3",
+      "plots": 305,
+      "samples": 14339,
+      "over80cm": 0,
+      "wallsOver80cm": 0,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "qd8",
+      "plots": 60,
+      "samples": 3861,
+      "over80cm": 0,
+      "wallsOver80cm": 0,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "qd11",
+      "plots": 1143,
+      "samples": 41442,
+      "over80cm": 7,
+      "wallsOver80cm": 2,
+      "wallsOver2m": 0,
+      "blocks": 1,
+      "guarded": 0
+    },
+    {
+      "line": "qd13",
+      "plots": 370,
+      "samples": 17606,
+      "over80cm": 1,
+      "wallsOver80cm": 1,
+      "wallsOver2m": 0,
+      "blocks": 1,
+      "guarded": 0
+    },
+    {
+      "line": "dl201",
+      "plots": 2568,
+      "samples": 91180,
+      "over80cm": 97,
+      "wallsOver80cm": 41,
+      "wallsOver2m": 2,
+      "blocks": 14,
+      "guarded": 46
+    },
+    {
+      "line": "dl202",
+      "plots": 2247,
+      "samples": 76624,
+      "over80cm": 43,
+      "wallsOver80cm": 26,
+      "wallsOver2m": 1,
+      "blocks": 12,
+      "guarded": 15
+    },
+    {
+      "line": "cq1",
+      "plots": 1216,
+      "samples": 35887,
+      "over80cm": 2,
+      "wallsOver80cm": 1,
+      "wallsOver2m": 0,
+      "blocks": 1,
+      "guarded": 0
+    },
+    {
+      "line": "cq2",
+      "plots": 2674,
+      "samples": 91173,
+      "over80cm": 160,
+      "wallsOver80cm": 64,
+      "wallsOver2m": 10,
+      "blocks": 20,
+      "guarded": 129
+    },
+    {
+      "line": "cq3",
+      "plots": 3475,
+      "samples": 128070,
+      "over80cm": 81,
+      "wallsOver80cm": 39,
+      "wallsOver2m": 0,
+      "blocks": 21,
+      "guarded": 129
+    },
+    {
+      "line": "cq3b",
+      "plots": 408,
+      "samples": 19018,
+      "over80cm": 6,
+      "wallsOver80cm": 3,
+      "wallsOver2m": 0,
+      "blocks": 3,
+      "guarded": 6
+    },
+    {
+      "line": "cq4",
+      "plots": 179,
+      "samples": 7818,
+      "over80cm": 0,
+      "wallsOver80cm": 0,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "cq5",
+      "plots": 490,
+      "samples": 18719,
+      "over80cm": 5,
+      "wallsOver80cm": 4,
+      "wallsOver2m": 0,
+      "blocks": 3,
+      "guarded": 10
+    },
+    {
+      "line": "cq6",
+      "plots": 443,
+      "samples": 15112,
+      "over80cm": 69,
+      "wallsOver80cm": 17,
+      "wallsOver2m": 6,
+      "blocks": 7,
+      "guarded": 29
+    },
+    {
+      "line": "cq6b",
+      "plots": 286,
+      "samples": 7110,
+      "over80cm": 30,
+      "wallsOver80cm": 6,
+      "wallsOver2m": 2,
+      "blocks": 2,
+      "guarded": 12
+    },
+    {
+      "line": "cq9",
+      "plots": 176,
+      "samples": 7804,
+      "over80cm": 6,
+      "wallsOver80cm": 4,
+      "wallsOver2m": 1,
+      "blocks": 2,
+      "guarded": 5
+    },
+    {
+      "line": "cq10",
+      "plots": 180,
+      "samples": 6360,
+      "over80cm": 34,
+      "wallsOver80cm": 8,
+      "wallsOver2m": 2,
+      "blocks": 4,
+      "guarded": 27
+    },
+    {
+      "line": "cq15",
+      "plots": 50,
+      "samples": 2975,
+      "over80cm": 0,
+      "wallsOver80cm": 0,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "cq18",
+      "plots": 315,
+      "samples": 11197,
+      "over80cm": 10,
+      "wallsOver80cm": 4,
+      "wallsOver2m": 0,
+      "blocks": 3,
+      "guarded": 5
+    },
+    {
+      "line": "cqgb",
+      "plots": 7,
+      "samples": 196,
+      "over80cm": 0,
+      "wallsOver80cm": 0,
+      "wallsOver2m": 0
+    },
+    {
+      "line": "cqloop",
+      "plots": 353,
+      "samples": 13614,
+      "over80cm": 20,
+      "wallsOver80cm": 9,
+      "wallsOver2m": 3,
+      "blocks": 4,
+      "guarded": 13
+    },
+    {
+      "line": "cqjt",
+      "plots": 595,
+      "samples": 18108,
+      "over80cm": 2,
+      "wallsOver80cm": 2,
+      "wallsOver2m": 0,
+      "blocks": 1,
+      "guarded": 4
+    },
+    {
+      "line": "cqbt",
+      "plots": 744,
+      "samples": 16325,
+      "over80cm": 0,
+      "wallsOver80cm": 0,
+      "wallsOver2m": 0
+    }
+  ],
+  "review": [
+    {
+      "line": "dl12",
+      "station": "蔡大岭",
+      "tile": "27442-12540",
+      "index": 8,
+      "xy": [
+        -1617.87,
+        -1094.3
+      ],
+      "base": 38.8,
+      "outsideRise": [
+        0.09,
+        2.02,
+        3.09
+      ]
+    },
+    {
+      "line": "dl201",
+      "station": "大连火车站",
+      "tile": "27455-12532",
+      "index": 126,
+      "xy": [
+        4222.34,
+        -471.93
+      ],
+      "base": 20.81,
+      "outsideRise": [
+        -0.13,
+        2.32,
+        3.86
+      ]
+    },
+    {
+      "line": "dl201",
+      "station": "大连火车站",
+      "tile": "27455-12532",
+      "index": 126,
+      "xy": [
+        4222.74,
+        -467.99
+      ],
+      "base": 20.81,
+      "outsideRise": [
+        -0.05,
+        2.02,
+        2.71
+      ]
+    },
+    {
+      "line": "dl201",
+      "station": "世纪街",
+      "tile": "27456-12532",
+      "index": 269,
+      "xy": [
+        5365.73,
+        -738.1
+      ],
+      "base": 23.25,
+      "outsideRise": [
+        -0.78,
+        2.24,
+        5.0
+      ]
+    },
+    {
+      "line": "dl201",
+      "station": "世纪街",
+      "tile": "27456-12532",
+      "index": 269,
+      "xy": [
+        5368.71,
+        -740.77
+      ],
+      "base": 23.25,
+      "outsideRise": [
+        -0.52,
+        2.61,
+        5.78
+      ]
+    },
+    {
+      "line": "dl202",
+      "station": "黑石礁",
+      "tile": "27447-12537",
+      "index": 150,
+      "xy": [
+        -2926.86,
+        4450.75
+      ],
+      "base": 23.4,
+      "outsideRise": [
+        0.11,
+        2.17,
+        2.27
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "曾家岩",
+      "tile": "26081-13564",
+      "index": 7,
+      "xy": [
+        -2565.41,
+        -1177.4
+      ],
+      "base": 236.53,
+      "outsideRise": [
+        0.38,
+        3.4,
+        6.38
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "曾家岩",
+      "tile": "26081-13564",
+      "index": 7,
+      "xy": [
+        -2565.43,
+        -1180.62
+      ],
+      "base": 236.53,
+      "outsideRise": [
+        0.25,
+        3.18,
+        6.12
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "曾家岩",
+      "tile": "26081-13564",
+      "index": 7,
+      "xy": [
+        -2565.45,
+        -1183.84
+      ],
+      "base": 236.53,
+      "outsideRise": [
+        0.06,
+        2.78,
+        5.55
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "李子坝",
+      "tile": "26081-13565",
+      "index": 19,
+      "xy": [
+        -3120.78,
+        192.63
+      ],
+      "base": 301.23,
+      "outsideRise": [
+        -0.13,
+        2.32,
+        4.82
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "牛角沱",
+      "tile": "26081-13565",
+      "index": 85,
+      "xy": [
+        -3057.68,
+        -582.03
+      ],
+      "base": 211.88,
+      "outsideRise": [
+        -0.01,
+        2.33,
+        3.23
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "牛角沱",
+      "tile": "26081-13565",
+      "index": 85,
+      "xy": [
+        -3048.32,
+        -575.72
+      ],
+      "base": 211.88,
+      "outsideRise": [
+        -0.75,
+        2.77,
+        5.33
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "牛角沱",
+      "tile": "26081-13565",
+      "index": 85,
+      "xy": [
+        -3051.63,
+        -565.68
+      ],
+      "base": 211.88,
+      "outsideRise": [
+        -1.29,
+        2.56,
+        6.47
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "牛角沱",
+      "tile": "26081-13565",
+      "index": 85,
+      "xy": [
+        -3052.73,
+        -562.33
+      ],
+      "base": 211.88,
+      "outsideRise": [
+        0.02,
+        3.36,
+        5.0
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "牛角沱",
+      "tile": "26081-13565",
+      "index": 91,
+      "xy": [
+        -3177.07,
+        -315.94
+      ],
+      "base": 221.18,
+      "outsideRise": [
+        -0.28,
+        2.33,
+        5.0
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "李子坝",
+      "tile": "26081-13565",
+      "index": 107,
+      "xy": [
+        -3282.62,
+        -146.52
+      ],
+      "base": 227.04,
+      "outsideRise": [
+        0.16,
+        2.09,
+        4.28
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "李子坝",
+      "tile": "26081-13565",
+      "index": 232,
+      "xy": [
+        -3423.71,
+        134.11
+      ],
+      "base": 254.08,
+      "outsideRise": [
+        0.13,
+        3.4,
+        6.31
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "李子坝",
+      "tile": "26081-13565",
+      "index": 232,
+      "xy": [
+        -3430.75,
+        137.67
+      ],
+      "base": 254.08,
+      "outsideRise": [
+        -0.89,
+        2.09,
+        4.58
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "李子坝",
+      "tile": "26081-13565",
+      "index": 251,
+      "xy": [
+        -3385.54,
+        267.32
+      ],
+      "base": 296.16,
+      "outsideRise": [
+        0.48,
+        3.83,
+        6.26
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "李子坝",
+      "tile": "26081-13565",
+      "index": 251,
+      "xy": [
+        -3387.69,
+        269.57
+      ],
+      "base": 296.16,
+      "outsideRise": [
+        -0.41,
+        2.45,
+        4.74
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "李子坝",
+      "tile": "26081-13566",
+      "index": 1,
+      "xy": [
+        -3484.05,
+        612.7
+      ],
+      "base": 346.19,
+      "outsideRise": [
+        0.12,
+        2.09,
+        3.45
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "曾家岩",
+      "tile": "26082-13563",
+      "index": 12,
+      "xy": [
+        -2345.25,
+        -1809.85
+      ],
+      "base": 220.73,
+      "outsideRise": [
+        -0.09,
+        2.37,
+        4.75
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "曾家岩",
+      "tile": "26082-13563",
+      "index": 12,
+      "xy": [
+        -2359.93,
+        -1805.03
+      ],
+      "base": 220.73,
+      "outsideRise": [
+        0.13,
+        2.09,
+        4.09
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "曾家岩",
+      "tile": "26082-13564",
+      "index": 71,
+      "xy": [
+        -2282.67,
+        -1314.42
+      ],
+      "base": 208.0,
+      "outsideRise": [
+        -0.21,
+        2.5,
+        5.68
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "曾家岩",
+      "tile": "26082-13564",
+      "index": 71,
+      "xy": [
+        -2286.33,
+        -1314.01
+      ],
+      "base": 208.0,
+      "outsideRise": [
+        0.31,
+        3.46,
+        6.66
+      ]
+    },
+    {
+      "line": "cq6",
+      "station": "大剧院",
+      "tile": "26084-13563",
+      "index": 113,
+      "xy": [
+        -6785.95,
+        -9137.01
+      ],
+      "base": 224.5,
+      "outsideRise": [
+        -0.46,
+        2.19,
+        4.89
+      ]
+    },
+    {
+      "line": "cq6",
+      "station": "大剧院",
+      "tile": "26084-13563",
+      "index": 113,
+      "xy": [
+        -6779.55,
+        -9146.76
+      ],
+      "base": 224.5,
+      "outsideRise": [
+        0.05,
+        2.58,
+        5.16
+      ]
+    },
+    {
+      "line": "cq6",
+      "station": "大剧院",
+      "tile": "26084-13563",
+      "index": 113,
+      "xy": [
+        -6777.41,
+        -9150.01
+      ],
+      "base": 224.5,
+      "outsideRise": [
+        -0.58,
+        2.25,
+        5.31
+      ]
+    },
+    {
+      "line": "cq6",
+      "station": "大剧院",
+      "tile": "26084-13564",
+      "index": 47,
+      "xy": [
+        -6729.42,
+        -9018.68
+      ],
+      "base": 213.07,
+      "outsideRise": [
+        -0.32,
+        2.95,
+        6.06
+      ]
+    },
+    {
+      "line": "cq6",
+      "station": "大剧院",
+      "tile": "26084-13564",
+      "index": 47,
+      "xy": [
+        -6731.02,
+        -9016.3
+      ],
+      "base": 214.58,
+      "outsideRise": [
+        0.1,
+        2.92,
+        5.27
+      ]
+    },
+    {
+      "line": "cq6",
+      "station": "大剧院",
+      "tile": "26084-13564",
+      "index": 47,
+      "xy": [
+        -6727.6,
+        -9024.51
+      ],
+      "base": 211.55,
+      "outsideRise": [
+        -0.33,
+        2.42,
+        5.23
+      ]
+    },
+    {
+      "line": "cq6",
+      "station": "大剧院",
+      "tile": "26084-13564",
+      "index": 47,
+      "xy": [
+        -6726.71,
+        -9028.4
+      ],
+      "base": 211.55,
+      "outsideRise": [
+        0.29,
+        3.02,
+        5.81
+      ]
+    },
+    {
+      "line": "cq6",
+      "station": "大剧院",
+      "tile": "26084-13564",
+      "index": 48,
+      "xy": [
+        -6594.64,
+        -9008.0
+      ],
+      "base": 212.19,
+      "outsideRise": [
+        -0.04,
+        2.37,
+        4.77
+      ]
+    },
+    {
+      "line": "cq6",
+      "station": "大剧院",
+      "tile": "26084-13564",
+      "index": 48,
+      "xy": [
+        -6598.11,
+        -9027.11
+      ],
+      "base": 212.19,
+      "outsideRise": [
+        -2.24,
+        2.45,
+        7.22
+      ]
+    },
+    {
+      "line": "cq6",
+      "station": "大剧院",
+      "tile": "26084-13564",
+      "index": 49,
+      "xy": [
+        -6655.42,
+        -8976.64
+      ],
+      "base": 210.16,
+      "outsideRise": [
+        0.34,
+        3.01,
+        5.73
+      ]
+    },
+    {
+      "line": "cq6",
+      "station": "刘家坪",
+      "tile": "26092-13568",
+      "index": 32,
+      "xy": [
+        1549.0,
+        -4428.11
+      ],
+      "base": 268.17,
+      "outsideRise": [
+        0.31,
+        3.47,
+        6.69
+      ]
+    },
+    {
+      "line": "cq6",
+      "station": "刘家坪",
+      "tile": "26092-13568",
+      "index": 32,
+      "xy": [
+        1552.35,
+        -4428.51
+      ],
+      "base": 268.17,
+      "outsideRise": [
+        0.5,
+        4.01,
+        7.51
+      ]
+    },
+    {
+      "line": "cq6",
+      "station": "刘家坪",
+      "tile": "26092-13568",
+      "index": 32,
+      "xy": [
+        1548.97,
+        -4408.47
+      ],
+      "base": 268.17,
+      "outsideRise": [
+        0.23,
+        2.4,
+        4.62
+      ]
+    },
+    {
+      "line": "cq6",
+      "station": "刘家坪",
+      "tile": "26092-13568",
+      "index": 32,
+      "xy": [
+        1545.63,
+        -4407.89
+      ],
+      "base": 268.17,
+      "outsideRise": [
+        0.08,
+        2.38,
+        4.57
+      ]
+    },
+    {
+      "line": "cq6",
+      "station": "刘家坪",
+      "tile": "26092-13568",
+      "index": 37,
+      "xy": [
+        1557.32,
+        -4291.3
+      ],
+      "base": 252.98,
+      "outsideRise": [
+        -0.4,
+        2.0,
+        4.48
+      ]
+    },
+    {
+      "line": "cq6b",
+      "station": "刘家坪",
+      "tile": "26092-13568",
+      "index": 39,
+      "xy": [
+        376.13,
+        -312.25
+      ],
+      "base": 268.17,
+      "outsideRise": [
+        0.33,
+        3.49,
+        6.71
+      ]
+    },
+    {
+      "line": "cq6b",
+      "station": "刘家坪",
+      "tile": "26092-13568",
+      "index": 39,
+      "xy": [
+        379.49,
+        -312.64
+      ],
+      "base": 268.17,
+      "outsideRise": [
+        0.5,
+        3.99,
+        7.51
+      ]
+    },
+    {
+      "line": "cq6b",
+      "station": "刘家坪",
+      "tile": "26092-13568",
+      "index": 39,
+      "xy": [
+        376.07,
+        -292.57
+      ],
+      "base": 268.17,
+      "outsideRise": [
+        0.23,
+        2.44,
+        4.69
+      ]
+    },
+    {
+      "line": "cq6b",
+      "station": "刘家坪",
+      "tile": "26092-13568",
+      "index": 39,
+      "xy": [
+        372.73,
+        -291.99
+      ],
+      "base": 268.17,
+      "outsideRise": [
+        0.1,
+        2.42,
+        4.65
+      ]
+    },
+    {
+      "line": "cq6b",
+      "station": "刘家坪",
+      "tile": "26092-13568",
+      "index": 45,
+      "xy": [
+        382.72,
+        -184.65
+      ],
+      "base": 257.15,
+      "outsideRise": [
+        0.27,
+        2.65,
+        5.07
+      ]
+    },
+    {
+      "line": "cq9",
+      "station": "化龙桥",
+      "tile": "26079-13566",
+      "index": 86,
+      "xy": [
+        6612.15,
+        -987.06
+      ],
+      "base": 228.69,
+      "outsideRise": [
+        -0.26,
+        2.87,
+        6.06
+      ]
+    },
+    {
+      "line": "cq10",
+      "station": "曾家岩",
+      "tile": "26081-13564",
+      "index": 91,
+      "xy": [
+        -1139.91,
+        -6760.52
+      ],
+      "base": 215.25,
+      "outsideRise": [
+        -0.12,
+        2.58,
+        5.12
+      ]
+    },
+    {
+      "line": "cq10",
+      "station": "曾家岩",
+      "tile": "26082-13564",
+      "index": 65,
+      "xy": [
+        -729.91,
+        -6871.33
+      ],
+      "base": 208.17,
+      "outsideRise": [
+        -0.21,
+        2.57,
+        6.29
+      ]
+    },
+    {
+      "line": "cq10",
+      "station": "曾家岩",
+      "tile": "26082-13564",
+      "index": 65,
+      "xy": [
+        -733.57,
+        -6870.92
+      ],
+      "base": 208.17,
+      "outsideRise": [
+        -0.22,
+        4.3,
+        9.47
+      ]
+    },
+    {
+      "line": "cq10",
+      "station": "曾家岩",
+      "tile": "26082-13564",
+      "index": 65,
+      "xy": [
+        -737.23,
+        -6870.51
+      ],
+      "base": 208.17,
+      "outsideRise": [
+        0.46,
+        4.42,
+        8.45
+      ]
+    },
+    {
+      "line": "cqloop",
+      "station": "海棠溪",
+      "tile": "26085-13567",
+      "index": 110,
+      "xy": [
+        13032.65,
+        -597.55
+      ],
+      "base": 240.53,
+      "outsideRise": [
+        0.15,
+        2.3,
+        3.19
+      ]
+    },
+    {
+      "line": "cqloop",
+      "station": "海棠溪",
+      "tile": "26085-13567",
+      "index": 111,
+      "xy": [
+        13031.03,
+        -583.89
+      ],
+      "base": 228.9,
+      "outsideRise": [
+        -1.39,
+        3.04,
+        5.32
+      ]
+    },
+    {
+      "line": "cqloop",
+      "station": "海棠溪",
+      "tile": "26085-13567",
+      "index": 111,
+      "xy": [
+        13032.76,
+        -586.32
+      ],
+      "base": 230.75,
+      "outsideRise": [
+        0.16,
+        3.19,
+        6.38
+      ]
+    },
+    {
+      "line": "cqloop",
+      "station": "海棠溪",
+      "tile": "26085-13567",
+      "index": 111,
+      "xy": [
+        13041.1,
+        -598.06
+      ],
+      "base": 241.66,
+      "outsideRise": [
+        0.66,
+        5.32,
+        9.99
+      ]
+    },
+    {
+      "line": "cqloop",
+      "station": "海棠溪",
+      "tile": "26085-13567",
+      "index": 111,
+      "xy": [
+        13038.82,
+        -594.85
+      ],
+      "base": 241.66,
+      "outsideRise": [
+        0.19,
+        3.46,
+        6.14
+      ]
+    },
+    {
+      "line": "cqloop",
+      "station": "海棠溪",
+      "tile": "26085-13567",
+      "index": 118,
+      "xy": [
+        13041.85,
+        -548.49
+      ],
+      "base": 247.27,
+      "outsideRise": [
+        -0.17,
+        2.17,
+        4.29
+      ]
+    }
+  ]
+}

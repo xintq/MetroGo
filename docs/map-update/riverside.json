@@ -1,0 +1,68 @@
+[
+  {
+    "id": "cq2",
+    "way": 176512371,
+    "length": 51.02,
+    "grade": 0.0676,
+    "overhead": 7.755,
+    "checks": 1799,
+    "passed": 52,
+    "samples": 4892,
+    "maxDeviation": 0.00012
+  },
+  {
+    "id": "cq2",
+    "way": 176512373,
+    "length": 49.24,
+    "grade": 0.0692,
+    "overhead": 7.394,
+    "checks": 1799,
+    "passed": 54,
+    "samples": 4620,
+    "maxDeviation": 0.00012
+  },
+  {
+    "id": "cq3",
+    "way": 176512371,
+    "length": 51.02,
+    "grade": 0.0676,
+    "overhead": 7.825,
+    "checks": 1799,
+    "passed": 62,
+    "samples": 5927,
+    "maxDeviation": 0.00097
+  },
+  {
+    "id": "cq3",
+    "way": 176512373,
+    "length": 49.24,
+    "grade": 0.0675,
+    "overhead": 11.403,
+    "checks": 1799,
+    "passed": 49,
+    "samples": 4214,
+    "maxDeviation": 0.00097
+  },
+  {
+    "id": "cq10",
+    "way": 176512371,
+    "length": 51.02,
+    "grade": 0.0678,
+    "overhead": 7.838,
+    "checks": 1799,
+    "passed": 58,
+    "samples": 5466,
+    "maxDeviation": 0.00025
+  },
+  {
+    "id": "cq10",
+    "way": 176512373,
+    "length": 49.24,
+    "grade": 0.0675,
+    "overhead": 11.412,
+    "checks": 1799,
+    "passed": 52,
+    "samples": 4308,
+    "maxDeviation": 0.00024
+  }
+]

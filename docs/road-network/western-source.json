@@ -1,0 +1,39 @@
+{
+  "source": "GlobalBuildingAtlas",
+  "tile": "e115_n40_e120_n35",
+  "projection": "EPSG:3857",
+  "line": "qd13",
+  "reference": "https://github.com/zhu-xlab/GlobalBuildingAtlas",
+  "licenses": {
+    "open": "ODbL 1.0",
+    "polygons": "CC BY-NC 4.0",
+    "heights": "CC BY-NC 4.0"
+  },
+  "products": {
+    "open": {
+      "url": "https://huggingface.co/datasets/zhu-xlab/GBA.ODbLPolygon/resolve/ddf775455af217f9909593c090a52e67be887e7a/asiaeast/e115_n40_e120_n35.geojson",
+      "bytes": 179649375,
+      "sha256": "be449aa27b9bdad46ce2371c930f3fcf3ed001ba8f7684c85a241c582c634e9a",
+      "features": 338538,
+      "selected": 31,
+      "extractSHA256": "37886108c3e5468eb1109821c126224f8d184fb5488dffe737eaa2cd1a99a00c"
+    },
+    "polygons": {
+      "url": "https://huggingface.co/datasets/zhu-xlab/GBA.LoD1/resolve/9da24b3a8dce436a7420d5c3589de718d7ba14d6/Polygon/asiaeast/e115_n40_e120_n35.geojson",
+      "bytes": 10487781103,
+      "sha256": "37e3634a07d4c6619d44021dcd3453231668f889d3456f58d733abba0a37310c",
+      "features": 20363891,
+      "selected": 5092,
+      "extractSHA256": "8037329058817115320f2cb2145804db34ca259eb3e91ddb9cfb2f77228ae6cc"
+    },
+    "heights": {
+      "url": "https://huggingface.co/datasets/zhu-xlab/GBA.LoD1/resolve/9da24b3a8dce436a7420d5c3589de718d7ba14d6/LoD1/asiaeast/e115_n40_e120_n35.json",
+      "bytes": 1549396891,
+      "sha256": "75ad3e9592fbc54ce3a64cf51b25c96ff32885f1c40e5db5d42ebab0b730d627",
+      "features": 20702429,
+      "selected": 5123,
+      "extractSHA256": "097d652d2bc7cd7316278f2cbfad132cfb66ccfa18bcddc1d5a466fe9a3c11b5"
+    }
+  },
+  "missingHeights": 0
+}

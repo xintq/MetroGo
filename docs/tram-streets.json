@@ -1,0 +1,132 @@
+[
+  {
+    "key": "dl201+",
+    "walks": 282,
+    "walkingSamples": 72270,
+    "minSeparation": 2.6101982067420817,
+    "distributions": 8955,
+    "samples": 503754,
+    "maxJump": 0.9923668610406389,
+    "maxTurn": 0.02498815162969827,
+    "bridges": [],
+    "bridgeCrossings": 0,
+    "sideRoadChecks": {
+      "standard": 33458,
+      "low": 33458
+    },
+    "pavedRoadChecks": {
+      "standard": 32759,
+      "low": 32759
+    },
+    "driveways": [
+      52,
+      60
+    ],
+    "originalLanes": 1344,
+    "replacedLanes": 246
+  },
+  {
+    "key": "dl201-",
+    "walks": 281,
+    "walkingSamples": 72183,
+    "minSeparation": 2.528027661705822,
+    "distributions": 8955,
+    "samples": 503979,
+    "maxJump": 0.9920114434989957,
+    "maxTurn": 0.024906626153660457,
+    "bridges": [],
+    "bridgeCrossings": 0,
+    "sideRoadChecks": {
+      "standard": 31636,
+      "low": 31636
+    },
+    "pavedRoadChecks": {
+      "standard": 33900,
+      "low": 33900
+    },
+    "driveways": [
+      60,
+      53
+    ],
+    "originalLanes": 1344,
+    "replacedLanes": 247
+  },
+  {
+    "key": "dl202+",
+    "walks": 243,
+    "walkingSamples": 71345,
+    "minSeparation": 2.73058136875087,
+    "distributions": 14183,
+    "samples": 795611,
+    "maxJump": 0.9921493825415955,
+    "maxTurn": 0.024298398488240364,
+    "bridges": [
+      1389,
+      1462,
+      5442,
+      5752,
+      6024,
+      6858,
+      7145,
+      7166,
+      7822,
+      8567,
+      8899,
+      8936
+    ],
+    "bridgeCrossings": 77,
+    "sideRoadChecks": {
+      "standard": 141335,
+      "low": 141335
+    },
+    "pavedRoadChecks": {
+      "standard": 150936,
+      "low": 150936
+    },
+    "driveways": [
+      31,
+      22
+    ],
+    "originalLanes": 1548,
+    "replacedLanes": 222
+  },
+  {
+    "key": "dl202-",
+    "walks": 244,
+    "walkingSamples": 71969,
+    "minSeparation": 2.7680446170715314,
+    "distributions": 14183,
+    "samples": 795714,
+    "maxJump": 0.9921062767816803,
+    "maxTurn": 0.02428659297572919,
+    "bridges": [
+      3301,
+      3339,
+      3671,
+      4415,
+      5071,
+      5092,
+      5380,
+      6213,
+      6485,
+      6795,
+      10776,
+      10849
+    ],
+    "bridgeCrossings": 76,
+    "sideRoadChecks": {
+      "standard": 140436,
+      "low": 140436
+    },
+    "pavedRoadChecks": {
+      "standard": 153139,
+      "low": 153139
+    },
+    "driveways": [
+      22,
+      31
+    ],
+    "originalLanes": 1548,
+    "replacedLanes": 222
+  }
+]

@@ -1,0 +1,148 @@
+[
+  {
+    "direction": 1,
+    "bridges": [
+      {
+        "from": 1402,
+        "to": 1474,
+        "exact": [
+          1401.6,
+          1474.4
+        ],
+        "independent": false
+      },
+      {
+        "from": 5455,
+        "to": 5765,
+        "exact": [
+          5455,
+          5764.8
+        ],
+        "independent": true,
+        "independentPierSites": 11,
+        "maxSpan": 34
+      },
+      {
+        "from": 6037,
+        "to": 6871,
+        "exact": [
+          6036.9,
+          6870.7
+        ],
+        "independent": true,
+        "independentPierSites": 31,
+        "maxSpan": 32
+      },
+      {
+        "from": 7158,
+        "to": 7179,
+        "exact": [
+          7158.2,
+          7178.8
+        ],
+        "independent": true,
+        "independentPierSites": 0,
+        "maxSpan": 21
+      },
+      {
+        "from": 7835,
+        "to": 8579,
+        "exact": [
+          7835,
+          8579.4
+        ],
+        "independent": true,
+        "independentPierSites": 28,
+        "maxSpan": 36
+      },
+      {
+        "from": 8912,
+        "to": 8949,
+        "exact": [
+          8911.7,
+          8948.8
+        ],
+        "independent": false
+      }
+    ],
+    "columns": 71,
+    "eyeSamples": 4551,
+    "samples": 41166,
+    "crossings": 62521,
+    "minimumDeck": 4.565,
+    "minimumColumn": 4.313
+  },
+  {
+    "direction": -1,
+    "bridges": [
+      {
+        "from": 1402,
+        "to": 1474,
+        "exact": [
+          1401.6,
+          1474.4
+        ],
+        "independent": false
+      },
+      {
+        "from": 5455,
+        "to": 5765,
+        "exact": [
+          5455,
+          5764.8
+        ],
+        "independent": true,
+        "independentPierSites": 11,
+        "maxSpan": 34
+      },
+      {
+        "from": 6037,
+        "to": 6871,
+        "exact": [
+          6036.9,
+          6870.7
+        ],
+        "independent": true,
+        "independentPierSites": 31,
+        "maxSpan": 32
+      },
+      {
+        "from": 7158,
+        "to": 7179,
+        "exact": [
+          7158.2,
+          7178.8
+        ],
+        "independent": true,
+        "independentPierSites": 0,
+        "maxSpan": 21
+      },
+      {
+        "from": 7835,
+        "to": 8579,
+        "exact": [
+          7835,
+          8579.4
+        ],
+        "independent": true,
+        "independentPierSites": 28,
+        "maxSpan": 36
+      },
+      {
+        "from": 8912,
+        "to": 8949,
+        "exact": [
+          8911.7,
+          8948.8
+        ],
+        "independent": false
+      }
+    ],
+    "columns": 71,
+    "eyeSamples": 4551,
+    "samples": 41166,
+    "crossings": 62519,
+    "minimumDeck": 4.565,
+    "minimumColumn": 4.313
+  }
+]

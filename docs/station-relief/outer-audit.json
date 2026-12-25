@@ -1,0 +1,1546 @@
+{
+  "radiusMetres": 490,
+  "totals": {
+    "records": 12480,
+    "comparable": 12324,
+    "original": {
+      "plotsOver8": 1065,
+      "segmentsOver8": 247,
+      "maxPlot": 47.78,
+      "maxSegment": 33.69,
+      "meanPlot": 3.417
+    },
+    "updated": {
+      "plotsOver8": 324,
+      "segmentsOver8": 0,
+      "maxPlot": 38.49,
+      "maxSegment": 7.74,
+      "meanPlot": 2.532
+    },
+    "totalAfter": {
+      "plotsOver8": 327,
+      "segmentsOver8": 0,
+      "maxPlot": 38.49,
+      "maxSegment": 7.74,
+      "meanPlot": 2.523
+    }
+  },
+  "perLine": {
+    "dl3b": {
+      "records": 339,
+      "comparable": 339,
+      "original": {
+        "plotsOver8": 6,
+        "segmentsOver8": 1,
+        "maxPlot": 14.24,
+        "maxSegment": 8.04,
+        "meanPlot": 2.114
+      },
+      "updated": {
+        "plotsOver8": 1,
+        "segmentsOver8": 0,
+        "maxPlot": 9.28,
+        "maxSegment": 7.39,
+        "meanPlot": 1.962
+      },
+      "totalAfter": {
+        "plotsOver8": 1,
+        "segmentsOver8": 0,
+        "maxPlot": 9.28,
+        "maxSegment": 7.39,
+        "meanPlot": 1.962
+      }
+    },
+    "dl3": {
+      "records": 836,
+      "comparable": 836,
+      "original": {
+        "plotsOver8": 15,
+        "segmentsOver8": 5,
+        "maxPlot": 14.24,
+        "maxSegment": 10.89,
+        "meanPlot": 2.041
+      },
+      "updated": {
+        "plotsOver8": 3,
+        "segmentsOver8": 0,
+        "maxPlot": 9.3,
+        "maxSegment": 7.32,
+        "meanPlot": 1.908
+      },
+      "totalAfter": {
+        "plotsOver8": 3,
+        "segmentsOver8": 0,
+        "maxPlot": 9.3,
+        "maxSegment": 7.32,
+        "meanPlot": 1.908
+      }
+    },
+    "dl12": {
+      "records": 198,
+      "comparable": 198,
+      "original": {
+        "plotsOver8": 3,
+        "segmentsOver8": 1,
+        "maxPlot": 13.6,
+        "maxSegment": 8.18,
+        "meanPlot": 1.852
+      },
+      "updated": {
+        "plotsOver8": 1,
+        "segmentsOver8": 0,
+        "maxPlot": 10.85,
+        "maxSegment": 4.98,
+        "meanPlot": 1.631
+      },
+      "totalAfter": {
+        "plotsOver8": 1,
+        "segmentsOver8": 0,
+        "maxPlot": 10.85,
+        "maxSegment": 4.98,
+        "meanPlot": 1.631
+      }
+    },
+    "dl13": {
+      "records": 255,
+      "comparable": 255,
+      "original": {
+        "plotsOver8": 0,
+        "segmentsOver8": 0,
+        "maxPlot": 4.72,
+        "maxSegment": 4.72,
+        "meanPlot": 1.172
+      },
+      "updated": {
+        "plotsOver8": 0,
+        "segmentsOver8": 0,
+        "maxPlot": 4.07,
+        "maxSegment": 4.07,
+        "meanPlot": 1.167
+      },
+      "totalAfter": {
+        "plotsOver8": 0,
+        "segmentsOver8": 0,
+        "maxPlot": 4.07,
+        "maxSegment": 4.07,
+        "meanPlot": 1.167
+      }
+    },
+    "sy3": {
+      "records": 172,
+      "comparable": 172,
+      "original": {
+        "plotsOver8": 0,
+        "segmentsOver8": 0,
+        "maxPlot": 6.88,
+        "maxSegment": 6.59,
+        "meanPlot": 1.207
+      },
+      "updated": {
+        "plotsOver8": 0,
+        "segmentsOver8": 0,
+        "maxPlot": 6.98,
+        "maxSegment": 6.98,
+        "meanPlot": 1.079
+      },
+      "totalAfter": {
+        "plotsOver8": 0,
+        "segmentsOver8": 0,
+        "maxPlot": 6.98,
+        "maxSegment": 6.98,
+        "meanPlot": 1.079
+      }
+    },
+    "qd8": {
+      "records": 43,
+      "comparable": 43,
+      "original": {
+        "plotsOver8": 0,
+        "segmentsOver8": 0,
+        "maxPlot": 2.89,
+        "maxSegment": 2.89,
+        "meanPlot": 0.966
+      },
+      "updated": {
+        "plotsOver8": 0,
+        "segmentsOver8": 0,
+        "maxPlot": 2.89,
+        "maxSegment": 2.89,
+        "meanPlot": 0.966
+      },
+      "totalAfter": {
+        "plotsOver8": 0,
+        "segmentsOver8": 0,
+        "maxPlot": 2.89,
+        "maxSegment": 2.89,
+        "meanPlot": 0.966
+      }
+    },
+    "qd11": {
+      "records": 644,
+      "comparable": 644,
+      "original": {
+        "plotsOver8": 10,
+        "segmentsOver8": 0,
+        "maxPlot": 11.77,
+        "maxSegment": 7.34,
+        "meanPlot": 1.604
+      },
+      "updated": {
+        "plotsOver8": 5,
+        "segmentsOver8": 0,
+        "maxPlot": 11.23,
+        "maxSegment": 6.63,
+        "meanPlot": 1.509
+      },
+      "totalAfter": {
+        "plotsOver8": 5,
+        "segmentsOver8": 0,
+        "maxPlot": 11.23,
+        "maxSegment": 6.63,
+        "meanPlot": 1.509
+      }
+    },
+    "qd13": {
+      "records": 398,
+      "comparable": 251,
+      "original": {
+        "plotsOver8": 1,
+        "segmentsOver8": 0,
+        "maxPlot": 10.0,
+        "maxSegment": 7.99,
+        "meanPlot": 1.664
+      },
+      "updated": {
+        "plotsOver8": 0,
+        "segmentsOver8": 0,
+        "maxPlot": 5.45,
+        "maxSegment": 5.45,
+        "meanPlot": 1.571
+      },
+      "totalAfter": {
+        "plotsOver8": 1,
+        "segmentsOver8": 0,
+        "maxPlot": 8.13,
+        "maxSegment": 5.71,
+        "meanPlot": 1.571
+      }
+    },
+    "dl201": {
+      "records": 1437,
+      "comparable": 1432,
+      "original": {
+        "plotsOver8": 82,
+        "segmentsOver8": 20,
+        "maxPlot": 26.14,
+        "maxSegment": 16.11,
+        "meanPlot": 2.985
+      },
+      "updated": {
+        "plotsOver8": 31,
+        "segmentsOver8": 0,
+        "maxPlot": 19.9,
+        "maxSegment": 7.15,
+        "meanPlot": 2.427
+      },
+      "totalAfter": {
+        "plotsOver8": 32,
+        "segmentsOver8": 0,
+        "maxPlot": 19.9,
+        "maxSegment": 7.15,
+        "meanPlot": 2.434
+      }
+    },
+    "dl202": {
+      "records": 1258,
+      "comparable": 1258,
+      "original": {
+        "plotsOver8": 72,
+        "segmentsOver8": 4,
+        "maxPlot": 23.15,
+        "maxSegment": 10.43,
+        "meanPlot": 3.14
+      },
+      "updated": {
+        "plotsOver8": 28,
+        "segmentsOver8": 0,
+        "maxPlot": 13.69,
+        "maxSegment": 6.74,
+        "meanPlot": 2.604
+      },
+      "totalAfter": {
+        "plotsOver8": 28,
+        "segmentsOver8": 0,
+        "maxPlot": 13.69,
+        "maxSegment": 6.74,
+        "meanPlot": 2.604
+      }
+    },
+    "cq1": {
+      "records": 675,
+      "comparable": 674,
+      "original": {
+        "plotsOver8": 47,
+        "segmentsOver8": 9,
+        "maxPlot": 32.15,
+        "maxSegment": 16.79,
+        "meanPlot": 2.768
+      },
+      "updated": {
+        "plotsOver8": 5,
+        "segmentsOver8": 0,
+        "maxPlot": 23.48,
+        "maxSegment": 6.64,
+        "meanPlot": 1.857
+      },
+      "totalAfter": {
+        "plotsOver8": 6,
+        "segmentsOver8": 0,
+        "maxPlot": 23.48,
+        "maxSegment": 6.64,
+        "meanPlot": 1.875
+      }
+    },
+    "cq2": {
+      "records": 1516,
+      "comparable": 1515,
+      "original": {
+        "plotsOver8": 218,
+        "segmentsOver8": 57,
+        "maxPlot": 37.07,
+        "maxSegment": 20.15,
+        "meanPlot": 4.408
+      },
+      "updated": {
+        "plotsOver8": 65,
+        "segmentsOver8": 0,
+        "maxPlot": 20.55,
+        "maxSegment": 7.13,
+        "meanPlot": 3.026
+      },
+      "totalAfter": {
+        "plotsOver8": 65,
+        "segmentsOver8": 0,
+        "maxPlot": 20.55,
+        "maxSegment": 7.13,
+        "meanPlot": 3.027
+      }
+    },
+    "cq3": {
+      "records": 1953,
+      "comparable": 1953,
+      "original": {
+        "plotsOver8": 263,
+        "segmentsOver8": 66,
+        "maxPlot": 47.55,
+        "maxSegment": 22.34,
+        "meanPlot": 4.477
+      },
+      "updated": {
+        "plotsOver8": 64,
+        "segmentsOver8": 0,
+        "maxPlot": 33.88,
+        "maxSegment": 7.43,
+        "meanPlot": 2.979
+      },
+      "totalAfter": {
+        "plotsOver8": 64,
+        "segmentsOver8": 0,
+        "maxPlot": 33.88,
+        "maxSegment": 7.43,
+        "meanPlot": 2.979
+      }
+    },
+    "cq3b": {
+      "records": 231,
+      "comparable": 231,
+      "original": {
+        "plotsOver8": 26,
+        "segmentsOver8": 3,
+        "maxPlot": 25.24,
+        "maxSegment": 9.64,
+        "meanPlot": 4.103
+      },
+      "updated": {
+        "plotsOver8": 11,
+        "segmentsOver8": 0,
+        "maxPlot": 19.91,
+        "maxSegment": 7.74,
+        "meanPlot": 3.015
+      },
+      "totalAfter": {
+        "plotsOver8": 11,
+        "segmentsOver8": 0,
+        "maxPlot": 19.91,
+        "maxSegment": 7.74,
+        "meanPlot": 3.015
+      }
+    },
+    "cq4": {
+      "records": 112,
+      "comparable": 112,
+      "original": {
+        "plotsOver8": 27,
+        "segmentsOver8": 6,
+        "maxPlot": 45.01,
+        "maxSegment": 17.75,
+        "meanPlot": 5.634
+      },
+      "updated": {
+        "plotsOver8": 3,
+        "segmentsOver8": 0,
+        "maxPlot": 10.45,
+        "maxSegment": 6.63,
+        "meanPlot": 2.964
+      },
+      "totalAfter": {
+        "plotsOver8": 3,
+        "segmentsOver8": 0,
+        "maxPlot": 10.45,
+        "maxSegment": 6.63,
+        "meanPlot": 2.964
+      }
+    },
+    "cq5": {
+      "records": 293,
+      "comparable": 293,
+      "original": {
+        "plotsOver8": 28,
+        "segmentsOver8": 1,
+        "maxPlot": 16.52,
+        "maxSegment": 13.43,
+        "meanPlot": 3.897
+      },
+      "updated": {
+        "plotsOver8": 7,
+        "segmentsOver8": 0,
+        "maxPlot": 11.52,
+        "maxSegment": 6.63,
+        "meanPlot": 2.829
+      },
+      "totalAfter": {
+        "plotsOver8": 7,
+        "segmentsOver8": 0,
+        "maxPlot": 11.52,
+        "maxSegment": 6.63,
+        "meanPlot": 2.829
+      }
+    },
+    "cq6": {
+      "records": 322,
+      "comparable": 322,
+      "original": {
+        "plotsOver8": 66,
+        "segmentsOver8": 20,
+        "maxPlot": 47.78,
+        "maxSegment": 33.69,
+        "meanPlot": 5.842
+      },
+      "updated": {
+        "plotsOver8": 22,
+        "segmentsOver8": 0,
+        "maxPlot": 25.88,
+        "maxSegment": 7.28,
+        "meanPlot": 3.565
+      },
+      "totalAfter": {
+        "plotsOver8": 22,
+        "segmentsOver8": 0,
+        "maxPlot": 25.88,
+        "maxSegment": 7.28,
+        "meanPlot": 3.565
+      }
+    },
+    "cq6b": {
+      "records": 215,
+      "comparable": 215,
+      "original": {
+        "plotsOver8": 31,
+        "segmentsOver8": 8,
+        "maxPlot": 28.73,
+        "maxSegment": 12.26,
+        "meanPlot": 4.579
+      },
+      "updated": {
+        "plotsOver8": 12,
+        "segmentsOver8": 0,
+        "maxPlot": 25.89,
+        "maxSegment": 6.63,
+        "meanPlot": 3.089
+      },
+      "totalAfter": {
+        "plotsOver8": 12,
+        "segmentsOver8": 0,
+        "maxPlot": 25.89,
+        "maxSegment": 6.63,
+        "meanPlot": 3.089
+      }
+    },
+    "cq9": {
+      "records": 104,
+      "comparable": 104,
+      "original": {
+        "plotsOver8": 23,
+        "segmentsOver8": 6,
+        "maxPlot": 26.02,
+        "maxSegment": 11.34,
+        "meanPlot": 6.341
+      },
+      "updated": {
+        "plotsOver8": 7,
+        "segmentsOver8": 0,
+        "maxPlot": 21.69,
+        "maxSegment": 6.63,
+        "meanPlot": 4.229
+      },
+      "totalAfter": {
+        "plotsOver8": 7,
+        "segmentsOver8": 0,
+        "maxPlot": 21.69,
+        "maxSegment": 6.63,
+        "meanPlot": 4.229
+      }
+    },
+    "cq10": {
+      "records": 141,
+      "comparable": 141,
+      "original": {
+        "plotsOver8": 39,
+        "segmentsOver8": 16,
+        "maxPlot": 39.74,
+        "maxSegment": 21.19,
+        "meanPlot": 6.481
+      },
+      "updated": {
+        "plotsOver8": 19,
+        "segmentsOver8": 0,
+        "maxPlot": 21.01,
+        "maxSegment": 6.82,
+        "meanPlot": 4.202
+      },
+      "totalAfter": {
+        "plotsOver8": 19,
+        "segmentsOver8": 0,
+        "maxPlot": 21.01,
+        "maxSegment": 6.82,
+        "meanPlot": 4.202
+      }
+    },
+    "cq15": {
+      "records": 39,
+      "comparable": 39,
+      "original": {
+        "plotsOver8": 10,
+        "segmentsOver8": 1,
+        "maxPlot": 17.52,
+        "maxSegment": 9.9,
+        "meanPlot": 4.862
+      },
+      "updated": {
+        "plotsOver8": 2,
+        "segmentsOver8": 0,
+        "maxPlot": 17.52,
+        "maxSegment": 6.42,
+        "meanPlot": 3.365
+      },
+      "totalAfter": {
+        "plotsOver8": 2,
+        "segmentsOver8": 0,
+        "maxPlot": 17.52,
+        "maxSegment": 6.42,
+        "meanPlot": 3.365
+      }
+    },
+    "cq18": {
+      "records": 216,
+      "comparable": 214,
+      "original": {
+        "plotsOver8": 23,
+        "segmentsOver8": 5,
+        "maxPlot": 42.64,
+        "maxSegment": 12.25,
+        "meanPlot": 4.538
+      },
+      "updated": {
+        "plotsOver8": 7,
+        "segmentsOver8": 0,
+        "maxPlot": 38.49,
+        "maxSegment": 7.23,
+        "meanPlot": 3.367
+      },
+      "totalAfter": {
+        "plotsOver8": 7,
+        "segmentsOver8": 0,
+        "maxPlot": 38.49,
+        "maxSegment": 7.23,
+        "meanPlot": 3.371
+      }
+    },
+    "cqgb": {
+      "records": 3,
+      "comparable": 3,
+      "original": {
+        "plotsOver8": 0,
+        "segmentsOver8": 0,
+        "maxPlot": 6.19,
+        "maxSegment": 3.65,
+        "meanPlot": 3.37
+      },
+      "updated": {
+        "plotsOver8": 0,
+        "segmentsOver8": 0,
+        "maxPlot": 2.0,
+        "maxSegment": 2.0,
+        "meanPlot": 1.553
+      },
+      "totalAfter": {
+        "plotsOver8": 0,
+        "segmentsOver8": 0,
+        "maxPlot": 2.0,
+        "maxSegment": 2.0,
+        "meanPlot": 1.553
+      }
+    },
+    "cqloop": {
+      "records": 271,
+      "comparable": 271,
+      "original": {
+        "plotsOver8": 51,
+        "segmentsOver8": 16,
+        "maxPlot": 36.07,
+        "maxSegment": 17.78,
+        "meanPlot": 5.41
+      },
+      "updated": {
+        "plotsOver8": 26,
+        "segmentsOver8": 0,
+        "maxPlot": 36.03,
+        "maxSegment": 7.45,
+        "meanPlot": 4.052
+      },
+      "totalAfter": {
+        "plotsOver8": 26,
+        "segmentsOver8": 0,
+        "maxPlot": 36.03,
+        "maxSegment": 7.45,
+        "meanPlot": 4.052
+      }
+    },
+    "cqjt": {
+      "records": 390,
+      "comparable": 390,
+      "original": {
+        "plotsOver8": 21,
+        "segmentsOver8": 2,
+        "maxPlot": 32.98,
+        "maxSegment": 10.04,
+        "meanPlot": 2.908
+      },
+      "updated": {
+        "plotsOver8": 5,
+        "segmentsOver8": 0,
+        "maxPlot": 29.07,
+        "maxSegment": 7.03,
+        "meanPlot": 2.325
+      },
+      "totalAfter": {
+        "plotsOver8": 5,
+        "segmentsOver8": 0,
+        "maxPlot": 29.07,
+        "maxSegment": 7.03,
+        "meanPlot": 2.325
+      }
+    },
+    "cqbt": {
+      "records": 419,
+      "comparable": 419,
+      "original": {
+        "plotsOver8": 3,
+        "segmentsOver8": 0,
+        "maxPlot": 10.46,
+        "maxSegment": 6.27,
+        "meanPlot": 2.097
+      },
+      "updated": {
+        "plotsOver8": 0,
+        "segmentsOver8": 0,
+        "maxPlot": 5.61,
+        "maxSegment": 5.04,
+        "meanPlot": 1.817
+      },
+      "totalAfter": {
+        "plotsOver8": 0,
+        "segmentsOver8": 0,
+        "maxPlot": 5.61,
+        "maxSegment": 5.04,
+        "meanPlot": 1.817
+      }
+    }
+  },
+  "review": [
+    {
+      "line": "cqloop",
+      "station": "海棠溪",
+      "tile": "26085-13567",
+      "index": 117,
+      "sideMetres": 232.3,
+      "fromStation": 274.6,
+      "plotMetres": [
+        30.65,
+        30.65
+      ],
+      "segmentMetres": [
+        16.96,
+        7.45
+      ]
+    },
+    {
+      "line": "cq3",
+      "station": "八公里",
+      "tile": "26083-13573",
+      "index": 82,
+      "sideMetres": -468.9,
+      "fromStation": 472.9,
+      "plotMetres": [
+        35.96,
+        22.63
+      ],
+      "segmentMetres": [
+        22.34,
+        7.43
+      ]
+    },
+    {
+      "line": "cqloop",
+      "station": "海棠溪",
+      "tile": "26085-13567",
+      "index": 111,
+      "sideMetres": 281.4,
+      "fromStation": 334.8,
+      "plotMetres": [
+        36.07,
+        36.03
+      ],
+      "segmentMetres": [
+        11.27,
+        7.38
+      ]
+    },
+    {
+      "line": "cq18",
+      "station": "金鳌山",
+      "tile": "26073-13580",
+      "index": 0,
+      "sideMetres": -451.1,
+      "fromStation": 475.7,
+      "plotMetres": [
+        30.3,
+        30.13
+      ],
+      "segmentMetres": [
+        11.54,
+        7.23
+      ]
+    },
+    {
+      "line": "cqloop",
+      "station": "海棠溪",
+      "tile": "26085-13567",
+      "index": 99,
+      "sideMetres": 191.5,
+      "fromStation": 435.1,
+      "plotMetres": [
+        35.52,
+        35.52
+      ],
+      "segmentMetres": [
+        13.25,
+        7.19
+      ]
+    },
+    {
+      "line": "dl201",
+      "station": "胜利桥",
+      "tile": "27455-12531",
+      "index": 44,
+      "sideMetres": 221.7,
+      "fromStation": 234.5,
+      "plotMetres": [
+        5.74,
+        9.17
+      ],
+      "segmentMetres": [
+        5.74,
+        7.15
+      ]
+    },
+    {
+      "line": "cqloop",
+      "station": "海棠溪",
+      "tile": "26085-13567",
+      "index": 110,
+      "sideMetres": 256.1,
+      "fromStation": 330.2,
+      "plotMetres": [
+        29.41,
+        24.67
+      ],
+      "segmentMetres": [
+        9.21,
+        7.04
+      ]
+    },
+    {
+      "line": "cqjt",
+      "station": "圣泉寺",
+      "tile": "26056-13591",
+      "index": 0,
+      "sideMetres": 397.7,
+      "fromStation": 402.8,
+      "plotMetres": [
+        32.98,
+        29.07
+      ],
+      "segmentMetres": [
+        10.04,
+        7.03
+      ]
+    },
+    {
+      "line": "cqloop",
+      "station": "海棠溪",
+      "tile": "26085-13567",
+      "index": 118,
+      "sideMetres": 280.7,
+      "fromStation": 291.9,
+      "plotMetres": [
+        31.81,
+        31.81
+      ],
+      "segmentMetres": [
+        17.78,
+        6.9
+      ]
+    },
+    {
+      "line": "cq18",
+      "station": "巴滨路湿地公园",
+      "tile": "26079-13578",
+      "index": 21,
+      "sideMetres": -153.2,
+      "fromStation": 278.3,
+      "plotMetres": [
+        42.64,
+        38.49
+      ],
+      "segmentMetres": [
+        8.42,
+        6.82
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "李子坝",
+      "tile": "26081-13566",
+      "index": 32,
+      "sideMetres": 290.4,
+      "fromStation": 313.2,
+      "plotMetres": [
+        22.42,
+        13.43
+      ],
+      "segmentMetres": [
+        17.76,
+        6.81
+      ]
+    },
+    {
+      "line": "cq3",
+      "station": "铜元局",
+      "tile": "26082-13567",
+      "index": 121,
+      "sideMetres": -99.5,
+      "fromStation": 283.8,
+      "plotMetres": [
+        47.55,
+        33.88
+      ],
+      "segmentMetres": [
+        17.73,
+        6.73
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "佛图关",
+      "tile": "26080-13566",
+      "index": 86,
+      "sideMetres": 202.0,
+      "fromStation": 426.7,
+      "plotMetres": [
+        7.45,
+        11.15
+      ],
+      "segmentMetres": [
+        6.11,
+        6.64
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "曾家岩",
+      "tile": "26082-13563",
+      "index": 12,
+      "sideMetres": -475.1,
+      "fromStation": 483.4,
+      "plotMetres": [
+        37.07,
+        19.71
+      ],
+      "segmentMetres": [
+        20.15,
+        6.63
+      ]
+    },
+    {
+      "line": "cq10",
+      "station": "曾家岩",
+      "tile": "26082-13563",
+      "index": 13,
+      "sideMetres": -59.5,
+      "fromStation": 438.9,
+      "plotMetres": [
+        39.74,
+        18.43
+      ],
+      "segmentMetres": [
+        21.19,
+        6.63
+      ]
+    },
+    {
+      "line": "cqloop",
+      "station": "海棠溪",
+      "tile": "26085-13567",
+      "index": 127,
+      "sideMetres": 227.0,
+      "fromStation": 232.5,
+      "plotMetres": [
+        22.67,
+        22.12
+      ],
+      "segmentMetres": [
+        6.96,
+        6.63
+      ]
+    },
+    {
+      "line": "cq3",
+      "station": "牛角沱",
+      "tile": "26081-13564",
+      "index": 133,
+      "sideMetres": -382.6,
+      "fromStation": 410.2,
+      "plotMetres": [
+        19.98,
+        7.19
+      ],
+      "segmentMetres": [
+        14.28,
+        6.62
+      ]
+    },
+    {
+      "line": "cq10",
+      "station": "曾家岩",
+      "tile": "26081-13564",
+      "index": 69,
+      "sideMetres": 300.6,
+      "fromStation": 485.7,
+      "plotMetres": [
+        22.26,
+        21.01
+      ],
+      "segmentMetres": [
+        6.07,
+        6.62
+      ]
+    },
+    {
+      "line": "cq3",
+      "station": "牛角沱",
+      "tile": "26081-13565",
+      "index": 39,
+      "sideMetres": -222.8,
+      "fromStation": 397.2,
+      "plotMetres": [
+        17.54,
+        17.53
+      ],
+      "segmentMetres": [
+        17.54,
+        6.53
+      ]
+    },
+    {
+      "line": "cqloop",
+      "station": "海棠溪",
+      "tile": "26085-13567",
+      "index": 113,
+      "sideMetres": 309.1,
+      "fromStation": 367.6,
+      "plotMetres": [
+        27.4,
+        16.16
+      ],
+      "segmentMetres": [
+        15.77,
+        6.36
+      ]
+    },
+    {
+      "line": "cq1",
+      "station": "大学城",
+      "tile": "26060-13559",
+      "index": 15,
+      "sideMetres": -415.5,
+      "fromStation": 416.5,
+      "plotMetres": [
+        16.79,
+        12.27
+      ],
+      "segmentMetres": [
+        16.79,
+        6.27
+      ]
+    },
+    {
+      "line": "cq3",
+      "station": "麒龙",
+      "tile": "26083-13574",
+      "index": 148,
+      "sideMetres": -245.8,
+      "fromStation": 249.3,
+      "plotMetres": [
+        36.54,
+        32.92
+      ],
+      "segmentMetres": [
+        11.9,
+        6.13
+      ]
+    },
+    {
+      "line": "dl202",
+      "station": "黑石礁",
+      "tile": "27447-12538",
+      "index": 112,
+      "sideMetres": -93.1,
+      "fromStation": 459.0,
+      "plotMetres": [
+        4.34,
+        6.91
+      ],
+      "segmentMetres": [
+        4.34,
+        5.84
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "牛角沱",
+      "tile": "26081-13565",
+      "index": 92,
+      "sideMetres": 44.3,
+      "fromStation": 463.3,
+      "plotMetres": [
+        26.67,
+        16.81
+      ],
+      "segmentMetres": [
+        19.47,
+        5.84
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "佛图关",
+      "tile": "26080-13566",
+      "index": 98,
+      "sideMetres": 256.6,
+      "fromStation": 395.7,
+      "plotMetres": [
+        22.4,
+        13.57
+      ],
+      "segmentMetres": [
+        18.07,
+        5.74
+      ]
+    },
+    {
+      "line": "cq3",
+      "station": "铜元局",
+      "tile": "26082-13567",
+      "index": 129,
+      "sideMetres": 64.7,
+      "fromStation": 294.3,
+      "plotMetres": [
+        30.55,
+        13.36
+      ],
+      "segmentMetres": [
+        14.57,
+        5.63
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "杨家坪",
+      "tile": "26079-13570",
+      "index": 60,
+      "sideMetres": 203.2,
+      "fromStation": 301.6,
+      "plotMetres": [
+        3.26,
+        5.36
+      ],
+      "segmentMetres": [
+        3.26,
+        5.37
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "李子坝",
+      "tile": "26081-13566",
+      "index": 5,
+      "sideMetres": 388.0,
+      "fromStation": 407.8,
+      "plotMetres": [
+        29.46,
+        20.55
+      ],
+      "segmentMetres": [
+        15.54,
+        5.13
+      ]
+    },
+    {
+      "line": "cq3",
+      "station": "牛角沱",
+      "tile": "26081-13564",
+      "index": 14,
+      "sideMetres": -318.9,
+      "fromStation": 330.4,
+      "plotMetres": [
+        17.3,
+        5.53
+      ],
+      "segmentMetres": [
+        17.3,
+        5.11
+      ]
+    },
+    {
+      "line": "cq1",
+      "station": "磁器口",
+      "tile": "26073-13563",
+      "index": 21,
+      "sideMetres": -445.0,
+      "fromStation": 475.7,
+      "plotMetres": [
+        32.15,
+        23.48
+      ],
+      "segmentMetres": [
+        8.71,
+        5.09
+      ]
+    },
+    {
+      "line": "cqloop",
+      "station": "海峡路",
+      "tile": "26081-13569",
+      "index": 92,
+      "sideMetres": -165.9,
+      "fromStation": 241.7,
+      "plotMetres": [
+        5.42,
+        8.71
+      ],
+      "segmentMetres": [
+        5.42,
+        5.03
+      ]
+    },
+    {
+      "line": "cq6",
+      "station": "大剧院",
+      "tile": "26084-13564",
+      "index": 0,
+      "sideMetres": 69.7,
+      "fromStation": 197.1,
+      "plotMetres": [
+        47.78,
+        4.92
+      ],
+      "segmentMetres": [
+        33.69,
+        4.92
+      ]
+    },
+    {
+      "line": "cq9",
+      "station": "溉澜溪",
+      "tile": "26084-13561",
+      "index": 11,
+      "sideMetres": -294.9,
+      "fromStation": 459.6,
+      "plotMetres": [
+        26.02,
+        21.69
+      ],
+      "segmentMetres": [
+        8.92,
+        4.88
+      ]
+    },
+    {
+      "line": "dl3",
+      "station": "香炉礁",
+      "tile": "27452-12531",
+      "index": 4,
+      "sideMetres": -78.4,
+      "fromStation": 427.8,
+      "plotMetres": [
+        2.2,
+        4.78
+      ],
+      "segmentMetres": [
+        2.2,
+        4.78
+      ]
+    },
+    {
+      "line": "cq3",
+      "station": "九公里",
+      "tile": "26083-13576",
+      "index": 4,
+      "sideMetres": -384.3,
+      "fromStation": 478.6,
+      "plotMetres": [
+        29.44,
+        24.75
+      ],
+      "segmentMetres": [
+        5.73,
+        4.63
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "曾家岩",
+      "tile": "26081-13564",
+      "index": 38,
+      "sideMetres": 71.1,
+      "fromStation": 433.5,
+      "plotMetres": [
+        16.33,
+        6.7
+      ],
+      "segmentMetres": [
+        16.33,
+        4.61
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "李子坝",
+      "tile": "26080-13566",
+      "index": 1,
+      "sideMetres": 210.2,
+      "fromStation": 305.2,
+      "plotMetres": [
+        18.42,
+        4.12
+      ],
+      "segmentMetres": [
+        16.36,
+        4.12
+      ]
+    },
+    {
+      "line": "cq6b",
+      "station": "百乐园",
+      "tile": "26092-13569",
+      "index": 21,
+      "sideMetres": 210.8,
+      "fromStation": 217.6,
+      "plotMetres": [
+        2.75,
+        5.16
+      ],
+      "segmentMetres": [
+        2.75,
+        4.04
+      ]
+    },
+    {
+      "line": "cq6",
+      "station": "大剧院",
+      "tile": "26084-13564",
+      "index": 5,
+      "sideMetres": -396.3,
+      "fromStation": 399.0,
+      "plotMetres": [
+        30.92,
+        3.77
+      ],
+      "segmentMetres": [
+        30.92,
+        3.77
+      ]
+    },
+    {
+      "line": "cq6",
+      "station": "刘家坪",
+      "tile": "26091-13569",
+      "index": 14,
+      "sideMetres": 290.8,
+      "fromStation": 297.6,
+      "plotMetres": [
+        28.72,
+        25.88
+      ],
+      "segmentMetres": [
+        7.74,
+        3.71
+      ]
+    },
+    {
+      "line": "cq6b",
+      "station": "刘家坪",
+      "tile": "26091-13569",
+      "index": 11,
+      "sideMetres": -266.8,
+      "fromStation": 273.7,
+      "plotMetres": [
+        28.73,
+        25.89
+      ],
+      "segmentMetres": [
+        7.73,
+        3.7
+      ]
+    },
+    {
+      "line": "cq1",
+      "station": "尖顶坡",
+      "tile": "26058-13560",
+      "index": 107,
+      "sideMetres": 41.2,
+      "fromStation": 489.2,
+      "plotMetres": [
+        1.5,
+        3.62
+      ],
+      "segmentMetres": [
+        1.5,
+        3.62
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "牛角沱",
+      "tile": "26081-13565",
+      "index": 2,
+      "sideMetres": 265.5,
+      "fromStation": 301.9,
+      "plotMetres": [
+        26.12,
+        3.42
+      ],
+      "segmentMetres": [
+        15.4,
+        3.42
+      ]
+    },
+    {
+      "line": "cq3",
+      "station": "童家院子",
+      "tile": "26082-13558",
+      "index": 21,
+      "sideMetres": -165.9,
+      "fromStation": 245.7,
+      "plotMetres": [
+        1.33,
+        3.34
+      ],
+      "segmentMetres": [
+        1.33,
+        3.34
+      ]
+    },
+    {
+      "line": "cq10",
+      "station": "曾家岩",
+      "tile": "26082-13563",
+      "index": 11,
+      "sideMetres": -105.2,
+      "fromStation": 436.7,
+      "plotMetres": [
+        22.93,
+        2.69
+      ],
+      "segmentMetres": [
+        16.68,
+        2.69
+      ]
+    },
+    {
+      "line": "dl201",
+      "station": "三八广场",
+      "tile": "27456-12532",
+      "index": 183,
+      "sideMetres": 444.9,
+      "fromStation": 459.8,
+      "plotMetres": [
+        18.21,
+        2.65
+      ],
+      "segmentMetres": [
+        14.83,
+        2.65
+      ]
+    },
+    {
+      "line": "cq3",
+      "station": "牛角沱",
+      "tile": "26081-13564",
+      "index": 132,
+      "sideMetres": -413.1,
+      "fromStation": 438.5,
+      "plotMetres": [
+        22.01,
+        2.01
+      ],
+      "segmentMetres": [
+        14.23,
+        2.01
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "牛角沱",
+      "tile": "26081-13564",
+      "index": 47,
+      "sideMetres": 303.8,
+      "fromStation": 349.1,
+      "plotMetres": [
+        33.83,
+        1.78
+      ],
+      "segmentMetres": [
+        19.68,
+        1.78
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "牛角沱",
+      "tile": "26081-13564",
+      "index": 12,
+      "sideMetres": 225.9,
+      "fromStation": 275.8,
+      "plotMetres": [
+        14.57,
+        1.68
+      ],
+      "segmentMetres": [
+        14.57,
+        1.68
+      ]
+    },
+    {
+      "line": "dl201",
+      "station": "五一广场",
+      "tile": "27451-12533",
+      "index": 6,
+      "sideMetres": -394.4,
+      "fromStation": 394.8,
+      "plotMetres": [
+        22.34,
+        1.51
+      ],
+      "segmentMetres": [
+        16.11,
+        1.51
+      ]
+    },
+    {
+      "line": "cq3",
+      "station": "牛角沱",
+      "tile": "26081-13564",
+      "index": 10,
+      "sideMetres": -296.8,
+      "fromStation": 304.6,
+      "plotMetres": [
+        26.71,
+        1.32
+      ],
+      "segmentMetres": [
+        15.19,
+        1.32
+      ]
+    },
+    {
+      "line": "cq2",
+      "station": "曾家岩",
+      "tile": "26082-13563",
+      "index": 10,
+      "sideMetres": -461.3,
+      "fromStation": 479.5,
+      "plotMetres": [
+        22.94,
+        1.29
+      ],
+      "segmentMetres": [
+        16.63,
+        1.29
+      ]
+    },
+    {
+      "line": "cq3",
+      "station": "牛角沱",
+      "tile": "26081-13564",
+      "index": 135,
+      "sideMetres": -364.5,
+      "fromStation": 386.6,
+      "plotMetres": [
+        14.58,
+        1.0
+      ],
+      "segmentMetres": [
+        14.58,
+        1.0
+      ]
+    },
+    {
+      "line": "cq4",
+      "station": "唐家沱",
+      "tile": "26092-13560",
+      "index": 0,
+      "sideMetres": 84.3,
+      "fromStation": 374.1,
+      "plotMetres": [
+        45.01,
+        0.38
+      ],
+      "segmentMetres": [
+        17.75,
+        0.38
+      ]
+    }
+  ]
+}

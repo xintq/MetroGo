@@ -1,0 +1,112 @@
+[
+  {
+    "line": "cq1",
+    "decks": 2,
+    "piers": 8,
+    "waterChecks": 713,
+    "instances": 828,
+    "railTests": 0,
+    "roadTests": 2540,
+    "crossTests": 0,
+    "conflicts": 0
+  },
+  {
+    "line": "cq2",
+    "decks": 8,
+    "piers": 31,
+    "waterChecks": 4139,
+    "instances": 3218,
+    "railTests": 138,
+    "roadTests": 10951,
+    "crossTests": 122,
+    "conflicts": 0
+  },
+  {
+    "line": "cq3",
+    "decks": 4,
+    "piers": 20,
+    "waterChecks": 2465,
+    "instances": 1364,
+    "railTests": 1518,
+    "roadTests": 4152,
+    "crossTests": 2,
+    "conflicts": 0
+  },
+  {
+    "line": "cq4",
+    "decks": 2,
+    "piers": 8,
+    "waterChecks": 1271,
+    "instances": 2368,
+    "railTests": 0,
+    "roadTests": 3312,
+    "crossTests": 0,
+    "conflicts": 0
+  },
+  {
+    "line": "cq6",
+    "decks": 5,
+    "piers": 14,
+    "waterChecks": 1977,
+    "instances": 1200,
+    "railTests": 0,
+    "roadTests": 4316,
+    "crossTests": 0,
+    "conflicts": 0
+  },
+  {
+    "line": "cq9",
+    "decks": 8,
+    "piers": 16,
+    "waterChecks": 3033,
+    "instances": 2412,
+    "railTests": 0,
+    "roadTests": 7618,
+    "crossTests": 0,
+    "conflicts": 0
+  },
+  {
+    "line": "cq10",
+    "decks": 5,
+    "piers": 19,
+    "waterChecks": 1350,
+    "instances": 2162,
+    "railTests": 0,
+    "roadTests": 8741,
+    "crossTests": 0,
+    "conflicts": 0
+  },
+  {
+    "line": "cq15",
+    "decks": 4,
+    "piers": 14,
+    "waterChecks": 754,
+    "instances": 1021,
+    "railTests": 408,
+    "roadTests": 2286,
+    "crossTests": 0,
+    "conflicts": 0
+  },
+  {
+    "line": "cq18",
+    "decks": 1,
+    "piers": 6,
+    "waterChecks": 2055,
+    "instances": 852,
+    "railTests": 1318,
+    "roadTests": 4464,
+    "crossTests": 0,
+    "conflicts": 0
+  },
+  {
+    "line": "cqloop",
+    "decks": 6,
+    "piers": 22,
+    "waterChecks": 2884,
+    "instances": 3422,
+    "railTests": 0,
+    "roadTests": 10410,
+    "crossTests": 0,
+    "conflicts": 0
+  }
+]

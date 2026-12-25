@@ -1,0 +1,1856 @@
+{
+  "entry": "http://127.0.0.1:5188/",
+  "checked": "2026-12-18T18:47:40.988Z",
+  "environment": {
+    "runtime": "Bun 1.4.5",
+    "renderer": "Chrome / WebGL 2",
+    "platform": "Apple M2 Pro, macOS"
+  },
+  "unitTests": {
+    "passed": 47,
+    "assertions": 40961,
+    "files": 7
+  },
+  "release": {
+    "files": 8127,
+    "bytes": 5894826376,
+    "assets": 16,
+    "audioFiles": 82,
+    "videoFiles": 15,
+    "sha256": "全部一致"
+  },
+  "audio": {
+    "decoder": "Web Audio 44100 Hz",
+    "intervals": 2036,
+    "files": 82,
+    "groups": {
+      "next": {
+        "count": 866,
+        "lowestPeakDb": -9.2,
+        "lowestRmsDb": -19.5
+      },
+      "arrival": {
+        "count": 866,
+        "lowestPeakDb": -9.1,
+        "lowestRmsDb": -19.3
+      },
+      "long": {
+        "count": 34,
+        "lowestPeakDb": -7.8,
+        "lowestRmsDb": -18.9
+      },
+      "open": {
+        "count": 39,
+        "lowestPeakDb": -8.5,
+        "lowestRmsDb": -20.2
+      },
+      "close": {
+        "count": 39,
+        "lowestPeakDb": -7.9,
+        "lowestRmsDb": -22
+      },
+      "drive": {
+        "count": 100,
+        "lowestPeakDb": -20.3,
+        "lowestRmsDb": -31.5
+      },
+      "welcome": {
+        "count": 78,
+        "lowestPeakDb": -10.1,
+        "lowestRmsDb": -19.5
+      },
+      "effects": {
+        "count": 14,
+        "lowestPeakDb": -15.7,
+        "lowestRmsDb": -26.1
+      }
+    },
+    "faults": []
+  },
+  "startup": {
+    "messagesBeforeFirstFrame": 4,
+    "heldAtM": 1780,
+    "stop": "蔡大岭"
+  },
+  "controls": {
+    "operatorSizes": [
+      "1440×890",
+      "390×844",
+      "568×320",
+      "320×568"
+    ],
+    "routeSelectionSizes": [
+      "1440×900",
+      "390×844",
+      "844×390",
+      "320×568"
+    ],
+    "viewportSizes": 16,
+    "buttonChecks": 1006,
+    "commands": 91,
+    "medianMs": 8,
+    "p95Ms": 37,
+    "manualStop": "黄泥川",
+    "manualErrorM": 0.54
+  },
+  "weather": {
+    "practice": [
+      {
+        "weather": "rain",
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "weather": "snow",
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "wholeTrips": [
+      {
+        "line": "dl12",
+        "weather": "rain",
+        "outdoorSamples": 356,
+        "coveredSamples": 34,
+        "stations": [
+          {
+            "name": "蔡大岭",
+            "errorM": 0
+          },
+          {
+            "name": "黄泥川",
+            "errorM": 0
+          },
+          {
+            "name": "龙王塘",
+            "errorM": 0
+          },
+          {
+            "name": "塔河湾",
+            "errorM": 0
+          },
+          {
+            "name": "旅顺",
+            "errorM": 0
+          },
+          {
+            "name": "铁山",
+            "errorM": 0
+          },
+          {
+            "name": "旅顺新港",
+            "errorM": 0
+          }
+        ],
+        "passages": [
+          {
+            "atM": 1130,
+            "environment": "ground"
+          },
+          {
+            "atM": 4049,
+            "environment": "tunnel"
+          },
+          {
+            "atM": 5620,
+            "environment": "ground"
+          },
+          {
+            "atM": 8774,
+            "environment": "tunnel"
+          },
+          {
+            "atM": 10114,
+            "environment": "elevated"
+          },
+          {
+            "atM": 13716,
+            "environment": "tunnel"
+          },
+          {
+            "atM": 15118,
+            "environment": "elevated"
+          },
+          {
+            "atM": 15654,
+            "environment": "tunnel"
+          },
+          {
+            "atM": 16543,
+            "environment": "ground"
+          }
+        ]
+      },
+      {
+        "line": "dl12",
+        "weather": "snow",
+        "outdoorSamples": 356,
+        "coveredSamples": 34,
+        "stations": [
+          {
+            "name": "铁山",
+            "errorM": 0
+          },
+          {
+            "name": "旅顺",
+            "errorM": 0
+          },
+          {
+            "name": "塔河湾",
+            "errorM": 0
+          },
+          {
+            "name": "龙王塘",
+            "errorM": 0
+          },
+          {
+            "name": "黄泥川",
+            "errorM": 0
+          },
+          {
+            "name": "蔡大岭",
+            "errorM": 0
+          },
+          {
+            "name": "河口",
+            "errorM": 0
+          }
+        ],
+        "passages": [
+          {
+            "atM": 23767,
+            "environment": "tunnel"
+          },
+          {
+            "atM": 24658,
+            "environment": "elevated"
+          },
+          {
+            "atM": 25192,
+            "environment": "tunnel"
+          },
+          {
+            "atM": 26600,
+            "environment": "elevated"
+          },
+          {
+            "atM": 30198,
+            "environment": "tunnel"
+          },
+          {
+            "atM": 31541,
+            "environment": "elevated"
+          },
+          {
+            "atM": 34692,
+            "environment": "tunnel"
+          },
+          {
+            "atM": 36257,
+            "environment": "elevated"
+          },
+          {
+            "atM": 39183,
+            "environment": "tunnel"
+          }
+        ]
+      }
+    ],
+    "touchNotice": {
+      "viewportSizes": 14,
+      "pointsPerSize": 5,
+      "minHeightCssPx": 28,
+      "minTextCssPx": 13
+    },
+    "order": [
+      "清扫前",
+      "刮片回位",
+      "重新积聚"
+    ],
+    "glass": [
+      {
+        "line": "dl12",
+        "weather": "rain",
+        "density": 1,
+        "averageRGBDelta": [
+          19.03,
+          0.68,
+          8.37
+        ],
+        "pixelsInside": [
+          2264,
+          139,
+          1054
+        ],
+        "leftAfter": 128,
+        "rightAfter": 0,
+        "centerAfter": 11,
+        "topAfter": 824
+      },
+      {
+        "line": "dl12",
+        "weather": "snow",
+        "density": 1,
+        "averageRGBDelta": [
+          14.99,
+          0.46,
+          7.58
+        ],
+        "pixelsInside": [
+          1708,
+          40,
+          560
+        ],
+        "leftAfter": 34,
+        "rightAfter": 6,
+        "centerAfter": 0,
+        "topAfter": 1175
+      },
+      {
+        "line": "dl201",
+        "weather": "snow",
+        "density": 1,
+        "averageRGBDelta": [
+          6.34,
+          0,
+          3.64
+        ],
+        "pixelsInside": [
+          233,
+          0,
+          255
+        ],
+        "leftAfter": 0,
+        "rightAfter": 0,
+        "centerAfter": 0,
+        "topAfter": 102
+      },
+      {
+        "line": "dl202",
+        "weather": "rain",
+        "density": 1,
+        "averageRGBDelta": [
+          15.46,
+          0.34,
+          7.02
+        ],
+        "pixelsInside": [
+          554,
+          34,
+          154
+        ],
+        "leftAfter": 34,
+        "rightAfter": 0,
+        "centerAfter": 0,
+        "topAfter": 67
+      },
+      {
+        "line": "dl12",
+        "weather": "rain",
+        "density": 2,
+        "averageRGBDelta": [
+          21.53,
+          1.11,
+          10.7
+        ],
+        "pixelsInside": [
+          2655,
+          143,
+          1360
+        ],
+        "leftAfter": 50,
+        "rightAfter": 86,
+        "centerAfter": 7,
+        "topAfter": 657
+      },
+      {
+        "line": "dl12",
+        "weather": "snow",
+        "density": 2,
+        "averageRGBDelta": [
+          20.23,
+          0.57,
+          9.22
+        ],
+        "pixelsInside": [
+          1396,
+          23,
+          1039
+        ],
+        "leftAfter": 19,
+        "rightAfter": 4,
+        "centerAfter": 0,
+        "topAfter": 1046
+      },
+      {
+        "line": "dl201",
+        "weather": "snow",
+        "density": 3,
+        "averageRGBDelta": [
+          8.1,
+          0.03,
+          3.94
+        ],
+        "pixelsInside": [
+          192,
+          0,
+          199
+        ],
+        "leftAfter": 0,
+        "rightAfter": 0,
+        "centerAfter": 0,
+        "topAfter": 69
+      },
+      {
+        "line": "dl202",
+        "weather": "rain",
+        "density": 3,
+        "averageRGBDelta": [
+          16.7,
+          0.28,
+          7.3
+        ],
+        "pixelsInside": [
+          456,
+          20,
+          142
+        ],
+        "leftAfter": 0,
+        "rightAfter": 20,
+        "centerAfter": 0,
+        "topAfter": 126
+      }
+    ],
+    "transitions": [
+      {
+        "weather": "rain",
+        "enterM": 4048,
+        "exitM": 5618
+      },
+      {
+        "weather": "snow",
+        "enterM": 4048,
+        "exitM": 5618
+      }
+    ]
+  },
+  "landscapeSamples": {
+    "line": "dl12+",
+    "viewport": [
+      1380,
+      840
+    ],
+    "frontWindow": [
+      1380,
+      573
+    ],
+    "weather": "clear",
+    "portal": {
+      "atM": 1122,
+      "before": [
+        {
+          "point": [
+            750,
+            241
+          ],
+          "distanceM": 406,
+          "surface": "day-6.webp",
+          "rgb": [
+            17,
+            31,
+            43
+          ]
+        },
+        {
+          "point": [
+            775,
+            240
+          ],
+          "distanceM": 380,
+          "surface": "day-6.webp",
+          "rgb": [
+            17,
+            31,
+            43
+          ]
+        },
+        {
+          "point": [
+            726,
+            246
+          ],
+          "distanceM": 351,
+          "surface": "day-6.webp",
+          "rgb": [
+            19,
+            33,
+            45
+          ]
+        },
+        {
+          "point": [
+            750,
+            222
+          ],
+          "distanceM": 588,
+          "surface": "ground",
+          "rgb": [
+            77,
+            106,
+            87
+          ]
+        },
+        {
+          "point": [
+            775,
+            219
+          ],
+          "distanceM": 610,
+          "surface": "ground",
+          "rgb": [
+            88,
+            119,
+            88
+          ]
+        }
+      ],
+      "after": [
+        {
+          "point": [
+            750,
+            241
+          ],
+          "distanceM": 406,
+          "surface": "day-6.webp",
+          "rgb": [
+            154,
+            165,
+            169
+          ]
+        },
+        {
+          "point": [
+            775,
+            240
+          ],
+          "distanceM": 380,
+          "surface": "day-6.webp",
+          "rgb": [
+            181,
+            172,
+            159
+          ]
+        },
+        {
+          "point": [
+            726,
+            246
+          ],
+          "distanceM": 351,
+          "surface": "day-6.webp",
+          "rgb": [
+            177,
+            184,
+            183
+          ]
+        },
+        {
+          "point": [
+            750,
+            222
+          ],
+          "distanceM": 588,
+          "surface": "ground",
+          "rgb": [
+            77,
+            106,
+            87
+          ]
+        },
+        {
+          "point": [
+            775,
+            219
+          ],
+          "distanceM": 610,
+          "surface": "ground",
+          "rgb": [
+            88,
+            119,
+            88
+          ]
+        }
+      ]
+    },
+    "grass": {
+      "atM": 1145.6,
+      "tiles": [
+        "27442-12541",
+        "27443-12541"
+      ],
+      "before": {
+        "edgeLocations": 120,
+        "grassSamples": 16,
+        "shadowDeltaMax": 200,
+        "greenDeltaMax": 36
+      },
+      "after": {
+        "edgeLocations": 120,
+        "grassSamples": 16,
+        "shadowDeltaMax": 0,
+        "greenDeltaMax": 2
+      }
+    }
+  },
+  "stationViews": {
+    "total": 844,
+    "unique": 737,
+    "panoramas": 786,
+    "photo": 58,
+    "aerial": 844,
+    "along": 55,
+    "railViews": 5
+  },
+  "passengerChanges": [
+    {
+      "line": "dl12",
+      "station": "塔河湾",
+      "side": "右",
+      "before": 12,
+      "after": 12,
+      "swaps": 4
+    },
+    {
+      "line": "dl12",
+      "station": "旅顺",
+      "side": "左",
+      "before": 12,
+      "after": 12,
+      "swaps": 4
+    },
+    {
+      "line": "sy3",
+      "station": "马贝",
+      "side": "右",
+      "before": 9,
+      "after": 8,
+      "swaps": 3
+    },
+    {
+      "line": "qd11",
+      "station": "青岛科大",
+      "side": "左",
+      "before": 8,
+      "after": 9,
+      "swaps": 4
+    },
+    {
+      "line": "dl3",
+      "station": "后盐",
+      "side": "右",
+      "before": 9,
+      "after": 9,
+      "swaps": 3
+    },
+    {
+      "line": "dl201",
+      "station": "大连火车站",
+      "side": "右",
+      "before": 11,
+      "after": 11,
+      "swaps": 4
+    },
+    {
+      "line": "dl202",
+      "station": "星海广场",
+      "side": "右",
+      "before": 11,
+      "after": 11,
+      "swaps": 3
+    },
+    {
+      "line": "cq2",
+      "station": "李子坝",
+      "side": "右",
+      "before": 11,
+      "after": 11,
+      "swaps": 3
+    },
+    {
+      "line": "cq3",
+      "station": "重庆工商大学",
+      "side": "右",
+      "before": 12,
+      "after": 12,
+      "swaps": 4
+    },
+    {
+      "line": "cqloop",
+      "station": "重庆大学",
+      "side": "左",
+      "before": 8,
+      "after": 9,
+      "swaps": 4
+    }
+  ],
+  "announcements": [
+    "dl1+",
+    "dl1-",
+    "dl2+",
+    "dl2-",
+    "dl3+",
+    "dl3-",
+    "dl3b+",
+    "dl3b-",
+    "dl5+",
+    "dl5-",
+    "dl12+",
+    "dl12-",
+    "dl13+",
+    "dl13-",
+    "dl201+",
+    "dl201-",
+    "dl202+",
+    "dl202-",
+    "sy1+",
+    "sy1-",
+    "sy2+",
+    "sy2-",
+    "sy3+",
+    "sy3-",
+    "sy4+",
+    "sy4-",
+    "sy9+",
+    "sy9-",
+    "sy10+",
+    "sy10-",
+    "qd1+",
+    "qd1-",
+    "qd2+",
+    "qd2-",
+    "qd3+",
+    "qd3-",
+    "qd4+",
+    "qd4-",
+    "qd6+",
+    "qd6-",
+    "qd8+",
+    "qd8-",
+    "qd11+",
+    "qd11-",
+    "qd13+",
+    "qd13-",
+    "cq1+",
+    "cq1-",
+    "cq2+",
+    "cq2-",
+    "cq3+",
+    "cq3-",
+    "cq3b+",
+    "cq3b-",
+    "cq4+",
+    "cq4-",
+    "cq5+",
+    "cq5-",
+    "cq6+",
+    "cq6-",
+    "cq6b+",
+    "cq6b-",
+    "cq9+",
+    "cq9-",
+    "cq10+",
+    "cq10-",
+    "cq15+",
+    "cq15-",
+    "cq18+",
+    "cq18-",
+    "cqgb+",
+    "cqgb-",
+    "cqloop+",
+    "cqloop-",
+    "cqjt+",
+    "cqjt-",
+    "cqbt+",
+    "cqbt-"
+  ],
+  "rides": [
+    {
+      "id": "dl12-lushun",
+      "width": 1248
+    },
+    {
+      "id": "dl12-hekou",
+      "width": 1568
+    },
+    {
+      "id": "dl3-jinshitan",
+      "width": 1248
+    },
+    {
+      "id": "sy3-fangjialan",
+      "width": 1440
+    },
+    {
+      "id": "sy3-lida",
+      "width": 1440
+    },
+    {
+      "id": "qd6-hengyun",
+      "width": 1440
+    },
+    {
+      "id": "cq2-yudong",
+      "width": 1568
+    },
+    {
+      "id": "cq2-jiaochangkou",
+      "width": 1504
+    },
+    {
+      "id": "cq3-airport",
+      "width": 1568
+    },
+    {
+      "id": "dl202-xiaopingdao",
+      "width": 1568
+    },
+    {
+      "id": "dl201-huale",
+      "width": 1568
+    },
+    {
+      "id": "dl201-xinggong",
+      "width": 1344
+    },
+    {
+      "id": "dl202-xinggong",
+      "width": 1344
+    },
+    {
+      "id": "dl12-hekou-spring",
+      "width": 1360
+    },
+    {
+      "id": "dl12-hekou-summer",
+      "width": 1488
+    }
+  ],
+  "videoRestores": [
+    {
+      "id": "sy3-fangjialan",
+      "station": "马贝",
+      "seconds": 70.7,
+      "readyMs": 1343
+    },
+    {
+      "id": "sy3-lida",
+      "station": "余良",
+      "seconds": 1949.6,
+      "readyMs": 1248
+    }
+  ],
+  "throughRides": [
+    {
+      "direction": "sy3+",
+      "maxDeltaSeconds": 0,
+      "stops": [
+        {
+          "number": 1,
+          "station": "铁西汽车工厂",
+          "seconds": 25.75,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 2,
+          "station": "马贝",
+          "seconds": 62.6,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 3,
+          "station": "中德大街",
+          "seconds": 92.6,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 4,
+          "station": "细河悠谷",
+          "seconds": 134.1,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 5,
+          "station": "翟家",
+          "seconds": 176.6,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 6,
+          "station": "工业大学",
+          "seconds": 212.9,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 7,
+          "station": "宁官",
+          "seconds": 243.2,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 8,
+          "station": "余良",
+          "seconds": 265.1,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 9,
+          "station": "甘官",
+          "seconds": 300.25,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 10,
+          "station": "千岛湖街",
+          "seconds": 328.65,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 11,
+          "station": "南阳湖街",
+          "seconds": 349.7,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 12,
+          "station": "大通湖街",
+          "seconds": 374.55,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 13,
+          "station": "南李官",
+          "seconds": 404.05,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 14,
+          "station": "凌空",
+          "seconds": 435.95,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 15,
+          "station": "砂阳",
+          "seconds": 459.5,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 16,
+          "station": "南八马路",
+          "seconds": 482.05,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 17,
+          "station": "嘉兴街",
+          "seconds": 503.25,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 18,
+          "station": "方型广场",
+          "seconds": 519.55,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 19,
+          "station": "三好街",
+          "seconds": 540.4,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 20,
+          "station": "工业展览馆",
+          "seconds": 558.3,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 21,
+          "station": "中科院金属所",
+          "seconds": 577.8,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 22,
+          "station": "南塔",
+          "seconds": 594.8,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 23,
+          "station": "文富路",
+          "seconds": 614.7,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 24,
+          "station": "富民街",
+          "seconds": 633.3,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 25,
+          "station": "江东街",
+          "seconds": 654.8,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 26,
+          "station": "方家栏",
+          "seconds": 689.4,
+          "deltaSeconds": 0
+        }
+      ]
+    },
+    {
+      "direction": "sy3-",
+      "maxDeltaSeconds": 0,
+      "stops": [
+        {
+          "number": 1,
+          "station": "江东街",
+          "seconds": 122.55,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 2,
+          "station": "富民街",
+          "seconds": 223.5,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 3,
+          "station": "文富路",
+          "seconds": 310.95,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 4,
+          "station": "南塔",
+          "seconds": 407.9,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 5,
+          "station": "中科院金属所",
+          "seconds": 481.9,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 6,
+          "station": "工业展览馆",
+          "seconds": 561.8,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 7,
+          "station": "三好街",
+          "seconds": 666.65,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 8,
+          "station": "方型广场",
+          "seconds": 760.9,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 9,
+          "station": "嘉兴街",
+          "seconds": 828.55,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 10,
+          "station": "南八马路",
+          "seconds": 926.55,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 11,
+          "station": "砂阳",
+          "seconds": 1024,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 12,
+          "station": "凌空",
+          "seconds": 1135.5,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 13,
+          "station": "南李官",
+          "seconds": 1289,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 14,
+          "station": "大通湖街",
+          "seconds": 1405.6,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 15,
+          "station": "南阳湖街",
+          "seconds": 1530.05,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 16,
+          "station": "千岛湖街",
+          "seconds": 1625,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 17,
+          "station": "甘官",
+          "seconds": 1780.5,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 18,
+          "station": "余良",
+          "seconds": 1935.3,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 19,
+          "station": "宁官",
+          "seconds": 2021.65,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 20,
+          "station": "工业大学",
+          "seconds": 2165.95,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 21,
+          "station": "翟家",
+          "seconds": 2352.4,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 22,
+          "station": "细河悠谷",
+          "seconds": 2540.05,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 23,
+          "station": "中德大街",
+          "seconds": 2726.1,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 24,
+          "station": "马贝",
+          "seconds": 2856.05,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 25,
+          "station": "铁西汽车工厂",
+          "seconds": 3030.2,
+          "deltaSeconds": 0
+        },
+        {
+          "number": 26,
+          "station": "李达",
+          "seconds": 3174.1,
+          "deltaSeconds": 0
+        }
+      ]
+    }
+  ],
+  "motion": {
+    "pointsPerFrame": 5,
+    "frames": 1024,
+    "samples": [
+      {
+        "train": "DL0101",
+        "weather": "clear",
+        "view": "车外",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 0,
+        "low": 42,
+        "high": 104
+      },
+      {
+        "train": "DL0101",
+        "weather": "clear",
+        "view": "车内",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 1,
+        "low": 49,
+        "high": 128
+      },
+      {
+        "train": "DL0101",
+        "weather": "clear",
+        "view": "侧窗",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 5,
+        "low": 32,
+        "high": 92
+      },
+      {
+        "train": "DL0101",
+        "weather": "clear",
+        "view": "再次进入车厢",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 2,
+        "low": 36,
+        "high": 128
+      },
+      {
+        "train": "SY0202",
+        "weather": "clear",
+        "view": "车外",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 0,
+        "low": 32,
+        "high": 96
+      },
+      {
+        "train": "SY0202",
+        "weather": "clear",
+        "view": "车内",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 2,
+        "low": 51,
+        "high": 150
+      },
+      {
+        "train": "SY0202",
+        "weather": "clear",
+        "view": "侧窗",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 7,
+        "low": 32,
+        "high": 92
+      },
+      {
+        "train": "SY0202",
+        "weather": "clear",
+        "view": "再次进入车厢",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 2,
+        "low": 51,
+        "high": 122
+      },
+      {
+        "train": "QD0301",
+        "weather": "clear",
+        "view": "车外",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 0,
+        "low": 25,
+        "high": 167
+      },
+      {
+        "train": "QD0301",
+        "weather": "clear",
+        "view": "车内",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 1,
+        "low": 52,
+        "high": 122
+      },
+      {
+        "train": "QD0301",
+        "weather": "clear",
+        "view": "侧窗",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 5,
+        "low": 32,
+        "high": 92
+      },
+      {
+        "train": "QD0301",
+        "weather": "clear",
+        "view": "再次进入车厢",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 1,
+        "low": 51,
+        "high": 179
+      },
+      {
+        "train": "DL1201",
+        "weather": "rain",
+        "view": "车外",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 0,
+        "low": 76,
+        "high": 115
+      },
+      {
+        "train": "DL1201",
+        "weather": "rain",
+        "view": "车内",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 0,
+        "low": 87,
+        "high": 133
+      },
+      {
+        "train": "DL1201",
+        "weather": "rain",
+        "view": "侧窗",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 1,
+        "low": 63,
+        "high": 129
+      },
+      {
+        "train": "DL1201",
+        "weather": "rain",
+        "view": "再次进入车厢",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 1,
+        "low": 87,
+        "high": 132
+      },
+      {
+        "train": "DL1201",
+        "weather": "snow",
+        "view": "车外",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 1,
+        "low": 84,
+        "high": 177
+      },
+      {
+        "train": "DL1201",
+        "weather": "snow",
+        "view": "车内",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 1,
+        "low": 113,
+        "high": 144
+      },
+      {
+        "train": "DL1201",
+        "weather": "snow",
+        "view": "侧窗",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 2,
+        "low": 69,
+        "high": 184
+      },
+      {
+        "train": "DL1201",
+        "weather": "snow",
+        "view": "再次进入车厢",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 1,
+        "low": 115,
+        "high": 144
+      },
+      {
+        "train": "DL20101",
+        "weather": "rain",
+        "view": "车外",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 4,
+        "low": 37,
+        "high": 159
+      },
+      {
+        "train": "DL20101",
+        "weather": "rain",
+        "view": "车内",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 0,
+        "low": 53,
+        "high": 96
+      },
+      {
+        "train": "DL20101",
+        "weather": "rain",
+        "view": "侧窗",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 1,
+        "low": 58,
+        "high": 151
+      },
+      {
+        "train": "DL20101",
+        "weather": "rain",
+        "view": "再次进入车厢",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 1,
+        "low": 53,
+        "high": 103
+      },
+      {
+        "train": "DL20201",
+        "weather": "snow",
+        "view": "车外",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 0,
+        "low": 102,
+        "high": 180
+      },
+      {
+        "train": "DL20201",
+        "weather": "snow",
+        "view": "车内",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 1,
+        "low": 49,
+        "high": 170
+      },
+      {
+        "train": "DL20201",
+        "weather": "snow",
+        "view": "侧窗",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 0,
+        "low": 26,
+        "high": 124
+      },
+      {
+        "train": "DL20201",
+        "weather": "snow",
+        "view": "再次进入车厢",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 1,
+        "low": 49,
+        "high": 180
+      },
+      {
+        "train": "CQ0201",
+        "weather": "clear",
+        "view": "车外",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 0,
+        "low": 93,
+        "high": 175
+      },
+      {
+        "train": "CQ0201",
+        "weather": "clear",
+        "view": "车内",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 2,
+        "low": 70,
+        "high": 142
+      },
+      {
+        "train": "CQ0201",
+        "weather": "clear",
+        "view": "侧窗",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 0,
+        "low": 88,
+        "high": 176
+      },
+      {
+        "train": "CQ0201",
+        "weather": "clear",
+        "view": "再次进入车厢",
+        "frames": 32,
+        "empty": 0,
+        "allBlack": 0,
+        "darkPulses": 0,
+        "peakDrop": 0,
+        "low": 108,
+        "high": 167
+      }
+    ]
+  },
+  "benchmarks": [
+    {
+      "previousRun": {
+        "readyMs": 1881,
+        "fps": 60,
+        "p95Ms": 17,
+        "peakMs": 33
+      },
+      "id": "dl13+",
+      "camera": "front",
+      "weather": "clear",
+      "rate": 8,
+      "practice": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "mobile": false,
+      "readyMs": 1645,
+      "firstInputMs": 2119,
+      "exitM": 0,
+      "endM": 673,
+      "frames": 159,
+      "fps": 60,
+      "p95Ms": 17,
+      "peakMs": 33
+    },
+    {
+      "previousRun": {
+        "readyMs": 1348,
+        "fps": 59,
+        "p95Ms": 17,
+        "peakMs": 83
+      },
+      "id": "qd8+",
+      "camera": "front",
+      "weather": "clear",
+      "rate": 8,
+      "practice": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "mobile": false,
+      "readyMs": 1333,
+      "firstInputMs": 1372,
+      "exitM": 10274,
+      "endM": 10927,
+      "frames": 577,
+      "fps": 60,
+      "p95Ms": 17,
+      "peakMs": 50
+    },
+    {
+      "previousRun": {
+        "readyMs": 1363,
+        "fps": 59,
+        "p95Ms": 17,
+        "peakMs": 67
+      },
+      "id": "sy3-",
+      "camera": "front",
+      "weather": "clear",
+      "rate": 8,
+      "practice": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "mobile": false,
+      "readyMs": 1479,
+      "firstInputMs": 1560,
+      "exitM": 19782,
+      "endM": 20407,
+      "frames": 1103,
+      "fps": 60,
+      "p95Ms": 17,
+      "peakMs": 50
+    },
+    {
+      "previousRun": {
+        "readyMs": 1342,
+        "fps": 59,
+        "p95Ms": 17,
+        "peakMs": 83
+      },
+      "id": "dl12+",
+      "camera": "front",
+      "weather": "clear",
+      "rate": 8,
+      "practice": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "mobile": false,
+      "readyMs": 1334,
+      "firstInputMs": 1762,
+      "exitM": 1127,
+      "endM": 1756,
+      "frames": 483,
+      "fps": 60,
+      "p95Ms": 17,
+      "peakMs": 33
+    },
+    {
+      "previousRun": {
+        "readyMs": 1308,
+        "fps": 59,
+        "p95Ms": 17,
+        "peakMs": 83
+      },
+      "id": "qd11+",
+      "camera": "front",
+      "weather": "clear",
+      "rate": 8,
+      "practice": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "mobile": false,
+      "readyMs": 1305,
+      "firstInputMs": 1370,
+      "exitM": 4791,
+      "endM": 5384,
+      "frames": 980,
+      "fps": 59,
+      "p95Ms": 17,
+      "peakMs": 50
+    },
+    {
+      "previousRun": {
+        "readyMs": 1581,
+        "fps": 60,
+        "p95Ms": 17,
+        "peakMs": 83
+      },
+      "id": "dl12+",
+      "camera": "cab",
+      "weather": "rain",
+      "rate": 1,
+      "practice": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "mobile": false,
+      "readyMs": 1595,
+      "firstInputMs": 1880,
+      "exitM": 1127,
+      "endM": 1670,
+      "frames": 2094,
+      "fps": 60,
+      "p95Ms": 17,
+      "peakMs": 50
+    },
+    {
+      "previousRun": {
+        "readyMs": 1365,
+        "fps": 60,
+        "p95Ms": 17,
+        "peakMs": 50
+      },
+      "id": "dl201+",
+      "camera": "cab",
+      "weather": "rain",
+      "rate": 1,
+      "practice": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "mobile": false,
+      "readyMs": 1630,
+      "firstInputMs": 2044,
+      "exitM": 0,
+      "endM": 536,
+      "frames": 4614,
+      "fps": 60,
+      "p95Ms": 17,
+      "peakMs": 17
+    },
+    {
+      "previousRun": {
+        "readyMs": 1591,
+        "fps": 60,
+        "p95Ms": 17,
+        "peakMs": 100
+      },
+      "id": "dl12+",
+      "camera": "cab",
+      "weather": "snow",
+      "rate": 1,
+      "practice": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "mobile": false,
+      "readyMs": 1584,
+      "firstInputMs": 1865,
+      "exitM": 1127,
+      "endM": 1671,
+      "frames": 2095,
+      "fps": 60,
+      "p95Ms": 17,
+      "peakMs": 50
+    },
+    {
+      "previousRun": {
+        "readyMs": 1329,
+        "fps": 60,
+        "p95Ms": 17,
+        "peakMs": 33
+      },
+      "id": "dl202+",
+      "camera": "cab",
+      "weather": "snow",
+      "rate": 1,
+      "practice": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "mobile": false,
+      "readyMs": 1332,
+      "firstInputMs": 1978,
+      "exitM": 0,
+      "endM": 536,
+      "frames": 2335,
+      "fps": 60,
+      "p95Ms": 17,
+      "peakMs": 17
+    },
+    {
+      "previousRun": {
+        "readyMs": 1601,
+        "fps": 60,
+        "p95Ms": 17,
+        "peakMs": 67
+      },
+      "id": "dl12+",
+      "camera": "cab",
+      "weather": "rain",
+      "rate": 1,
+      "practice": true,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "mobile": false,
+      "readyMs": 2644,
+      "firstInputMs": 3234,
+      "wipeStartedAtM": 21447,
+      "endM": 21992,
+      "frames": 1389,
+      "fps": 60,
+      "p95Ms": 17,
+      "peakMs": 17
+    },
+    {
+      "previousRun": {
+        "readyMs": 1589,
+        "fps": 60,
+        "p95Ms": 17,
+        "peakMs": 67
+      },
+      "id": "dl12+",
+      "camera": "cab",
+      "weather": "snow",
+      "rate": 1,
+      "practice": true,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mobile": true,
+      "readyMs": 1602,
+      "firstInputMs": 2184,
+      "wipeStartedAtM": 21447,
+      "endM": 21993,
+      "frames": 1391,
+      "fps": 60,
+      "p95Ms": 17,
+      "peakMs": 17
+    }
+  ]
+}

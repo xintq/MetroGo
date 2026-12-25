@@ -1,0 +1,22 @@
+{
+  "pillars": 12,
+  "stationTests": 10626,
+  "approachTests": 2272,
+  "minEmbed": 2.5914,
+  "highestBearingRange": 2.1029,
+  "maxSpan": 36,
+  "maxSlope": 0.04,
+  "mainRoad": 10.607,
+  "roadPierMargin": 1.3511,
+  "joinError": 0.0048,
+  "crossings": [
+    {
+      "streetAt": 36.594,
+      "separation": 10.607
+    },
+    {
+      "streetAt": 32.754,
+      "separation": 10.634
+    }
+  ]
+}

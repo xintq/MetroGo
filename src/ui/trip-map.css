@@ -1,0 +1,48 @@
+#trip-map {
+  position:absolute;z-index:4;right:var(--edge);top:max(14px,env(safe-area-inset-top));
+  width:clamp(236px,20vw,348px);max-width:39vw;
+  border-radius:13px;background:linear-gradient(140deg,#091c30af,#102a42a1);
+  border:1px solid #d5f1ff56;box-shadow:0 3px 14px #06182822;backdrop-filter:blur(4px);
+  color:#fff;overflow:hidden;
+}
+.map-bar {display:flex;align-items:center;justify-content:space-between}
+#map-title {flex:1;padding:0 1px 0 12px;justify-content:flex-start;min-width:0;height:34px;font-size:clamp(13px,1vw,17px);gap:7px}
+#map-title i {width:6px;height:1em;border-radius:4px;background:var(--line);box-shadow:0 0 0 1px #effaff55}
+#map-title strong {font-weight:620;overflow:hidden;text-overflow:ellipsis}
+#map-title svg {color:#b7d9ec}
+[data-action="fold-map"] {width:36px;height:34px;flex-shrink:0}
+#trip-map button:hover {background:#fff2}
+#map-drawing {border-top:1px solid #d1e6ff2b;padding:0 5px 3px;pointer-events:none}
+#map-drawing svg {width:100%;height:auto;overflow:visible}
+#map-drawing path {fill:none;stroke-linecap:round;stroke-linejoin:round}
+#map-drawing .trace-border {stroke:#0c1e32d9;stroke-width:6.5}
+#map-drawing .trace {stroke:#c8d8e6;stroke-width:3}
+#map-drawing .travel {stroke:var(--line);stroke-width:4}
+#map-drawing .stop {fill:#16293b;stroke:#e6f4ff;stroke-width:1.75;pointer-events:auto}
+#map-drawing .passed {fill:var(--line)}
+#map-drawing .next {fill:#fff;stroke:var(--line);stroke-width:2.7}
+#map-drawing .pass {fill:#516476;stroke-width:1}
+.map-names {font-weight:550;font-size:12px;fill:#d7e9f9;text-anchor:middle;paint-order:stroke;stroke-width:3;stroke:#132b3edd}
+.map-names .focus {fill:#fff;font-weight:720}
+#trip-map.folded {width:auto;background:#0d243d9e}
+#trip-map.folded #map-title {display:none}
+#trip-map.folded button {width:38px;height:38px}
+@media(max-width:850px),(max-height:590px) {
+  #trip-map {width:min(32vw,214px);top:9px;border-radius:9px}
+  #map-title {font-size:11px;padding-left:7px;gap:4px;height:29px}
+  [data-action="fold-map"] {width:30px;height:29px}
+  #map-drawing .map-names text:not(.focus) {display:none}
+  #map-drawing .focus {font-size:15px}
+}
+@media(max-width:700px) and (orientation:portrait){
+  #trip-map {top:max(9px,env(safe-area-inset-top));width:43vw;max-width:45vw}
+  #map-title {font-size:10px}
+  #map-title i {display:none}
+  .map-bar #map-title svg {width:11px}
+}
+@media(max-height:375px) and (orientation:landscape){
+  #trip-map {width:min(27vw,178px);top:7px}
+}
+@media(max-height:460px),(max-width:700px) and (orientation:portrait){
+  #game[data-view="street"] #trip-map {display:none}
+}

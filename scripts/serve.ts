@@ -1,5 +1,6 @@
 #!/usr/bin/env bun
 import { join, resolve } from 'node:path'
+import { version as appVersion } from '../package.json'
 import { Simulation } from './simulation'
 
 const host='127.0.0.1'
@@ -66,7 +67,7 @@ const server=Bun.serve({
       return plain('请使用 WebSocket 连接',426)
     }
     if(resource==='/api/health') {
-      return Response.json({service:'metro-driver',version:1,media:[...files].filter(f=>f.endsWith('.mp3')).length},{
+      return Response.json({service:'metro-driver',version:1,appVersion,media:[...files].filter(f=>f.endsWith('.mp3')).length},{
         headers:{'Cache-Control':'no-store'},
       })
     }
@@ -78,7 +79,7 @@ const timer=setInterval(()=>{
   for (const sim of sessions) sim.pump(now)
 },16)
 timer.unref()
-console.log(`地铁出发！ MetroGo! 已启动  ${homepage}\n本机运行中，按 Ctrl+C 可停止服务。`)
+console.log(`地铁出发！ MetroGo! v${appVersion} 已启动  ${homepage}\n本机运行中，按 Ctrl+C 可停止服务。`)
 if (Bun.argv.includes('--open') && process.platform==='darwin') Bun.spawn(['/usr/bin/open',homepage])
 process.on('SIGINT',()=>{void server.stop(true)})
 process.on('SIGTERM',()=>{void server.stop(true)})

@@ -3,6 +3,7 @@
 import { strict as assert } from 'node:assert'
 import { createReadStream } from 'node:fs'
 import { join,resolve } from 'node:path'
+import { version as appVersion } from '../package.json'
 
 const site=process.env.METRO_ENDPOINT??'http://127.0.0.1:5188/'
 const root=resolve(import.meta.dir,'..')
@@ -20,8 +21,9 @@ async function digest(file:string) {
   return hasher.digest('hex')
 }
 
-const health=await (await fetch(new URL('/api/health',site))).json() as {service:string;media:number}
+const health=await (await fetch(new URL('/api/health',site))).json() as {service:string;appVersion:string;media:number}
 assert.equal(health.service,'metro-driver')
+assert.equal(health.appVersion,appVersion,'运行中的游戏版本与 package.json 不一致')
 assert.equal(health.media,audio.length)
 const pages = ['index.html']
 if (await Bun.file(join(root, 'recorder.html')).exists()) pages.push('recorder.html')

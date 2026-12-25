@@ -1,3 +1,4 @@
+import { version as appVersion } from '../../package.json'
 import { cities, shortName, lineTitle, lines, trivia, formatDistance } from '../game/network'
 import { operatorName, operatorMark } from '../game/operators'
 import { practiceLink,practiceMode } from '../game/practice'
@@ -177,6 +178,7 @@ function credits() {
     ? '设置里的「车门录音室」可以试听、查看所用原片的分集和时间，以及换用自己的录音。'
     : ''
   return `<div class="dialog-body sources">
+    <p>游戏版本 v${appVersion}</p>
     <h3>线网与场景</h3>
     <p>轨道线网图、站序、站名与车站坐标由高德地图地铁线网数据转换。大连两条有轨电车按实录站序和 OpenStreetMap 轨道测算，线网位置为示意。查到的区间里程来自公开车站表，缺失部分按站点坐标估算。沿线轨道取自 OpenStreetMap，地形使用 Copernicus DEM，建筑轮廓和楼高参考 GlobalBuildingAtlas。车身结合列车实拍照片，站台、班次和轨面坡度为模拟值。</p>
     <p>天空来自 Poly Haven 的 Kloofendal 48d Partly Cloudy (Pure Sky)，由 Greg Zaal 拍摄，Jarod Guest 编辑。使用 Three.js、Lucide 和 Barlow。</p>

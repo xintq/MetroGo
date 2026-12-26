@@ -43,6 +43,7 @@ export class TrainAudio {
   private recent=0
   private lastTick=0
   private paused=false
+  private changingState=false
   private token=0
   private buffers=new Map<string,Promise<AudioBuffer>>()
   private lastTrain?:Train
@@ -58,7 +59,7 @@ export class TrainAudio {
     if(this.ctx || this.prepared || !this.options.sound || typeof AudioContext==='undefined')return
     try {
       this.prepared=new AudioContext({sampleRate:24000})
-      if(this.prepared.state==='running')void this.prepared.suspend().catch(()=>{})
+      void this.syncContext()
     } catch {
       // 部分移动浏览器只允许在手势内创建上下文，由 unlock 再尝试一次。
     }
@@ -77,8 +78,8 @@ export class TrainAudio {
       this.master=this.ctx.createGain()
       this.master.gain.value=0
       this.master.connect(this.ctx.destination)
-      this.sync(false)
-    }
+      this.sync(this.paused)
+    } else void this.syncContext()
     if(!this.doorTrack) {
       this.doorTrack=this.decode('doors')
       void this.doorTrack.catch(()=>{this.doorTrack=undefined})
@@ -95,7 +96,6 @@ export class TrainAudio {
         this.caption('列车音轨载入失败，请检查本机服务',false,3)
       })
     }
-    if (!this.paused && this.ctx.state==='suspended') void this.ctx.resume().catch(()=>{})
   }
 
   private async decode(file:string) {
@@ -104,13 +104,29 @@ export class TrainAudio {
     return this.ctx!.decodeAudioData(await response.arrayBuffer())
   }
 
-  sync(paused:boolean) {
-    if (!this.ctx) return
-    if (paused!==this.paused) {
-      this.paused=paused
-      if (paused) void this.ctx.suspend().catch(()=>{})
-      else void this.ctx.resume().catch(()=>{})
+  // Chrome 在上一次 resume 尚未完成时收到 suspend，可能显示 running 但播放时钟不再前进。
+  // 每次只执行一个切换，完成后按最新的暂停状态决定是否还需要切换。
+  private async syncContext() {
+    const ctx=this.ctx??this.prepared
+    if(!ctx || this.changingState || ctx.state==='closed')return
+    const pause=!this.ctx || this.paused
+    if(ctx.state===(pause?'suspended':'running'))return
+    this.changingState=true
+    try {
+      if(pause)await ctx.suspend()
+      else await ctx.resume()
+    } catch {
+      if(!this.paused && this.options.sound)this.caption('声音未恢复，请点击驾驶画面重试',false,3)
+    } finally {
+      this.changingState=false
+      if(this.ctx===ctx && pause!==this.paused)void this.syncContext()
     }
+  }
+
+  sync(paused:boolean) {
+    this.paused=paused
+    if (!this.ctx) return
+    void this.syncContext()
     if (!this.options.sound) this.stopVoice()
     target(this.master!.gain,this.options.sound ? this.options.volume : 0,this.ctx.currentTime,.018)
   }

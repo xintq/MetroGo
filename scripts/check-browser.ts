@@ -6,13 +6,14 @@ import { Fleet, MAX_TRAINS, SAVE_KEY } from '../src/game/fleet.ts'
 import { fullTrip, lines, shortName } from '../src/game/network.ts'
 import welcomes from '../src/audio/welcome-cues.json'
 import originals from '../src/audio/traction-cues.json'
+import effects from '../src/audio/train-cues.json'
 import { weatherNames, type Weather } from '../src/game/weather.ts'
 import { doorCue } from '../src/audio/doors.ts'
 import { rides, seasonalRides } from '../src/game/recordings.ts'
 import { catalog } from '../src/audio/catalog.ts'
 import type { UpdatePacket } from '../src/game/protocol.ts'
 
-interface AudioEvent { length:number; offset:number; duration:number; rate:number; peak:number; rms:number }
+interface AudioEvent { length:number; offset:number; duration:number; rate:number; peak:number; rms:number; ended:boolean }
 declare global { interface Window { audioEvents:AudioEvent[] } }
 const site=process.env.METRO_ENDPOINT??'http://127.0.0.1:5188/'
 const client=await chromium.launch({channel:'chrome',headless:true})
@@ -57,8 +58,10 @@ async function load(initial?:Fleet,entry='') {
           peak=Math.max(peak,Math.abs(data[i]))
           power+=data[i]*data[i]
         }
-        window.audioEvents.push({length:buffer.duration,rate:this.playbackRate.value,offset,duration:args[2],
-                                  peak,rms:Math.sqrt(power/Math.max(1,end-first))})
+        const event={length:buffer.duration,rate:this.playbackRate.value,offset,duration:args[2],
+                     peak,rms:Math.sqrt(power/Math.max(1,end-first)),ended:false}
+        this.addEventListener('ended',()=>{event.ended=true},{once:true})
+        window.audioEvents.push(event)
       }
       start.apply(this,args)
     }
@@ -168,6 +171,36 @@ async function sounds() {
   assert(voice.rms>.012)
   console.log('大连 1 号线经典多语广播 · 真实音轨及切片时长通过')
   await dispose(classic)
+}
+
+async function switchAudio() {
+  const fleet=new Fleet()
+  fleet.assign(fullTrip('qd2'))
+  const page=await load(fleet)
+  await act(page,'accelerate')
+  await page.waitForFunction(()=>Number(document.querySelector('#speed')?.textContent)>0)
+  await act(page,'routes')
+  await page.click('button[data-city="cq"]')
+  await page.click('button[data-line="cq1"]')
+  await page.click('[data-plan="apply"]')
+  await page.getByRole('button',{name:'确认换线出发'}).click()
+  await page.waitForSelector('#game[data-rendered]',{timeout:30000})
+  assert.equal((await snapshot(page)).active.line.id,'cq1')
+
+  // 卡住的音频时钟也能接受 start()。必须确认鸣笛和报站能自然播放到结尾。
+  await page.evaluate(()=>{window.audioEvents=[]})
+  for(const [button,cue] of [['horn',effects.horn],['announce',catalog.cq1.next[1]]] as const) {
+    await act(page,button)
+    await page.waitForFunction(([offset,duration])=>window.audioEvents.some(event=>
+      event.offset===offset && event.duration===duration && event.rms>.01 && event.ended
+    ),[cue[0],cue[1]])
+  }
+  await act(page,'accelerate')
+  await page.waitForFunction(([offset,duration])=>window.audioEvents.some(event=>
+    event.offset===offset && event.duration===duration && event.rms>.01
+  ),originals.cq1.Power)
+  await dispose(page)
+  console.log('青岛 2 号线切到重庆 1 号线后，鸣笛、报站与牵引实录播放通过')
 }
 
 async function departures(){
@@ -374,7 +407,7 @@ async function manual() {
   console.log('手动进站 · 黄泥川停稳，停车误差',current()!.error.toFixed(2),'米')
   await dispose(page)
 }
-const tests={recorder,sounds,weatherAndViews,network,ride,manual,departures}
+const tests={recorder,sounds,switchAudio,weatherAndViews,network,ride,manual,departures}
 try {
   for(const [id,test] of Object.entries(tests)) {
     if(process.argv.length<=2 || process.argv.slice(2).includes(id))await test()

@@ -87,11 +87,9 @@ function changed() {
   if (lastActive!==fleet.active) {
     lastActive=fleet.active
     sound.stopVoice()
-    // 接管行驶中的电车时先停住模拟时钟，避免街区尚未出现就错过制动点。
-    if(lastActive.line.kind==='tram'){
-      preparingScene=true
-      delete root.dataset.rendered
-    }
+    // 换线后首帧可能需要重新编译场景。在首帧就绪前保持暂停，避免关掉菜单时短暂恢复声音。
+    preparingScene=true
+    delete root.dataset.rendered
   }
   if(soundEnabled!==options.sound) {
     soundEnabled=options.sound
@@ -245,6 +243,7 @@ el('power').addEventListener('input',e=>{
 })
 document.addEventListener('keydown',e=>{
   if(e.ctrlKey || e.metaKey || e.altKey || e.isComposing) return
+  sound.unlock()
   if (panels.page) {
     if(e.code==='KeyP' || (panels.page==='routes' && e.code==='KeyM') ||
        (panels.page==='fleet' && e.code==='KeyG')){
@@ -261,7 +260,6 @@ document.addEventListener('keydown',e=>{
   }
   if (e.target instanceof HTMLInputElement && ['ArrowRight','ArrowLeft'].includes(e.code)) return
   if(e.code==='Space' && e.target instanceof HTMLButtonElement && e.target.matches(':focus-visible') && fleet.active.state.speed===0) return
-  sound.unlock()
   const id=shortcuts[e.code]
   const cameraKey=/^(?:Digit|Numpad)([1-7])$/.exec(e.code)?.[1] ??
     (/^[1-7]$/.test(e.key)?e.key:undefined)

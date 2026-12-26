@@ -25,8 +25,8 @@ case "$operation" in
         ;;
     grades)
         [[ "$#" -eq 2 ]] || usage
-        heights="$(cd "$1" && pwd -P)"
-        shift
+        args=("$(dirname "$0")/flat-sections.ts" --project "$@")
+        exec bun "${args[@]}"
         ;;
     *) usage ;;
 esac
@@ -64,11 +64,6 @@ for id in "${lines[@]}"; do
 done
 mkdir "$out"
 source "$module/environment.sh"
-if [[ "$operation" == grades ]]; then
-    uv "${uv_args[@]}" "$module/flat_sections.py" "$METRO_DIR" "$heights" "$out/flat-sections.json"
-    printf '结果保存在 %s\n' "$out/flat-sections.json"
-    exit 0
-fi
 mkdir "$out/source" "$out/drawn" "$out/checks"
 if [[ "$operation" == build ]]; then
     plans="$out/paving"

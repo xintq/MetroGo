@@ -1,6 +1,20 @@
 # 在本机验证《地铁出发！》MetroGo!
 
-正式入口是 [http://127.0.0.1:5188/](http://127.0.0.1:5188/)。运行环境为 macOS、Bun、Chrome 和 WebGL 2。站旁地形版按项目锁定的 Bun 1.4.5 构建和检查，5188 端口原有服务使用 Bun 1.5.0。浏览器测试由 Playwright 在独立的 Chrome 环境里完成。测试写入自己的临时存档和录音，不读取日常浏览器的游戏进度。[电车街景版本的行车实测](vehicle-views/drive-audit.json)记录发布文件、四趟全程试跑、车流与站台检查、首次加载和会车数据。[上一版车头和电车街景记录](vehicle-views/audit.json)保留当时的漆面修补和街景检查结果。[重庆地景与人物记录](chongqing-browser-audit.json)和[早期浏览器记录](browser-audit.json)分别保留对应版本的测量数据。
+正式入口是 [http://127.0.0.1:5188/](http://127.0.0.1:5188/)。运行环境为 macOS、Bun、Chrome 和 WebGL 2。正式服务的 `/api/health` 返回游戏版本 `appVersion` 和运行时版本 `bunVersion`。浏览器测试由 Playwright 在独立的 Chrome 环境里完成。测试写入自己的临时存档和录音，不读取日常浏览器的游戏进度。[电车街景版本的行车实测](vehicle-views/drive-audit.json)记录发布文件、四趟全程试跑、车流与站台检查、首次加载和会车数据。[上一版车头和电车街景记录](vehicle-views/audit.json)保留当时的漆面修补和街景检查结果。[重庆地景与人物记录](chongqing-browser-audit.json)和[早期浏览器记录](browser-audit.json)分别保留对应版本的测量数据。
+
+## Bun 1.5.0 构建和行车同步
+
+当前版本用 Bun 1.5.0 运行 Vite、类型检查、测试和正式服务。先执行 `bun install --frozen-lockfile`，再执行 `bun run build`。重复执行 `bun run typecheck` 会复用 `.cache/` 中的增量结果，执行 `bun check --force` 可重新检查整个项目。
+
+- `bun test tests/simulation.test.ts tests/train.test.ts` 检查新旧客户端的驾驶足迹同步、暂停、指令回执和双向区间限速。
+- 启动 `bun run start` 后，在另一个终端执行 `bun run check:release`。检查会解压并逐字节比对启动时读取的线路、轨道、站点和报站数据，同时验证缓存和分段读取。
+- 执行 `bun run check:browser switchAudio` 可验证换线后的鸣笛、报站和牵引录音。
+
+## 离线工具测试
+
+`bun test tests/audio-build.test.ts tests/audio-lines.test.ts tests/audio-masters.test.ts tests/flat-sections.test.ts tests/terrain.test.ts` 检查音轨时码、滤波、母带校验、报站定位和道路高程采样。安装 FFmpeg 后会同时执行临时录音的编解码测试。测试不会替换游戏素材。
+
+[音频制作](../scripts/audio/README.md)和[长平段复核](../scripts/geo/road_surface/README.md)已用 TypeScript 实现。`check:streets` 和 `check:station-road-mesh` 是单独的路面网格检查，仍依赖原有的离线计算环境。
 
 ## 游戏标志
 
@@ -484,10 +498,10 @@ bun run check:bridge-evidence --report
 #!/usr/bin/env bash
 set -euo pipefail
 masters="${METRO_SOURCE_DIR:-$HOME/MetroGo}/RecordingMasters"
-uv run --no-project scripts/audio/restore_masters.py "$masters"
-uv run --no-project --python 3.12 --with numpy --with scipy scripts/audio/check_shenyang_ride.py "$masters"
+bun run audio:restore "$masters"
+bun run check:shenyang-ride "$masters"
 ```
 
-如需解码，请安装 FFmpeg，并在第一条核对命令末尾添加 `--output` 和新的输出目录。程序遇到同名文件会停止。
+母带校验只需 Bun。解码、编码和反向行程比对还需要 FFmpeg。要解码，在第一条核对命令末尾添加 `--output` 和新的输出目录，程序遇到同名文件会停止。各类音轨的输入和输出约定见[离线音频工具](../scripts/audio/README.md)。
 
 重庆绿化使用的原始地图为 `chongqing-20261218.osm.pbf`，校验值见[实景来源](../public/world/foliage/CHONGQING.md)。[地块提取脚本](../scripts/geo/chongqing/park_cover.py)还读取 `Geography/railway-geography-20261219.tar.zst` 中的 `cqdata/station-refs.json` 和 `cqdata/tracks.json`。在站区及轨道周围筛得 5,101 个地块和 235 个单独标注的树点。裁切后有 9,457 个非空网格，每格边长 256 米。提取时用到 Shapely 2.2.0 和 pyproj 3.8.0。项目随附[裁切结果](../scripts/geo/chongqing/green-spaces.json.gz)，复算植被图层时可以直接使用。

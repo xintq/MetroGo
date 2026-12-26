@@ -58,6 +58,7 @@ export class Train {
   state: SavedTrain
   stops: Stop[]
   line: Line
+  private readonly hasSectionLimits:boolean
   acceleration = 0
   phaseTime = 0
   lastExchange = {enter:0, leave:0}
@@ -66,6 +67,7 @@ export class Train {
   constructor(id: string, trip: Trip, auto = false) {
     this.state = initialState(id, trip, auto)
     this.line = byId[trip.lineId]
+    this.hasSectionLimits=this.line.stations.some((_,i)=>limitFor(this.line,i)!==this.line.speed)
     this.stops = itinerary(trip)
   }
 
@@ -116,6 +118,7 @@ export class Train {
   get remaining() { return Math.max(0, this.next.distance-this.state.position) }
   get speedKmh() { return this.state.speed * 3.6 }
   get limit() {
+    if(!this.hasSectionLimits)return this.line.speed
     const {trip,position} = this.state
     const at = this.stops[0].at + Math.sign(trip.to-trip.from) * position
     const i = this.line.stations.findIndex(s=>s.at>at)

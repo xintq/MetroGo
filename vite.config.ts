@@ -1,7 +1,7 @@
 import { existsSync } from 'node:fs'
 import { defineConfig } from 'vite'
 import { WebSocketServer } from 'ws'
-import { Simulation } from './scripts/simulation.ts'
+import { createSession } from './scripts/simulation.ts'
 
 const hasRecorder = existsSync('recorder.html')
 
@@ -16,13 +16,12 @@ export default defineConfig({
       server.httpServer?.on('upgrade',(req,socket,head)=>{
         if(req.url!=='/simulation') return
         hub.handleUpgrade(req,socket,head,connection=>{
-          const simulation=new Simulation(message=>connection.send(message))
-          const timer=setInterval(()=>simulation.pump(),16)
+          const simulation=createSession(message=>connection.send(message))
           connection.on('message',data=>{
             try { simulation.receive(data.toString()) }
             catch {connection.close(1003)}
           })
-          connection.on('close',()=>clearInterval(timer))
+          connection.on('close',simulation.close)
         })
       })
       server.httpServer?.on('close',()=>hub.close())

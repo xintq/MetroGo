@@ -1,5 +1,5 @@
 import { describe, test, expect } from 'bun:test'
-import { cities, lines, byId, fullTrip, itinerary, transfers, validTrip, placeKey } from '../src/game/network'
+import { cities, lines, byId, fullTrip, itinerary, transfers, validTrip, placeKey, limitFor } from '../src/game/network'
 import { Train, advance, DWELL_SECONDS, PRECISION, type TrainEvent } from '../src/game/train'
 import { Fleet } from '../src/game/fleet'
 
@@ -22,6 +22,20 @@ describe('四城线网',()=>{
     }
     expect(stations.size).toBe(737)
     expect(transfers(byId.dl3,'大连站').map(t=>t.name)).toContain('5号线')
+  })
+  test('各线正反向行驶时均按所在区间限速',()=>{
+    for(const line of lines){
+      const trip=fullTrip(line.id)
+      const forward=new Train('T01',trip)
+      const reverse=new Train('T02',{...trip,from:trip.to,to:trip.from})
+      for(let i=0;i<line.stations.length-1;i++){
+        const middle=(line.stations[i].at+line.stations[i+1].at)/2
+        forward.state.position=middle-line.stations[trip.from].at
+        reverse.state.position=line.stations[trip.to].at-middle
+        expect(forward.limit).toBe(limitFor(line,i))
+        expect(reverse.limit).toBe(limitFor(line,i))
+      }
+    }
   })
   test('反向选区间和越站',()=>{
     const trip = {lineId:'dl3',from:3,to:0,skip:[1,2]}

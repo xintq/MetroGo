@@ -1,7 +1,7 @@
 #!/usr/bin/env bun
 import { join, resolve } from 'node:path'
 import { version as appVersion } from '../package.json'
-import { Simulation } from './simulation'
+import { createSession } from './simulation'
 
 const host='127.0.0.1'
 const root=resolve(import.meta.dir,Bun.env.METRO_STATIC??'../dist')
@@ -12,21 +12,42 @@ if (!await Bun.file(join(root,'index.html')).exists()) {
   process.exit(1)
 }
 
-const files = new Set([...new Bun.Glob('**/*').scanSync({cwd:root,onlyFiles:true,followSymlinks:true})].map(name=>'/'+name))
+const media=[...new Bun.Glob('audio/**/*.mp3').scanSync({cwd:root,onlyFiles:true,followSymlinks:true})].length
 const homepage=`http://${host}:${port}/`
 const plain=(msg:string,status:number)=>new Response(msg,{status,headers:{'Content-Type':'text/plain; charset=utf-8'}})
 
+function acceptsGzip(request:Request) {
+  const encodings=request.headers.get('accept-encoding')??''
+  return encodings.toLowerCase().split(',').some(entry=>{
+    const [encoding,quality]=entry.trim().split(/\s*;\s*q\s*=\s*/)
+    return encoding==='gzip' && (quality===undefined || Number(quality)>0)
+  })
+}
+
 async function staticFile(request:Request,resource:string) {
-  const valid=files.has(resource) || /^\/(?:assets|world|api|audio|rides)\/[a-zA-Z0-9_./-]+$/.test(resource)
+  const valid=/^\/(?:[\w-]+\/)*[\w-][\w.-]*$/.test(resource)
   if(!valid || resource.includes('..')) return plain('没有找到这项游戏资源',404)
   const file=Bun.file(join(root,resource))
   if (!await file.exists()) return plain('资源不存在，请刷新游戏',404)
-  const etag=`"${file.size.toString(16)}-${Math.floor(file.lastModified).toString(16)}"`
   const headers=new Headers({
     'Content-Type':file.type || 'application/octet-stream',
     'Cache-Control':resource.startsWith('/assets/')?'public, max-age=31536000, immutable':'no-cache',
-    'Accept-Ranges':'bytes','ETag':etag,
+    'Accept-Ranges':'bytes',
   })
+  let body=file
+  const dataset=/^\/api\/([\w-]+\.json)$/.exec(resource)
+  if(dataset && file.size>=1024) {
+    headers.set('Vary','Accept-Encoding')
+    if(!request.headers.has('range') && acceptsGzip(request)) {
+      const packed=Bun.file(join(root,'.gzip',dataset[1]+'.gz'))
+      if(await packed.exists() && packed.lastModified===file.lastModified) {
+        body=packed
+        headers.set('Content-Encoding','gzip')
+      }
+    }
+  }
+  const etag=`"${file.size.toString(16)}-${file.lastModified.toString(16)}${body===file?'':'-gzip'}"`
+  headers.set('ETag',etag)
   if(request.headers.get('if-none-match')===etag) return new Response(null,{status:304,headers})
   const range=request.headers.get('range')?.match(/^bytes=(\d+)-(\d*)$/)
   if (range) {
@@ -37,27 +58,24 @@ async function staticFile(request:Request,resource:string) {
     headers.set('Content-Length',String(end-start+1))
     return new Response(request.method==='HEAD'?null:file.slice(start,end+1),{status:206,headers})
   }
-  headers.set('Content-Length',String(file.size))
-  return new Response(request.method==='HEAD'?null:file,{headers})
+  headers.set('Content-Length',String(body.size))
+  return new Response(request.method==='HEAD'?null:body,{headers})
 }
 
-interface Session {sim?:Simulation}
-const sessions=new Set<Simulation>()
+interface Session {sim?:ReturnType<typeof createSession>}
 const server=Bun.serve({
   hostname:host,port,
   websocket:{
     data:{} as Session,
     idleTimeout:0,
     open(ws){
-      const sim=new Simulation(message=>{ws.send(message)})
-      ws.data.sim=sim
-      sessions.add(sim)
+      ws.data.sim=createSession(message=>{ws.sendText(message)})
     },
     message(ws,data){
       try {ws.data.sim?.receive(String(data))}
       catch {ws.close(1003,'无效的驾驶指令')}
     },
-    close(ws){if(ws.data.sim) sessions.delete(ws.data.sim)},
+    close(ws){ws.data.sim?.close()},
   },
   fetch(request,server) {
     if(request.method!=='GET' && request.method!=='HEAD') return plain('仅支持读取',405)
@@ -67,18 +85,13 @@ const server=Bun.serve({
       return plain('请使用 WebSocket 连接',426)
     }
     if(resource==='/api/health') {
-      return Response.json({service:'metro-driver',version:1,appVersion,media:[...files].filter(f=>f.endsWith('.mp3')).length},{
+      return Response.json({service:'metro-driver',version:1,appVersion,bunVersion:Bun.version,media},{
         headers:{'Cache-Control':'no-store'},
       })
     }
     return staticFile(request, resource==='/'?'/index.html':resource)
   },
 })
-const timer=setInterval(()=>{
-  const now=performance.now()
-  for (const sim of sessions) sim.pump(now)
-},16)
-timer.unref()
 console.log(`地铁出发！ MetroGo! v${appVersion} 已启动  ${homepage}\n本机运行中，按 Ctrl+C 可停止服务。`)
 if (Bun.argv.includes('--open') && process.platform==='darwin') Bun.spawn(['/usr/bin/open',homepage])
 process.on('SIGINT',()=>{void server.stop(true)})

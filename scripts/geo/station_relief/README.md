@@ -8,7 +8,7 @@
 
 高程目录下放两组 GeoTIFF。坐标采用 WGS 84，经纬度向下取整，以南侧纬度和西侧经度命名，例如 `dem/38_121.tif` 及 `fabdem/38_121.tif`。前者为 Copernicus GLO-30，后者为 FABDEM V1-2，保留原文件的仿射变换。[FABDEM 清单](../../../docs/station-relief/fabdem.csv)每行依次为本地文件名、SHA-256、下载包地址和包内文件名。请随生成结果保留 [FABDEM 原始声明](../../../docs/station-relief/FABDEM-NOTICE.txt)及 [CC BY-NC-SA 4.0 许可](https://creativecommons.org/licenses/by-nc-sa/4.0/)。
 
-在项目根目录执行下列 Bash 脚本。将输入目录改为本机恢复位置。第三个参数必须指向一个尚不存在的目录。使用项目锁定的 Bun 1.4.5、已安装的项目依赖和 uv。离线运算由 uv 管理 Python 3.13 及六个固定版本的处理库，Web 服务仍由 Bun 提供。
+在项目根目录执行下列 Bash 脚本。将输入目录改为本机恢复位置。第三个参数必须指向一个尚不存在的目录。使用项目锁定的 Bun 1.5.0、已安装的项目依赖和 uv。离线运算由 uv 管理 Python 3.13 及六个固定版本的处理库，Web 服务仍由 Bun 提供。
 
 ```bash
 #!/usr/bin/env bash

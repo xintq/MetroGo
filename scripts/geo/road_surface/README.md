@@ -4,11 +4,11 @@
 
 ## 复测当前安装
 
-从项目根目录执行。需要 Bun 1.4.5、已安装的项目依赖和 uv。离线脚本用 [environment.sh](environment.sh) 固定 Python 3.13 及处理库。浏览器测试另需本机 Chrome 和已启动的游戏服务。
+从项目根目录执行 `bun install --frozen-lockfile`。长平段复核使用 Bun 1.5.0、GeoTIFF 和 proj4，不需要 Python。道路网格、站区网格等尚未迁移的离线检查仍使用 uv 和 [environment.sh](environment.sh) 指定的环境。浏览器测试另需本机 Chrome 和已启动的游戏服务。
 
 以下示例用 `METRO_SOURCE_DIR` 指定素材根目录，默认使用主目录下的 `MetroGo`。请按实际存放位置调整地图、高程和备份文件的路径。
 
-三个离线检查各写入一个新目录，已有目录不会被覆盖。前两项只读项目内的模型，最后一项需要 FABDEM。中间网格和校验文件会占用数 GB，完成比对后可按需保留输出目录中的报告。
+单独核对连续平坡时，只需下列 Bun 命令和 [13 幅 FABDEM 高程](../../../docs/station-relief/fabdem.csv)。将各幅按清单第一列的文件名放入高程目录下的 `fabdem/`。报告写入新的 `levels/flat-sections.json`，不会覆盖已有目录。
 
 ```bash
 #!/usr/bin/env bash
@@ -17,11 +17,11 @@ set -euo pipefail
 geography="${METRO_SOURCE_DIR:-$HOME/MetroGo}/Geography"
 heights="$geography/terrain"
 result="$(mktemp -d "${TMPDIR:-/tmp}/metro-road-check.XXXXXXXX")"
-bun run check:streets "$result/drive"
-bun run check:station-road-mesh "$result/areas"
 bun run check:street-grades "$heights" "$result/levels"
 printf '核查输出位于 %s\n' "$result"
 ```
+
+如需复查行车和站区路面网格，另行运行 `bun run check:streets "$result/drive"` 和 `bun run check:station-road-mesh "$result/areas"`。两项仍需要 uv，会在新目录中写入数 GB 的中间数据。
 
 [verify.py](verify.py) 从 Three.js 实际生成的单精度路面取值。按公路中心线、路口接线、车道中心和左右轮迹与每个三角面的交叠区间检查连续性。两次取样之间的短缺口也计入检查，同一处上跨和下穿道路按标高分层。[lane_contact.py](lane_contact.py) 另查每个断面的接地高度，换到另一条车道时分开统计，避免跨车道误连。车身、桥墩、轨道和路缘另做空间相交检查。
 
@@ -69,7 +69,7 @@ printf '核查输出位于 %s\n' "$result"
 - [site_banks.py](site_banks.py) 用半米网格把相连的路端、步道和场地接到地形。按实绘路面和场地的每个交片下调坡顶，并逐条检查外边与孔洞的坡脚。[surfaces.py](surfaces.py) 的裁切兼容两个顶点方向，避免遗漏 WebGL 朝上而在 XZ 平面上顺时针的面。
 - [verge_banks.py](verge_banks.py) 在有空间的高路堤两侧放坡，并筛查距地面列车通行区约 160 米以内的中低路堤。地形不可靠或与其他构件冲突时保留实体挡墙。[bank_profiles.py](bank_profiles.py) 将每排五个点压成十个整数，[bank_contacts.py](bank_contacts.py) 逐段检查坡脚、坡肩和共用断面。[bank-signature.ts](bank-signature.ts) 按游戏解码顺序校对顶点、索引和植物落点。只追加路堤时，`portal_pack.py` 的 `--append-verges` 需要同版、未含路堤的洞口地形报告。
 
-[flat_sections.py](flat_sections.py) 追踪连续至少 60 米、纵坡低于 0.2% 的地面道路。把同层直行接缝两侧的短平段按方向串起来，遇到第三支路、反向单行道或桥面即停止。每个窗口取中心和左右 7 米三条线上各 7 个点。三条线同向变化且高程差均超过 1.5 米、中位高差超过 2 米、地形坡度在 1.5% 到 12% 之间、与线性趋势的最大偏差小于 1.6 米时列入复核。桥梁、隧道与未命中的短坡不凭高程栅格直接改动。
+[flat-sections.ts](flat-sections.ts) 追踪连续至少 60 米、纵坡低于 0.2% 的地面道路。把同层直行接缝两侧的短平段按方向串起来，遇到第三支路、反向单行道或桥面即停止。每个窗口取中心和左右 7 米三条线上各 7 个点。三条线同向变化且高程差均超过 1.5 米、中位高差超过 2 米、地形坡度在 1.5% 到 12% 之间、与线性趋势的最大偏差小于 1.6 米时列入复核。桥梁、隧道与未命中的短坡不凭高程栅格直接改动。
 
 ## 从地图包重建
 

@@ -3,7 +3,7 @@
 import { strict as assert } from 'node:assert'
 import { createReadStream } from 'node:fs'
 import { join,resolve } from 'node:path'
-import { version as appVersion } from '../package.json'
+import { engines, version as appVersion } from '../package.json'
 
 const site=process.env.METRO_ENDPOINT??'http://127.0.0.1:5188/'
 const root=resolve(import.meta.dir,'..')
@@ -21,9 +21,10 @@ async function digest(file:string) {
   return hasher.digest('hex')
 }
 
-const health=await (await fetch(new URL('/api/health',site))).json() as {service:string;appVersion:string;media:number}
+const health=await (await fetch(new URL('/api/health',site))).json() as {service:string;appVersion:string;bunVersion:string;media:number}
 assert.equal(health.service,'metro-driver')
 assert.equal(health.appVersion,appVersion,'运行中的游戏版本与 package.json 不一致')
+assert.ok(health.bunVersion && Bun.semver.satisfies(health.bunVersion,engines.bun),'运行中的 Bun 版本不满足 package.json 要求')
 assert.equal(health.media,audio.length)
 const pages = ['index.html']
 if (await Bun.file(join(root, 'recorder.html')).exists()) pages.push('recorder.html')
@@ -63,6 +64,37 @@ for(const name of [...audio,...rides]){
   assert.deepEqual(await response.bytes(),await file.slice(offset,offset+1024).bytes(),name)
 }
 console.log(pages.length,'个页面引用',assets.size,'个构建文件，',audio.length,'条音轨和',rides.length,'段视频的分段读取通过')
+
+let originalBytes=0
+let compressedBytes=0
+for(const name of ['network','tracks','places','announcements']) {
+  const resource='api/'+name+'.json'
+  const url=new URL(resource,site)
+  const original=await Bun.file(join(source,resource)).bytes()
+  const headers={'Accept-Encoding':'gzip'}
+  const packed=await fetch(url,{headers,decompress:false})
+  assert.equal(packed.status,200,resource)
+  assert.equal(packed.headers.get('content-encoding'),'gzip')
+  assert.equal(packed.headers.get('vary'),'Accept-Encoding')
+  const bytes=await packed.bytes()
+  assert.deepEqual(Bun.gunzipSync(bytes),original,resource)
+  originalBytes+=original.length
+  compressedBytes+=bytes.length
+  const etag=packed.headers.get('etag')
+  assert.ok(etag)
+  const cached=await fetch(url,{headers:{...headers,'If-None-Match':etag}})
+  assert.equal(cached.status,304)
+  const plain=await fetch(url,{method:'HEAD',headers:{'Accept-Encoding':'gzip;q=0','If-None-Match':etag}})
+  assert.equal(plain.status,200)
+  assert.equal(plain.headers.get('content-encoding'),null)
+  assert.equal(Number(plain.headers.get('content-length')),original.length)
+  const range=await fetch(url,{headers:{...headers,Range:'bytes=10-39'}})
+  assert.equal(range.status,206)
+  assert.equal(range.headers.get('content-encoding'),null)
+  assert.deepEqual(await range.bytes(),original.slice(10,40))
+}
+assert.ok(compressedBytes<originalBytes)
+console.log('启动数据压缩、缓存和分段读取通过，传输字节',originalBytes,'→',compressedBytes)
 
 let bytes=0
 let maps=0

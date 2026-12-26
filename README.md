@@ -1,4 +1,4 @@
-# 地铁出发！ MetroGo! v1.0.1
+# 地铁出发！ MetroGo! v1.1.0
 
 MetroGo 是一款在浏览器中运行的 3D 城市轨道交通驾驶模拟游戏。玩家可以驾驶地铁、有轨电车和跨座式单轨列车。游戏收录了大连、沈阳、青岛和重庆的 39 条线路及支段，覆盖 737 座车站。
 
@@ -16,7 +16,9 @@ MetroGo 是一款在浏览器中运行的 3D 城市轨道交通驾驶模拟游�
 
 ## 本地开发
 
-项目使用 TypeScript、Vite 和 Three.js。请安装 [Bun](https://bun.sh/)（项目指定版本为 1.4.5），建议使用支持 WebGL 2 且已开启硬件加速的 Chrome。
+项目使用 TypeScript、Vite 和 Three.js，开发和构建统一使用 [Bun](https://bun.sh/) 1.5.0。用 `bun --version` 确认版本，旧版可用 `bun upgrade` 更新。建议使用支持 WebGL 2 且已开启硬件加速的 Chrome。
+
+游戏直接读取已生成的线路和场景数据。日常开发、构建、启动和 `bun run test` 都不需要安装 Python 或 Node.js。
 
 在项目根目录安装依赖并启动开发服务。
 
@@ -25,7 +27,7 @@ bun install --frozen-lockfile
 bun run dev
 ```
 
-打开 [http://127.0.0.1:5188/](http://127.0.0.1:5188/)。Vite 提供热更新，开发服务同时运行列车模拟。在另一个终端执行 `bun test tests/train.test.ts` 可检查线路、驾驶和调度逻辑。
+打开 [http://127.0.0.1:5188/](http://127.0.0.1:5188/)。Vite 提供热更新，开发服务同时运行列车模拟。在另一个终端执行 `bun run typecheck` 可增量检查类型，执行 `bun run test` 可运行测试。
 
 ## 构建与部署
 
@@ -36,7 +38,7 @@ bun run build
 bun run start
 ```
 
-构建命令会检查 TypeScript 类型，将前端和静态资源输出到 `dist/`。Bun 服务默认监听 `127.0.0.1:5188`，通过 WebSocket 端点 `/simulation` 同步行车状态。部署时需保留服务端代码和运行依赖，仅托管 `dist/` 无法运行列车模拟。
+构建命令会检查 TypeScript 类型，将前端和静态资源输出到 `dist/`。部署时请保留完整目录，包括存放线路数据压缩副本的 `dist/.gzip/`。Bun 服务默认监听 `127.0.0.1:5188`，通过 WebSocket 端点 `/simulation` 同步行车状态。部署时需保留服务端代码和运行依赖，仅托管 `dist/` 无法运行列车模拟。
 
 - **修改端口**　用 `METRO_PORT=5189 bun run start` 启动，访问 `http://127.0.0.1:5189/`。
 - **macOS 启动**　安装 Bun 后可双击 [启动地铁.command](启动地铁.command)。首次启动会自动安装依赖并构建，更新代码后请重新构建并重启服务。

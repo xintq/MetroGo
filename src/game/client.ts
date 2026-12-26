@@ -55,7 +55,7 @@ export class GameClient {
     ws.onopen=()=>{
       this.live=true
       this.first=true
-      this.post({type:'join',saved:this.fleet.serialize(),paused:this.paused})
+      this.post({type:'join',saved:this.fleet.serialize(),paused:this.paused,visitedOnChange:true})
     }
     ws.onmessage=e=>{
       if(this.warned) {
@@ -119,7 +119,7 @@ export class GameClient {
         return train
       })
       if(packet.forecast)fleet.forecast=packet.forecast
-      fleet.visited=new Set(packet.visited)
+      if(packet.visited)fleet.visited=new Set(packet.visited)
       this.lastTime=this.first||this.paused ? packet.elapsed : fleet.elapsed
       this.targetTime=packet.elapsed
       this.first=false

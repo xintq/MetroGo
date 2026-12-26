@@ -30,4 +30,20 @@ async function copyAssets() {
   }
 }
 await Promise.all(Array.from({length:6},copyAssets))
+
+// 启动时读取的线路、轨道和站点 JSON 在构建时压缩，避免占用行车模拟的主线程。
+const compressed=join(dest,'.gzip')
+await mkdir(compressed,{recursive:true})
+for(const name of new Bun.Glob('*.json').scanSync({cwd:join(dest,'api'),onlyFiles:true})) {
+  const file=Bun.file(join(dest,'api',name))
+  if(file.size<1024)continue
+  const output=join(compressed,name+'.gz')
+  const previous=Bun.file(output)
+  if(!replaced && await previous.exists() && previous.lastModified===file.lastModified)continue
+  const temp=output+'.new'
+  await Bun.write(temp,Bun.gzipSync(await file.bytes(),{level:6}))
+  const modified=new Date(file.lastModified)
+  await utimes(temp,modified,modified)
+  await rename(temp,output)
+}
 console.log(`已同步 ${replaced} 个文件，共 ${files.length} 个本地资源。`)

@@ -11,7 +11,7 @@ export type Command =
   | {type:'assign'; trip:Trip; create:boolean}
 
 export type RequestPacket = {seq:number} & (
-  | {type:'join'; saved:string; paused:boolean}
+  | {type:'join'; saved:string; paused:boolean; visitedOnChange?:boolean}
   | {type:'preferences'; options:Options; paused:boolean}
   | {type:'control'; command:Command}
 )
@@ -28,6 +28,7 @@ export interface UpdatePacket {
   forecast:Forecast
   activeId:string
   trains:CarState[]
-  visited:string[]
+  /** 省略表示沿用此前的驾驶足迹，空数组表示清空。 */
+  visited?:string[]
   events:[string,TrainEvent][]
 }

@@ -115,4 +115,4 @@
 
 [区间页面](sections.json)、[出站检查](../station-relief/browser.json)、[逐站切换](../station-relief/aerial.json)和[连续行驶](../station-relief/drives.json)记录来自本机网页的实际检查。离线几何测试能发现采样帧之间的路面缺口和穿插。浏览器测试另查实际加载的模型、绘制数据和 WebGL 错误。有限的视角、天气和设备样本无法涵盖每一个像素。
 
-[离线重建和复测说明](../../scripts/geo/road_surface/README.md)包括输入文件、命令、误差阈值及输出目录。
+[道路网格复测说明](../../scripts/geo/road_surface/README.md)包括输入文件、命令、误差阈值及输出目录。

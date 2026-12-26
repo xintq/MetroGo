@@ -102,7 +102,7 @@ export const parallelBridges:Record<string,BridgeRoad[]>={
  * 名称为空的 732 是李家沱老桥的反向旧线，现有公路在新老桥上各单向通行。
  */
 export function riverRoadLevels(id:string,roads:Road[],lift:Int32Array[]){
-  // 底图给寸滩港服务路保留最低标高。行车铺装由 road_surface/quays.py 接到高桩承台。
+  // 底图给寸滩港服务路保留最低标高。行车铺装接到高桩承台。
   if(id==='cq4'){
     const embankment=roads[837]
     assert(!embankment.bridge && embankment.rank===0 && embankment.points.at(-2)===73780)

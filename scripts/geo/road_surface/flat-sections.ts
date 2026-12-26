@@ -8,6 +8,7 @@ import type { StreetPlan } from '../../../src/world/road-plan'
 import type { Road } from '../../../src/world/roads'
 import { stationLevels } from '../../../src/world/station-roads'
 import { groundAt, type GeoTile } from '../../../src/world/street-projection'
+import { joinedEnds, type End } from './street-joins'
 import { origin, Terrain, zone } from './terrain'
 
 type RoadData=Pick<Road,'points'|'bridge'|'one'|'retired'|'underpass'|'transitions'>
@@ -45,22 +46,13 @@ export function* windows(coords:Point[]):Generator<Profile> {
   }
 }
 
-interface End { point:number; direction:1|-1; row:number }
 type Piece=[number,number]
 
 /** 一个接缝只能有两条支路。两端同为起点或终点时，至少一侧须能逆向通行。 */
 function* flatChains(pieces:Piece[],ends:Map<string,End[]>,roads:RoadData[],x:Float64Array,y:Float64Array,z:Float64Array) {
   const paired=new Map<number,number>()
-  for(const group of ends.values()){
-    if(group.length!==2)continue
-    const [a,b]=group
-    if(a.row===b.row || (a.direction===b.direction && roads[a.row].one && roads[b.row].one))continue
+  for(const [a,b] of joinedEnds(ends,roads,i=>[x[i],y[i],z[i]])){
     const i=a.point,j=b.point
-    if(Math.abs(y[i]-y[j])>=.05)continue
-    const ax=x[i+a.direction]-x[i],az=z[i+a.direction]-z[i]
-    const bx=x[j+b.direction]-x[j],bz=z[j+b.direction]-z[j]
-    const lengthA=Math.hypot(ax,az),lengthB=Math.hypot(bx,bz)
-    if(lengthA<1 || lengthB<1 || ax*bx+az*bz>-.94*lengthA*lengthB)continue
     paired.set(i,j)
     paired.set(j,i)
   }

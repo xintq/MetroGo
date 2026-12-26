@@ -18,7 +18,7 @@ MetroGo 是一款在浏览器中运行的 3D 城市轨道交通驾驶模拟游�
 
 项目使用 TypeScript、Vite 和 Three.js，开发和构建统一使用 [Bun](https://bun.sh/) 1.5.0。用 `bun --version` 确认版本，旧版可用 `bun upgrade` 更新。建议使用支持 WebGL 2 且已开启硬件加速的 Chrome。
 
-游戏直接读取已生成的线路和场景数据。日常开发、构建、启动和 `bun run test` 都不需要安装 Python 或 Node.js。
+游戏直接读取已生成的线路和场景数据。开发、构建、启动、单元测试和道路网格检查都可以直接使用 Bun。
 
 在项目根目录安装依赖并启动开发服务。
 
@@ -28,6 +28,8 @@ bun run dev
 ```
 
 打开 [http://127.0.0.1:5188/](http://127.0.0.1:5188/)。Vite 提供热更新，开发服务同时运行列车模拟。在另一个终端执行 `bun run typecheck` 可增量检查类型，执行 `bun run test` 可运行测试。
+
+修改道路或场景后，用 `bun run check:streets ./drive-check` 检查行车公路，用 `bun run check:station-road-mesh ./station-check` 检查站区。两项命令都需要新的输出目录。单条线路的用法和报告说明见[道路网格检查](scripts/geo/road_surface/README.md)。
 
 ## 构建与部署
 

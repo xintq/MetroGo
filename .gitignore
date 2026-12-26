@@ -5,6 +5,10 @@ dist/
 .cache/
 .vite/
 
+# 道路复测输出
+/drive-check/
+/station-check/
+
 # 本地录音和行车实拍
 /public/audio/
 /public/rides/

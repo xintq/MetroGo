@@ -1,5 +1,5 @@
 #!/usr/bin/env bun
-/** 逐站、双方向按一米取样。独立地图清单来自 bridge_inventory.py。
+/** 逐站、双方向按一米取样。独立地图清单见 geo/bridge-inventory.json.gz。
  * 用轨道里程与运营里程分段配准，避免把青岛 13 号线的里程差误认为高架遗漏。 */
 import {strict as assert} from 'node:assert'
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs'

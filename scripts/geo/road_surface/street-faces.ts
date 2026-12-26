@@ -1,4 +1,4 @@
-/** 与 rendered.ts 及 rendered.py 一致的二进制布局。只读显卡实际使用的沥青三角网。
+/** 按 rendered.ts 输出的二进制布局读取。只读显卡实际使用的沥青三角网。
  * 路肩、侧墙、桥梁、附属结构不能给悬空车轮提供支撑。 */
 export async function pavementFaces(file:string){
   const data=await Bun.file(file).arrayBuffer()

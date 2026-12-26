@@ -1,5 +1,5 @@
 #!/usr/bin/env bun
-/** 用 shoreline.py 的裁剪表生成地块。省略参数时检查游戏实际加载的数据。 */
+/** 用独立的岸线裁剪表生成地块。省略参数时检查游戏实际加载的数据。 */
 import {strict as assert} from 'node:assert'
 import {mkdirSync,readFileSync,writeFileSync} from 'node:fs'
 import {join,resolve} from 'node:path'

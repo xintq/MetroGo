@@ -58,3 +58,5 @@
 | Lucide 图标及其中源自 Feather 的图标 | ISC、MIT | `node_modules/lucide/LICENSE` |
 | Barlow 和 Barlow Condensed 字体 | SIL Open Font License 1.1 | `node_modules/@fontsource/barlow/LICENSE`、`node_modules/@fontsource/barlow-condensed/LICENSE` |
 | ws（开发服务器） | MIT | `node_modules/ws/LICENSE` |
+| Flatbush（道路网格空间索引） | ISC | `node_modules/flatbush/LICENSE` |
+| polygon-clipping（地形和水域裁切） | MIT | `node_modules/polygon-clipping/LICENSE.md` |

@@ -1,6 +1,6 @@
 #!/usr/bin/env bun
 /** 直接读取同一次导出的路面，筛选可能进入车辆净空的站房、轨道、挡墙和洞门。
- * 坐标仍为 Three.js 实例矩阵。最终相交面积和净高在 solids.py 中按实际断面求。 */
+ * 坐标仍为 Three.js 实例矩阵。member-checks.ts 按实际断面计算相交面积和净高。 */
 import {join,resolve} from 'node:path'
 import {Group,InstancedMesh,Matrix4,Texture,Vector3} from 'three'
 import {fullTrip,lines} from '../../../src/game/network'

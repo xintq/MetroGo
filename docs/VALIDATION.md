@@ -14,7 +14,7 @@
 
 `bun test tests/audio-build.test.ts tests/audio-lines.test.ts tests/audio-masters.test.ts tests/flat-sections.test.ts tests/terrain.test.ts` 检查音轨时码、滤波、母带校验、报站定位和道路高程采样。安装 FFmpeg 后会同时执行临时录音的编解码测试。测试不会替换游戏素材。
 
-[音频制作](../scripts/audio/README.md)和[长平段复核](../scripts/geo/road_surface/README.md)已用 TypeScript 实现。`check:streets` 和 `check:station-road-mesh` 是单独的路面网格检查，仍依赖原有的离线计算环境。
+[音频制作](../scripts/audio/README.md)、[道路网格与长平段复核](../scripts/geo/road_surface/README.md)均使用 Bun。运行 `bun run check:streets ./drive-check` 复测全部露天线路，或在命令末尾添加线路编号，如 `qd8`。运行 `bun run check:station-road-mesh ./station-check` 复测全部露天站区。两个网格检查都直接读取已发布的地图，输出目录必须尚未创建。
 
 ## 游戏标志
 
@@ -132,7 +132,7 @@
 - [驾驶路面](road-network/network.json)按实绘三角形裁切 2,754,451 段道路中心线。整段中心线纵坡超过 20% 的从 5,796 段减到 0 段。另按每个三角形分别计算，最大局部短坡为 21.85%。检查 42,393,552 个车道中心和轮迹接地点，均能找到对应层的铺装。
 - [站区道路](road-network/station-network.json)复测 480,868 段车行道路及 460,155 个共用端点。按实绘三角形检查两条轮迹和中心线，另核对支柱、楼角、树木、出入口、车站雨棚以及接近建筑的步行通道。李子坝原裁切边缘的四处桥面和一处地面道路按原图编号和实际路层复测。
 - [长平段筛查](road-network/flat-sections.json)核对 65,793 个高程点。[地块切换模拟](road-network/tile-coverage.json)和[首次显示测试](road-network/loading.json)分别检查行驶中的路面保留范围和初次显示、切换视角时的近景路面。[区间浏览器记录](road-network/sections.json)还核查实际绘制的路网顶点及索引。
-- [复测方法](../scripts/geo/road_surface/README.md)列出数据来源、所需软件、离线重建和正式网页检查命令。
+- [复测方法](../scripts/geo/road_surface/README.md)列出数据来源、所需软件、网格报告和正式网页检查命令。
 
 ## 重庆沿途和站区绿化
 
@@ -420,24 +420,7 @@ bun run check:section-drives
 bun run check:custom-bridges
 ```
 
-复算 78 个方向需要原始地图包和 `zstd`。以下示例以 `METRO_SOURCE_DIR` 指定的目录为素材根目录，默认使用主目录下的 `MetroGo`。请根据实际位置调整地图包和归档路径。下列命令仅提取三份参考轴，完成后移除本次解压的副本。这三个脚本默认只核查。加 `--report` 后，`bridge_sides.py` 更新侧向构筑物记录，`bridge_relations.py` 更新水体与桥梁关系的交叉记录，`bridge_nodes.py` 更新节点 JSON、项目内和游戏公开目录中的逐桥 CSV。发布到本机网页可用 `bun scripts/publish-static.ts`。
-
-```bash
-#!/usr/bin/env bash
-set -euo pipefail
-geo_root="${METRO_SOURCE_DIR:-$HOME/MetroGo}/Geography"
-work_dir="$(mktemp -d "${TMPDIR:-/tmp}/bridge-node-check.XXXXXXXX")"
-files=(tracks.json cqdata/tracks.json dalian/tracks.json)
-zstd -dc "$geo_root/railway-geography-20261219.tar.zst" | tar -xf - -C "$work_dir" "${files[@]}"
-uv_args=(run --no-project --python 3.13 --with numpy --with orjson --with osmium --with pyproj --with shapely --with scipy)
-uv "${uv_args[@]}" scripts/geo/bridge_nodes.py "$geo_root/osmfr-20261219" "$work_dir"
-uv "${uv_args[@]}" scripts/geo/bridge_sides.py "$geo_root/osmfr-20261219" "$work_dir"
-uv "${uv_args[@]}" scripts/geo/bridge_relations.py "$geo_root/osmfr-20261219" "$work_dir"
-for file_name in "${files[@]}"; do
-  rm "$work_dir/$file_name"
-done
-rmdir "$work_dir/cqdata" "$work_dir/dalian" "$work_dir"
-```
+78 个方向的桥梁记录来自原始地图包与三份参考轴。节点、侧向构筑物和水体关系的离线提取工具另行保存。复查现有成果可运行 `bun run check:bridge-catalog` 和 `bun run check:bridges`。
 
 ### 浏览器整线和站间试跑
 
@@ -504,4 +487,4 @@ bun run check:shenyang-ride "$masters"
 
 母带校验只需 Bun。解码、编码和反向行程比对还需要 FFmpeg。要解码，在第一条核对命令末尾添加 `--output` 和新的输出目录，程序遇到同名文件会停止。各类音轨的输入和输出约定见[离线音频工具](../scripts/audio/README.md)。
 
-重庆绿化使用的原始地图为 `chongqing-20261218.osm.pbf`，校验值见[实景来源](../public/world/foliage/CHONGQING.md)。[地块提取脚本](../scripts/geo/chongqing/park_cover.py)还读取 `Geography/railway-geography-20261219.tar.zst` 中的 `cqdata/station-refs.json` 和 `cqdata/tracks.json`。在站区及轨道周围筛得 5,101 个地块和 235 个单独标注的树点。裁切后有 9,457 个非空网格，每格边长 256 米。提取时用到 Shapely 2.2.0 和 pyproj 3.8.0。项目随附[裁切结果](../scripts/geo/chongqing/green-spaces.json.gz)，复算植被图层时可以直接使用。
+重庆绿化使用的原始地图为 `chongqing-20261218.osm.pbf`，校验值见[实景来源](../public/world/foliage/CHONGQING.md)。提取地块时还读取了 `Geography/railway-geography-20261219.tar.zst` 中的 `cqdata/station-refs.json` 和 `cqdata/tracks.json`。在站区及轨道周围筛得 5,101 个地块和 235 个单独标注的树点。裁切后有 9,457 个非空网格，每格边长 256 米。提取时用到 Shapely 2.2.0 和 pyproj 3.8.0。项目随附[裁切结果](../scripts/geo/chongqing/green-spaces.json.gz)，复算植被图层时可以直接使用。

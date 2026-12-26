@@ -171,4 +171,4 @@ bun run check:relief-drives --full --report
 | [张村 → 枯桃](http://127.0.0.1:5188/?practice=section&line=qd11&from=4&to=5) | 驾驶室 | 58.8 | 19.3 | 75 |
 | [牛角沱 → 李子坝](http://127.0.0.1:5188/?practice=section&line=cq2&from=5&to=6) | 前窗 | 58.1 | 18.3 | 94 |
 
-[离线地形生成步骤](../../scripts/geo/station_relief/README.md)只在更换底图或调整地貌时使用。日常驾驶和上述复测无需下载高程文件。
+[站旁地形说明](../../scripts/geo/station_relief/README.md)记录了原始数据来源和地形处理方法。日常驾驶和上述复测无需下载高程文件。
